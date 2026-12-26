@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101711">
+<title>WoW Forever — Biblioteca de Azeroth</title>
+<style>
+:root{--bg:#0d130f;--panel:#151f18;--panel2:#1b2920;--line:#304236;--gold:#d6b66d;--gold2:#f0d99a;--green:#8da98a;--muted:#aab6a8;--text:#f2f0e7;--purple:#9d83c7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#304936 0%,#111a13 38%,#0b100d 75%);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{max-width:1180px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,17,13,.91);backdrop-filter:blur(16px);border-bottom:1px solid #344338}
+.top{height:76px;display:flex;align-items:center;gap:28px}.brand{display:flex;align-items:center;gap:12px;min-width:245px}.crest{width:42px;height:42px;border:1px solid var(--gold);border-radius:50% 50% 45% 45%;display:grid;place-items:center;color:var(--gold2);font-size:22px;box-shadow:0 0 22px #d6b66d22}.brand strong{font-family:Georgia,serif;letter-spacing:1.5px;font-size:17px;color:var(--gold2);display:block}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2.3px;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:4px;flex:1}nav a,.navbtn{color:#c5d0c4;font-size:13px;padding:10px 12px;border-radius:7px;transition:.2s}nav a:hover,nav a.active,.navbtn:hover{background:#29392d;color:var(--gold2)}.navbtn{border:0;background:transparent;cursor:pointer}.navgroup{position:relative}.dropdown{display:none;position:absolute;top:100%;left:0;background:#17231a;border:1px solid var(--line);border-radius:10px;padding:8px;min-width:190px;box-shadow:0 16px 40px #0009}.navgroup:hover .dropdown,.navgroup:focus-within .dropdown{display:grid}.dropdown a{padding:8px 10px}
+.search{width:180px;position:relative}.search input{width:100%;background:#17231a;border:1px solid var(--line);border-radius:7px;padding:9px 12px;color:white;font-size:12px;outline:none}.search input:focus{border-color:var(--gold)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:7px}
+.hero{padding:78px 0 56px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d130f 0%,#0d130fdd 48%,#0d130f55 100%),url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1800&q=85') center/cover;opacity:.55;z-index:-1}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:700}.hero h1{font:clamp(42px,6vw,72px)/1.02 Georgia,serif;max-width:760px;margin:18px 0;color:#f5f0df;text-shadow:0 4px 22px #000}.hero h1 em{font-style:normal;color:var(--gold2)}.hero p{max-width:590px;color:#c1cbbf;font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:7px;font-weight:700;font-size:13px;cursor:pointer;border:1px solid var(--gold);background:linear-gradient(135deg,#d6b66d,#a98948);color:#1a1b12}.btn.secondary{background:#152119;color:var(--gold2);border-color:#566b53}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.stats{display:flex;gap:32px;margin-top:42px}.stat b{display:block;color:var(--gold2);font:25px Georgia,serif}.stat span{font-size:10px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
+section.block{padding:42px 0}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.sectionhead h2{font:32px Georgia,serif;margin:5px 0 0}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.kicker{font-size:10px;color:var(--gold);letter-spacing:2.5px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.classcard{position:relative;overflow:hidden;min-height:160px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#1d2c21,#111a14);padding:20px;transition:.2s;cursor:pointer}.classcard:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 12px 32px #0005}.classcard:after{content:attr(data-mark);position:absolute;right:14px;bottom:-20px;font-size:100px;opacity:.09;filter:grayscale(1)}.classicon{font-size:27px}.classcard h3{font:23px Georgia,serif;margin:8px 0 2px}.classcard p{margin:0;color:var(--muted);font-size:12px;max-width:230px}.arrow{position:absolute;right:18px;top:20px;color:var(--gold)}
+.featuregrid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:15px}.feature{border:1px solid var(--line);border-radius:12px;padding:22px;background:linear-gradient(145deg,#1c2a20,#121a15);min-height:175px}.feature.large{background:linear-gradient(120deg,#263d2a,#142018 75%);min-height:220px}.feature .tag{font-size:10px;color:var(--gold);letter-spacing:2px;text-transform:uppercase}.feature h3{font:24px Georgia,serif;margin:10px 0}.feature p{font-size:13px;color:var(--muted);margin:0 0 14px}.textlink{color:var(--gold2);font-size:12px;font-weight:700}
+.quickgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.quick{border:1px solid var(--line);border-radius:10px;padding:19px;background:#151f18}.quick .symbol{font-size:24px;color:var(--gold)}.quick h3{font:20px Georgia,serif;margin:8px 0}.quick p{font-size:12px;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);padding:30px 0 42px;color:var(--muted);font-size:12px;margin-top:40px}.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.pagehero{padding:54px 0 28px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#17251a,#111a14)}.pagehero h1{font:clamp(36px,5vw,54px) Georgia,serif;margin:7px 0;color:var(--gold2)}.pagehero p{color:var(--muted);max-width:700px;margin:0}.crumb{font-size:11px;color:var(--green);letter-spacing:1px;text-transform:uppercase}.content{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:28px;padding:34px 0}.article h2{font:27px Georgia,serif;color:var(--gold2);margin:28px 0 10px}.article p,.article li{color:#c6d0c5;font-size:14px}.article ul{padding-left:20px}.sidebox{background:#152019;border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:14px}.sidebox h3{font:18px Georgia,serif;color:var(--gold2);margin:0 0 12px}.sidebox a{display:block;padding:7px 0;color:#c2cdbf;border-bottom:1px solid #29382c;font-size:12px}.sidebox a:last-child{border:0}.buildlist{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}.build{border:1px solid var(--line);background:#17231a;border-radius:9px;padding:16px}.build b{display:block;color:var(--gold2);font:18px Georgia,serif}.build span{font-size:11px;color:var(--muted)}.notice{border-left:3px solid var(--gold);padding:12px 16px;background:#1b281e;color:#c9d2c6;font-size:13px;margin:18px 0}.hidden{display:none!important}
+@media(max-width:900px){.top{gap:10px}.brand{min-width:auto}.search{display:none}nav{justify-content:flex-end}nav a,.navbtn{padding:9px 8px;font-size:12px}.featuregrid{grid-template-columns:1fr 1fr}.feature.large{grid-column:span 2}.quickgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.shell{padding:0 17px}.top{height:66px;justify-content:space-between}.menu{display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#101811;border-bottom:1px solid var(--line);padding:12px 17px;align-items:stretch;flex-direction:column}nav.open{display:flex}nav a,.navbtn{width:100%;text-align:left}.dropdown{position:static;box-shadow:none;margin-left:12px}.navgroup:hover .dropdown{display:none}.navgroup:focus-within .dropdown{display:grid}.hero{padding:58px 0 42px}.hero:before{background:linear-gradient(90deg,#0d130fdd,#0d130f99),url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1000&q=80') center/cover}.stats{gap:18px}.stat b{font-size:21px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.classcard{padding:15px;min-height:150px}.classcard h3{font-size:19px}.classcard p{font-size:11px}.featuregrid{grid-template-columns:1fr}.feature.large{grid-column:auto}.quickgrid{grid-template-columns:1fr 1fr}.sectionhead{align-items:start;flex-direction:column}.content{grid-template-columns:1fr}.sidebar{order:-1}.buildlist{grid-template-columns:1fr}}
+@media(max-width:390px){.grid{grid-template-columns:1fr}.quickgrid{grid-template-columns:1fr}.stats{flex-wrap:wrap}}
+
+.guide-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.guide-tabs button,.filterbar button{border:1px solid var(--line);background:#17231a;color:#c9d4c7;padding:8px 13px;border-radius:7px;cursor:pointer;font-size:12px}
+.guide-tabs button.active,.filterbar button.active{background:#344b36;border-color:var(--gold);color:var(--gold2)}
+.filterbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.guide-panel{border:1px solid var(--line);background:#141f17;border-radius:10px;padding:20px;margin:14px 0}
+.guide-panel h3{font:21px Georgia,serif;color:var(--gold2);margin:0 0 8px}
+.guide-panel p{margin:0;color:#c3cec1;font-size:13px}
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.article-tile{border:1px solid var(--line);background:#17231a;border-radius:9px;padding:15px}
+.article-tile b{display:block;color:var(--gold2);font:17px Georgia,serif}
+.article-tile small{color:var(--muted);font-size:11px}
+.codebox{background:#0b100d;border:1px solid #344338;border-radius:8px;padding:14px;margin:12px 0;overflow:auto}
+.codebox code{color:#d7dfcf;font-size:12px;white-space:pre}
+.copybtn{float:right;border:1px solid var(--line);background:#203024;color:var(--gold2);border-radius:5px;padding:5px 9px;font-size:11px;cursor:pointer}
+.progressrow{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #29382c;font-size:13px;color:#c6d0c5}
+.progressrow input{accent-color:#c6a65e}
+@media(max-width:680px){.article-list{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header><div class="shell top">
+<a class="brand" href="#home"><div class="crest">✧</div><div><strong>WOW FOREVER</strong><small>Biblioteca de Azeroth</small></div></a>
+<button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+<nav id="nav">
+<a href="#home" data-nav="home">Home</a>
+<div class="navgroup"><button class="navbtn" onclick="location.hash='#classes'">Classes ▾</button><div class="dropdown" id="classMenu"></div></div>
+<a href="#lore" data-nav="lore">Lore</a><a href="#hardcore" data-nav="hardcore">Hardcore</a><a href="#macros" data-nav="macros">Macros</a><a href="#addons" data-nav="addons">Addons</a>
+</nav>
+<div class="search"><input id="searchInput" placeholder="Buscar clases y secciones..." aria-label="Buscar guías"></div>
+</div></header>
+<main id="app"></main>
+<footer><div class="shell footrow"><div><b style="color:var(--gold2);font-family:Georgia,serif;letter-spacing:1px">AZEROTH ARCHIVES</b><br>Una biblioteca comunitaria para WoW Forever.</div><div>Proyecto fan-made, no afiliado con Blizzard Entertainment.<br>Contenido y builds sujetos a revisión.</div></div></footer>
+<script>
+const classes=[
+{name:"Warrior",icon:"⚔️",role:"Melee · Tank",desc:"Domina el combate cuerpo a cuerpo y lidera la primera línea.",color:"Arms · Fury · Protection"},
+{name:"Paladin",icon:"🛡️",role:"Tank · Healer · Melee",desc:"Protege a tus aliados con luz sagrada y acero.",color:"Holy · Protection · Retribution"},
+{name:"Hunter",icon:"🏹",role:"Ranged · Pet",desc:"Explora Azeroth junto a tu compañero y ataca desde lejos.",color:"Beast Mastery · Marksmanship · Survival"},
+{name:"Rogue",icon:"🗡️",role:"Melee · Stealth",desc:"Elige el momento, controla el combate y golpea sin ser visto.",color:"Assassination · Combat · Subtlety"},
+{name:"Priest",icon:"✨",role:"Healer · Ranged",desc:"Equilibra la energía sagrada y las sombras.",color:"Discipline · Holy · Shadow"},
+{name:"Shaman",icon:"⚡",role:"Healer · Caster · Melee",desc:"Invoca el poder de los elementos para apoyar y destruir.",color:"Elemental · Enhancement · Restoration"},
+{name:"Mage",icon:"❄️",role:"Ranged · Caster",desc:"Controla el fuego, el hielo y los arcanos.",color:"Arcane · Fire · Frost"},
+{name:"Warlock",icon:"🔥",role:"Ranged · Pet",desc:"Somete poderes demoníacos y domina las artes oscuras.",color:"Affliction · Demonology · Destruction"},
+{name:"Druid",icon:"🌿",role:"Tank · Healer · Melee · Ranged",desc:"Adáptate a cualquier desafío con el poder de la naturaleza.",color:"Balance · Feral · Restoration"}
+];
+const extras={
+lore:{title:"Lore de Azeroth",sub:"Historias, personajes y secretos del mundo.",icon:"📜",intro:"Descubre las historias que dieron forma a Azeroth: desde las antiguas guerras hasta los héroes y villanos que cambiaron su destino.",topics:["La creación de Azeroth y los Titanes","La Guerra de los Ancestros","La caída de Lordaeron","La historia de las razas","Personajes legendarios"]},
+hardcore:{title:"Hardcore Survival",sub:"Cada decisión cuenta. Cada vida importa.",icon:"💀",intro:"Recursos para sobrevivir en un mundo donde la muerte de tu personaje puede significar el final de la aventura. Prepárate antes de salir de una zona segura.",topics:["Guía de supervivencia para principiantes","Rutas de leveling seguras","Zonas y enemigos peligrosos","Preparación para mazmorras","Profesiones y consumibles esenciales"]},
+macros:{title:"Macros",sub:"Juega de forma más inteligente y eficiente.",icon:"⌨️",intro:"Una biblioteca de macros listas para copiar, explicadas paso a paso y organizadas por clase, rol y utilidad.",topics:["Macros generales y de interfaz","Macros de Warrior","Macros de Paladin","Macros de Hunter","Macros de Rogue","Macros de Priest, Shaman, Mage, Warlock y Druid"]},
+addons:{title:"Addons",sub:"Personaliza tu interfaz y mejora tu experiencia.",icon:"🧩",intro:"Selección de addons útiles para WoW Forever, con instrucciones de instalación, configuración y compatibilidad.",topics:["Addons imprescindibles","Interfaz y organización","Combate y seguimiento","Herramientas para Hardcore","Instalación y solución de problemas"]}
+};
+const app=document.getElementById('app');
+function home(){return `<section class="hero"><div class="shell"><div class="eyebrow">Conocimiento para cada aventurero</div><h1>El conocimiento<br>es tu mejor <em>arma.</em></h1><p>Tu archivo de referencia para WoW Forever: guías de clase, builds, talentos, macros, addons, lore y estrategias para sobrevivir en Azeroth.</p><div class="actions"><a class="btn" href="#classes">Explorar clases</a><a class="btn secondary" href="#hardcore">Guía Hardcore</a></div><div class="stats"><div class="stat"><b>09</b><span>Clases</span></div><div class="stat"><b>14</b><span>Secciones principales</span></div><div class="stat"><b>∞</b><span>Aventuras</span></div></div></div></section>
+<section class="block shell"><div class="sectionhead"><div><div class="kicker">Encuentra tu camino</div><h2>Explora las nueve clases</h2></div><p>Guías y builds recomendadas para cada aventurero.</p></div><div class="grid">${classes.map(c=>`<a class="classcard" data-mark="${c.icon}" href="#class/${c.name.toLowerCase()}"><span class="classicon">${c.icon}</span><span class="arrow">↗</span><h3>${c.name}</h3><p>${c.role} · ${c.color}</p></a>`).join('')}</div></section>
+<section class="block shell"><div class="sectionhead"><div><div class="kicker">Empieza aquí</div><h2>Guías destacadas</h2></div></div><div class="featuregrid"><article class="feature large"><span class="tag">Especial · Hardcore</span><h3>Sobrevive a tu próxima aventura</h3><p>Consejos de preparación, rutas seguras y errores que debes evitar antes de aventurarte por Azeroth.</p><a class="textlink" href="#hardcore">Leer guía →</a></article><article class="feature"><span class="tag">Builds</span><h3>Encuentra tu build</h3><p>Explora talentos y configuraciones recomendadas para tu clase.</p><a class="textlink" href="#classes">Ver clases →</a></article><article class="feature"><span class="tag">Herramientas</span><h3>Macros & Addons</h3><p>Optimiza tu interfaz y simplifica tus acciones.</p><a class="textlink" href="#macros">Explorar recursos →</a></article></div></section>
+<section class="block shell"><div class="sectionhead"><div><div class="kicker">Más conocimiento</div><h2>Biblioteca de Azeroth</h2></div></div><div class="quickgrid">${Object.entries(extras).map(([k,v])=>`<a class="quick" href="#${k}"><div class="symbol">${v.icon}</div><h3>${v.title}</h3><p>${v.sub}</p></a>`).join('')}</div></section>`}
+function classPage(c){
+const builds = {
+Warrior:["Armas para leveo","Furia para daño sostenido","Protección para tanquear"],
+Paladin:["Retribución para leveo","Protección para mazmorras","Sagrado para sanación"],
+Hunter:["Bestias para leveo seguro","Puntería para daño a distancia","Supervivencia para utilidad"],
+Rogue:["Combate para leveo","Asesinato para daño","Sutileza para control y sigilo"],
+Priest:["Sombras para leveo","Sagrado para sanación","Disciplina para apoyo"],
+Shaman:["Mejora para leveo","Elemental para daño mágico","Restauración para sanación"],
+Mage:["Escarcha para control y leveo","Fuego para daño","Arcano para utilidad"],
+Warlock:["Aflicción para leveo","Demonología para juego con mascota","Destrucción para daño explosivo"],
+Druid:["Feral para leveo","Equilibrio para daño mágico","Restauración para sanación"]
+}[c.name] || ["Build de leveo","Build de grupo","Build de máximo nivel"];
+return `<div class="pagehero"><div class="shell"><div class="crumb">Clases / ${c.name}</div><h1>${c.icon} ${c.name}</h1><p>${c.desc} Guías, talentos, builds y consejos para dominar cada etapa de tu aventura.</p></div></div>
+<div class="shell content"><article class="article">
+<div class="kicker">Manual de clase</div><h2>Conoce tu clase</h2>
+<p>${c.name} puede cumplir diferentes funciones según sus talentos, equipo y estilo de juego. Utiliza esta página como índice para preparar tu personaje desde los primeros niveles hasta el contenido de máximo nivel.</p>
+<div class="guide-tabs" role="tablist"><button class="active" data-tab="resumen">Resumen</button><button data-tab="leveo">Leveo</button><button data-tab="builds">Builds</button><button data-tab="consejos">Consejos</button></div>
+<div class="guide-panel" id="tab-resumen"><h3>Rol y especializaciones</h3><p><b>Funciones:</b> ${c.role}.<br><b>Ramas de talentos:</b> ${c.color}.<br><b>Enfoque:</b> aprende las herramientas principales de tu clase y adapta tu configuración al contenido que quieras afrontar.</p></div>
+<div class="guide-panel hidden" id="tab-leveo"><h3>Guía de leveo</h3><p>Prioriza una configuración consistente, lleva comida y vendas, mejora tu equipo de forma gradual y evita enfrentamientos innecesarios si juegas Hardcore. Añadiremos rutas por rangos de nivel y zonas recomendadas.</p></div>
+<div class="guide-panel hidden" id="tab-builds"><h3>Builds recomendadas</h3><p>Estas son categorías editoriales iniciales. Los talentos exactos se publicarán después de verificarlos para WoW Forever.</p><div class="article-list">${builds.map((b,i)=>`<div class="article-tile"><b>${b}</b><small>Configuración en preparación · ${i===0?"Leveo":i===1?"Mazmorras / PvE":"Especialización alternativa"}</small></div>`).join("")}</div></div>
+<div class="guide-panel hidden" id="tab-consejos"><h3>Consejos esenciales</h3><p>Conoce tus habilidades defensivas, lleva consumibles apropiados, revisa tu equipo y aprende qué enemigos pueden representar un peligro. En Hardcore, retirarse a tiempo también es una victoria.</p></div>
+<h2>Builds y guías de referencia</h2>
+<div class="article-list">
+<div class="article-tile"><b>Subir de nivel</b><small>Talentos, habilidades y ritmo de progresión.</small></div>
+<div class="article-tile"><b>Mazmorras y grupos</b><small>Tu función, preparación y prioridades.</small></div>
+<div class="article-tile"><b>Hardcore</b><small>Decisiones seguras y herramientas defensivas.</small></div>
+<div class="article-tile"><b>Equipo y atributos</b><small>Qué estadísticas buscar y por qué.</small></div>
+</div>
+<div class="notice"><b>Transparencia editorial:</b> los árboles de talentos, números y recomendaciones específicas se marcarán como verificados cuando estén contrastados con la versión de WoW Forever. No asumimos que todas las guías de Classic Era sean idénticas.</div>
+<h2>Lista de preparación</h2>
+${["Conozco mis habilidades principales y defensivas","Tengo comida, vendas y consumibles","He revisado mi equipo y durabilidad","Sé cuál es mi siguiente objetivo de nivel"].map(x=>`<label class="progressrow"><input type="checkbox"> ${x}</label>`).join("")}
+</article><aside class="sidebar"><div class="sidebox"><h3>Otras clases</h3>${classes.filter(x=>x.name!==c.name).map(x=>`<a href="#class/${x.name.toLowerCase()}">${x.icon} ${x.name}</a>`).join("")}</div><div class="sidebox"><h3>Biblioteca</h3><a href="#hardcore">Guías Hardcore</a><a href="#macros">Macros</a><a href="#addons">Addons</a><a href="#lore">Lore de Azeroth</a></div></aside></div>`;
+}
+function extraPage(key){
+let e=extras[key];
+let detail = {
+lore:[["Cosmología","Los Titanes, los Dioses Antiguos y el origen del mundo."],["Pueblos de Azeroth","Historias de las razas, culturas y reinos."],["Grandes conflictos","Guerras, alianzas y acontecimientos que cambiaron el mundo."]],
+hardcore:[["Antes de salir","Preparación, consumibles, profesiones y rutas de escape."],["Supervivencia por nivel","Zonas, enemigos y riesgos que conviene conocer."],["Mazmorras con cabeza","Preparación del grupo, pulls y reglas de seguridad."]],
+macros:[["Macros básicas","Atacar, asistir, seleccionar objetivos y usar objetos."],["Macros por clase","Colecciones específicas para las nueve clases."],["Macros de utilidad","Curación, mascotas, modificadores y cambio de equipo."]],
+addons:[["Interfaz","Bolsas, mapas, barras y organización."],["Combate","Auras, medidores y seguimiento de habilidades."],["Hardcore","Herramientas de alerta, registro y prevención de riesgos."]]
+}[key];
+let special = key==="macros" ? `<h2>Ejemplo de macro</h2><p>Plantilla sencilla de asistencia a tu objetivo de foco. Comprueba siempre que los comandos estén disponibles en tu cliente.</p><div class="codebox"><button class="copybtn" onclick="copyCode(this)">Copiar</button><code>/assist [@focus,help,nodead] target</code></div>` :
+key==="hardcore" ? `<h2>Checklist antes de aventurarte</h2>${["Reparar equipo y revisar durabilidad","Llevar pociones, comida y vendas","Comprobar habilidades defensivas","Conocer una ruta de retirada","Evitar pulls con demasiados enemigos"].map(x=>`<label class="progressrow"><input type="checkbox"> ${x}</label>`).join("")}` :
+key==="addons" ? `<h2>Instalación segura</h2><ol><li>Comprueba que el addon sea compatible con tu versión del cliente.</li><li>Haz una copia de tu carpeta de addons y configuración.</li><li>Instala el addon en la carpeta correspondiente.</li><li>Actívalo desde la pantalla de selección de personaje y prueba sus opciones.</li></ol>` :
+`<h2>Por dónde empezar</h2><p>Explora los grandes acontecimientos de Azeroth y sigue las historias por orden cronológico o por personaje.</p>`;
+return `<div class="pagehero"><div class="shell"><div class="crumb">Biblioteca / ${key}</div><h1>${e.icon} ${e.title}</h1><p>${e.sub}</p></div></div><div class="shell content"><article class="article"><div class="kicker">Archivo de conocimiento</div><h2>Bienvenido a ${e.title}</h2><p>${e.intro}</p><div class="notice">Contenido organizado para WoW Forever. Los artículos completos se irán incorporando y revisando por tema.</div><h2>Explorar categorías</h2><div class="article-list">${detail.map((x,i)=>`<div class="article-tile"><b>${String(i+1).padStart(2,"0")} · ${x[0]}</b><small>${x[1]}</small></div>`).join("")}</div>${special}<h2>Artículos de esta sección</h2><ul>${e.topics.map(t=>`<li>${t} — <span style="color:var(--gold)">En preparación</span></li>`).join("")}</ul></article><aside class="sidebar"><div class="sidebox"><h3>Explorar</h3><a href="#home">Inicio</a>${Object.entries(extras).map(([k,v])=>`<a href="#${k}">${v.title}</a>`).join("")}</div><div class="sidebox"><h3>Clases</h3>${classes.map(x=>`<a href="#class/${x.name.toLowerCase()}">${x.icon} ${x.name}</a>`).join("")}</div></aside></div>`;
+}
+function copyCode(btn){const code=btn.parentElement.querySelector("code").innerText;navigator.clipboard?.writeText(code).then(()=>{btn.textContent="Copiado";setTimeout(()=>btn.textContent="Copiar",1400)}).catch(()=>{btn.textContent="Selecciona el texto"})}
+function render(){let hash=location.hash.replace(/^#\/?/,'');let html;if(!hash||hash==='home'||hash==='classes')html=home();else if(hash.startsWith('class/')){let name=hash.split('/')[1];let c=classes.find(x=>x.name.toLowerCase()===name);html=c?classPage(c):home()}else if(extras[hash])html=extraPage(hash);else html=home();app.innerHTML=html;document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===hash));document.getElementById('nav').classList.remove('open');window.scrollTo(0,0)}
+document.getElementById('classMenu').innerHTML=classes.map(c=>`<a href="#class/${c.name.toLowerCase()}">${c.icon} ${c.name}</a>`).join('');
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.getElementById('searchInput').addEventListener('keydown',e=>{if(e.key==='Enter'){let q=e.target.value.toLowerCase().trim();let c=classes.find(x=>x.name.toLowerCase().includes(q));let k=Object.keys(extras).find(x=>extras[x].title.toLowerCase().includes(q)||x.includes(q));if(c)location.hash='#class/'+c.name.toLowerCase();else if(k)location.hash='#'+k;else alert('No encontramos esa sección. Prueba con una clase o categoría.')}});
+app.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;const panel=b.dataset.tab;const wrap=b.closest('.article');wrap.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));wrap.querySelectorAll('[id^="tab-"]').forEach(x=>x.classList.toggle('hidden',x.id!=='tab-'+panel));});
+window.addEventListener('hashchange',render);render();
+</script>
+</body></html>
