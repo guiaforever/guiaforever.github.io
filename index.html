@@ -1672,7 +1672,6 @@
         const flare = '<div class="info-card addon-card" data-addon="flareui"><strong>FlareUI</strong><small>Mejora modular de la interfaz original: barras, marcos, HUD, chat y tooltips sin reemplazar por completo el estilo de Blizzard.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/flareui" target="_blank" rel="noopener noreferrer">Descargar FlareUI ↗</a></div>';
         sectionContent = (tabs.imprescindibles ? (() => { const body = tabs.imprescindibles.body; const end = body.lastIndexOf("</div>"); return end >= 0 ? body.slice(0, end) + flare + body.slice(end) : body + flare; })() : '<div class="two-column">' + flare + '</div>');
       } else if (hasTabs) {
-      if (hasTabs) {
         sectionContent = `
           <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
             ${tabKeys.map((key, index) => `<button type="button" role="tab" aria-selected="${index === 0 ? "true" : "false"}" class="${index === 0 ? "active" : ""}" data-tab="${key}">${tabs[key].title}</button>`).join("")}
