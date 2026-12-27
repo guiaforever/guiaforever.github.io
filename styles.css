@@ -887,3 +887,51 @@ body { font-size:16px; }
 .rating-item:first-child[data-score="3"] .rating-segment.filled { background:#f39a18; }
 .rating-item:first-child[data-score="4"] .rating-segment.filled,
 .rating-item:first-child[data-score="5"] .rating-segment.filled { background:#e32727; }
+
+
+/* Indicadores de puntuación circulares, con identidad visual propia. */
+.rating-bar {
+  display:flex !important;
+  align-items:center;
+  gap:10px !important;
+  height:18px !important;
+}
+.rating-segment {
+  width:15px !important;
+  height:15px !important;
+  flex:0 0 15px !important;
+  border-radius:50% !important;
+  background:#302a35 !important;
+  box-shadow:inset 0 1px 2px #0008, 0 0 0 1px #ffffff0a !important;
+}
+.rating-segment.filled { background:#d99a28 !important; }
+.rating-item[data-score="1"] .rating-segment.filled { background:#e32727 !important; }
+.rating-item[data-score="2"] .rating-segment.filled { background:#f39a18 !important; }
+.rating-item[data-score="3"] .rating-segment.filled { background:#e6d000 !important; }
+.rating-item[data-score="4"] .rating-segment.filled,
+.rating-item[data-score="5"] .rating-segment.filled { background:#138b22 !important; }
+.rating-item:first-child[data-score="1"] .rating-segment.filled { background:#138b22 !important; }
+.rating-item:first-child[data-score="2"] .rating-segment.filled { background:#e6d000 !important; }
+.rating-item:first-child[data-score="3"] .rating-segment.filled { background:#f39a18 !important; }
+.rating-item:first-child[data-score="4"] .rating-segment.filled,
+.rating-item:first-child[data-score="5"] .rating-segment.filled { background:#e32727 !important; }
+
+/* Fecha de actualización más discreta y separada del contenido principal. */
+.last-modified {
+  display:inline-flex !important;
+  align-items:center;
+  gap:5px;
+  margin-top:24px !important;
+  padding:6px 11px !important;
+  border-left:2px solid #a878d0;
+  border-radius:0 5px 5px 0;
+  background:#170d24;
+  color:#a99bb5 !important;
+  font-size:11px !important;
+  line-height:1.4 !important;
+}
+.last-modified time {
+  color:#c9b4d8 !important;
+  font-size:11px !important;
+  font-weight:600 !important;
+}
