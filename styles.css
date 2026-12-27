@@ -1578,3 +1578,16 @@ body { font-size:16px; }
     box-shadow:0 0 0 5px #160d20 !important;
   }
 }
+
+
+/* Ajuste final de la taza: subirla y alinear visualmente su base con el texto. */
+.hero-actions > .support-banner {
+  align-items:center !important;
+}
+.hero-actions > .support-banner .support-cup {
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  line-height:1 !important;
+  transform:translate(5px,-3px) !important;
+}
