@@ -427,7 +427,7 @@
     }
     .hero {
       background-color: #0b0613;
-      background-image: linear-gradient(90deg, #090511 0%, #090511e8 36%, #09051188 75%, #09051144 100%), var(--hero-image);
+
     }
     .page-hero { background: linear-gradient(120deg, #1c0b29, #100719 65%, #090511); border-bottom: 1px solid #572866; }
     .page-hero h1, .hero h1, .article h2, .article h3, .side-box h3 { color: var(--gold-light); }
@@ -468,7 +468,7 @@
       background-color:#170d24 !important; border-color:#51265f !important;
     }
     .hero,.page-hero { background-color:#0c0615; }
-    .hero { background-image:linear-gradient(90deg,#090511 0%,#090511e8 38%,#09051177 100%),var(--hero-image); }
+
     .page-hero { background-image:radial-gradient(ellipse at 15% 0%,#42104e 0,transparent 60%),linear-gradient(120deg,#1c0b29,#100719 68%,#090511); }
     .article h2,.article h3,.article h4,.side-box h3,.page-hero h1,.hero h1,
     .brand-name,.info-card strong,.build-card strong { color:#ffd27a; }
@@ -795,3 +795,30 @@
   background: linear-gradient(145deg,#351746,#190c25);
   font: 700 21px 'Chakra Petch',sans-serif;
 }
+
+
+/* Restauración de recursos visuales y contraste. */
+.addon-card[data-addon="restedxp"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/2066/254/64/64/639257936596340972.png") !important; }
+.addon-card[data-addon="auctionator"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/1403/232/64/64/638909541952729618.png") !important; }
+.addon-card[data-addon="questie"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/351/162/64/64/637505206198965674.png") !important; }
+.addon-card[data-addon="oneforall"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/2151/847/64/64/639286533629970446.png") !important; }
+.addon-card[data-addon="leatrix-plus"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/483/32/64/64/637782408501667202.png") !important; }
+.addon-card[data-addon="leatrix-maps"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/483/28/64/64/637782408015473073.png") !important; }
+.addon-card[data-addon="pawn"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/320/97/64/64/637427080899696008.jpeg") !important; }
+.addon-card[data-addon="flareui"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/2106/737/64/64/639272312602401423.png") !important; }
+.addon-card::before { background-size:contain !important; background-position:center !important; background-repeat:no-repeat !important; }
+
+/* Tonos morados más profundos para mejorar la legibilidad. */
+.feature-card,.quick-card {
+  background:linear-gradient(145deg,#1d0c29 0%,#15091f 55%,#100719 100%) !important;
+  border-color:#4b245a !important;
+}
+.feature-card:hover,.quick-card:hover { background:linear-gradient(145deg,#281137 0%,#190b25 65%,#12081b 100%) !important; }
+.class-card { background:linear-gradient(145deg,#1d0c29 0%,#170a22 58%,#100719 100%) !important; border-color:#4b245a !important; }
+.class-card:hover { background:linear-gradient(145deg,#281137 0%,#1b0b27 62%,#12081b 100%) !important; }
+.content-layout,.guide-panel,.side-box,.info-card,.build-card { background-color:#110819 !important; border-color:#432050 !important; }
+.guide-panel { background-color:#100718 !important; }
+.guide-tabs { background:linear-gradient(145deg,#14091d,#0e0615) !important; border-color:#432050 !important; }
+.guide-tabs button,.notice,.support-banner,.build-card a { background-color:#190b24 !important; }
+.article pre,.guide-panel pre,.talent-frame-wrap,.talent-frame,.foreverdb-build-frame { background-color:#09040f !important; }
+.page-hero { background:radial-gradient(ellipse at 15% 0%,#32103d 0,transparent 60%),linear-gradient(120deg,#170922,#0e0615 68%,#090511) !important; }
