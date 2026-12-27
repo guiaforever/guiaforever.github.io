@@ -801,7 +801,7 @@
 .addon-card[data-addon="restedxp"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/2066/254/64/64/639257936596340972.png") !important; }
 .addon-card[data-addon="auctionator"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/1403/232/64/64/638909541952729618.png") !important; }
 .addon-card[data-addon="questie"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/351/162/64/64/637505206198965674.png") !important; }
-.addon-card[data-addon="oneforall"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/2151/847/64/64/639286533629970446.png") !important; }
+.addon-card[data-addon="oneforall"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/2151/847/256/256/639286533629970446.png") !important; }
 .addon-card[data-addon="leatrix-plus"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/483/32/64/64/637782408501667202.png") !important; }
 .addon-card[data-addon="leatrix-maps"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/483/28/64/64/637782408015473073.png") !important; }
 .addon-card[data-addon="pawn"]::before { background-image:url("https://media.forgecdn.net/avatars/thumbnails/320/97/64/64/637427080899696008.jpeg") !important; }
