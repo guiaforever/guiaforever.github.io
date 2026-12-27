@@ -779,3 +779,19 @@
         margin:0 auto !important;
       }
     }
+
+
+/* Fallback local para iconos de clase si falla el CDN externo. */
+.class-card.icon-fallback::before {
+  content: attr(data-class-icon);
+  display: grid;
+  place-items: center;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  border: 1px solid #75408a;
+  border-radius: 9px;
+  color: #ffd27a;
+  background: linear-gradient(145deg,#351746,#190c25);
+  font: 700 21px 'Chakra Petch',sans-serif;
+}
