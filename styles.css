@@ -1625,3 +1625,44 @@ body { font-size:16px; }
   background:#173d2a !important;
   color:#baf2c5 !important;
 }
+
+
+/* Botón copiar: anclado arriba a la derecha, discreto y acorde al branding. */
+.guide-panel[data-panel="macros"] pre {
+  position:relative !important;
+  padding:18px 112px 16px 16px !important;
+}
+.guide-panel[data-panel="macros"] pre .macro-copy {
+  position:absolute !important;
+  top:10px !important;
+  right:10px !important;
+  left:auto !important;
+  z-index:2 !important;
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  min-width:76px !important;
+  min-height:29px !important;
+  padding:5px 12px !important;
+  border:1px solid rgba(177,137,211,.28) !important;
+  border-radius:999px !important;
+  background:linear-gradient(135deg,#39234b,#2a1938) !important;
+  color:#e8cf91 !important;
+  font:600 12px/1.2 inherit !important;
+  box-shadow:0 2px 7px rgba(0,0,0,.22) !important;
+  cursor:pointer !important;
+}
+.guide-panel[data-panel="macros"] pre .macro-copy:hover {
+  background:linear-gradient(135deg,#4a2d60,#38234b) !important;
+  border-color:rgba(205,171,111,.5) !important;
+}
+.guide-panel[data-panel="macros"] pre .macro-copy.copied {
+  background:#244333 !important;
+  border-color:rgba(125,190,143,.4) !important;
+  color:#c6edcf !important;
+}
+
+/* Eliminar la taza del botón de apoyo: evita una alineación inconsistente. */
+.hero-actions .support-cup {
+  display:none !important;
+}
