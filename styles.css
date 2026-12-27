@@ -1234,3 +1234,43 @@ body { font-size:16px; }
 .guide-panel[data-panel="habilidades"] .skill-card strong { color:#ffd27a !important; }
 .guide-panel[data-panel="habilidades"] .skill-card small { color:#cbbbd3 !important; }
 .guide-panel[data-panel="habilidades"] .skill-card em { color:#d8b45e !important; }
+
+/* Emblema de cada sección/clase: identidad propia sobre el arte compartido. */
+.page-hero::before {
+  content:"" !important;
+  position:absolute !important;
+  z-index:0 !important;
+  right:5% !important;
+  top:50% !important;
+  width:clamp(150px,24vw,280px) !important;
+  height:clamp(150px,24vw,280px) !important;
+  transform:translateY(-50%) !important;
+  background-position:center !important;
+  background-repeat:no-repeat !important;
+  background-size:contain !important;
+  opacity:.24 !important;
+  filter:drop-shadow(0 8px 30px #000b) saturate(.85) !important;
+  pointer-events:none !important;
+}
+.page-hero[data-hero="warrior"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_warrior.jpg"); }
+.page-hero[data-hero="paladin"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_paladin.jpg"); }
+.page-hero[data-hero="hunter"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_hunter.jpg"); }
+.page-hero[data-hero="rogue"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_rogue.jpg"); }
+.page-hero[data-hero="priest"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_priest.jpg"); }
+.page-hero[data-hero="shaman"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_shaman.jpg"); }
+.page-hero[data-hero="mage"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_mage.jpg"); }
+.page-hero[data-hero="warlock"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_warlock.jpg"); }
+.page-hero[data-hero="druid"]::before { background-image:url("https://wow.zamimg.com/images/wow/icons/large/classicon_druid.jpg"); }
+.page-hero[data-hero="hardcore"]::before {
+  content:"⚔" !important; display:grid; place-items:center;
+  color:#e5a0a0; font:900 clamp(150px,22vw,250px)/1 Georgia,serif;
+  opacity:.19 !important; text-shadow:0 10px 50px #a22;
+}
+.page-hero[data-hero="addons"]::before {
+  content:"✣" !important; display:grid; place-items:center;
+  color:#9dc9e6; font:900 clamp(150px,22vw,250px)/1 sans-serif;
+  opacity:.22 !important; text-shadow:0 10px 50px #369;
+}
+@media(max-width:650px) {
+  .page-hero::before { right:-30px !important; opacity:.17 !important; }
+}
