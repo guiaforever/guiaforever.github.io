@@ -997,7 +997,7 @@ body { font-size:16px; }
 .article .two-column > .info-card {
   position:relative; isolation:isolate; overflow:hidden;
   min-height:170px; display:flex; flex-direction:column; justify-content:flex-end;
-  background:#100718 !important;
+  background:transparent !important;
 }
 .article .two-column > .info-card::before {
   content:""; position:absolute; z-index:-2; inset:-5px;
