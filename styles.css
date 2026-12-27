@@ -1890,3 +1890,42 @@ body { font-size:16px; }
 .guide-panel[data-panel="builds"].hidden:has(.build-modal.is-open) {
   display:block !important;
 }
+
+/* Ajuste de CTA: sin halos ni glow dorado bajo los botones. */
+.button,
+button.button,
+.hero-actions > .button,
+.hero-actions > a,
+.build-modal-trigger.button,
+.guide-panel[data-panel="builds"] .build-modal-trigger,
+.guide-panel[data-panel="macros"] pre .macro-copy {
+  box-shadow:none !important;
+  filter:none !important;
+  text-shadow:none !important;
+}
+
+/* Ver build y Copiar usan el acabado violeta/dorado de «Apoyar Guía Forever». */
+.build-modal-trigger.button,
+.guide-panel[data-panel="builds"] .build-modal-trigger,
+.guide-panel[data-panel="macros"] pre .macro-copy {
+  color:#ffd27a !important;
+  background:#21102f !important;
+  border:1px solid #75408a !important;
+  border-radius:9px !important;
+  font-weight:800 !important;
+}
+.build-modal-trigger.button:hover,
+.guide-panel[data-panel="builds"] .build-modal-trigger:hover,
+.guide-panel[data-panel="macros"] pre .macro-copy:hover {
+  color:#ffe0a0 !important;
+  background:#351543 !important;
+  border-color:#d28a3b !important;
+  box-shadow:none !important;
+  filter:none !important;
+}
+.guide-panel[data-panel="macros"] pre .macro-copy.copied {
+  color:#c6edcf !important;
+  background:#173d2a !important;
+  border-color:#64bd79 !important;
+  box-shadow:none !important;
+}
