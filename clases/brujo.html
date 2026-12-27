@@ -18,7 +18,10 @@
        Colores, tipografía, navegación, tarjetas y tooltips.
        ========================================================= -->
   <link rel="stylesheet" href="../styles.css">
-</head><body><header class="site-header">
+</head>
+
+<body>
+  <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="/">
         <img class="brand-logo" src="../guia-forever-logo.png" alt="Logo de Guía Forever">
@@ -34,162 +37,400 @@
         <a href="/" data-nav="inicio">Inicio</a>
         <div class="nav-dropdown">
           <button class="nav-trigger" type="button">Clases ▾</button>
-          <div class="dropdown-menu" id="classDropdown"><a href="/clases/guerrero.html">Guerrero</a><a href="/clases/paladin.html">Paladín</a><a href="/clases/cazador.html">Cazador</a><a href="/clases/picaro.html">Pícaro</a><a href="/clases/sacerdote.html">Sacerdote</a><a href="/clases/chaman.html">Chamán</a><a href="/clases/mago.html">Mago</a><a href="/clases/brujo.html">Brujo</a><a href="/clases/druida.html">Druida</a></div>
+          <div class="dropdown-menu" id="classDropdown"><a href="/clases/guerrero.html">Guerrero</a><a
+              href="/clases/paladin.html">Paladín</a><a href="/clases/cazador.html">Cazador</a><a
+              href="/clases/picaro.html">Pícaro</a><a href="/clases/sacerdote.html">Sacerdote</a><a
+              href="/clases/chaman.html">Chamán</a><a href="/clases/mago.html">Mago</a><a
+              href="/clases/brujo.html">Brujo</a><a href="/clases/druida.html">Druida</a></div>
         </div>
         <a href="/lore/" data-nav="lore">Lore</a>
         <a href="/hardcore/" data-nav="hardcore">Hardcore</a>
         <a href="/addons/" data-nav="addons">Addons</a>
       </nav>
     </div>
-  </header><main id="app">
-        <section class="page-hero" data-hero="warlock"><div class="shell">
-          <div class="breadcrumb">Clases / Brujo</div>
-          <h1><img class="" src="https://wow.zamimg.com/images/wow/icons/large/classicon_warlock.jpg" alt="Icono de Brujo" loading="lazy" onerror="this.style.visibility='hidden'"> Brujo</h1>
-          <p>Pactos oscuros y poder demoníaco.</p>
-          <p class="last-modified">Fecha de última modificación: <time datetime="2026-12-27">27 de diciembre de 2026</time></p>
-        </div></section>
+  </header>
+  <main id="app">
+    <section class="page-hero" data-hero="warlock">
+      <div class="shell">
+        <div class="breadcrumb">Clases / Brujo</div>
+        <h1><img class="" src="https://wow.zamimg.com/images/wow/icons/large/classicon_warlock.jpg" alt="Icono de Brujo"
+            loading="lazy" onerror="this.style.visibility='hidden'"> Brujo</h1>
+        <p>Pactos oscuros y poder demoníaco.</p>
+        <p class="last-modified">Fecha de última modificación: <time datetime="2026-12-27">27 de diciembre de
+            2026</time></p>
+      </div>
+    </section>
 
-        <div class="shell content-layout">
-          <article class="article">
-            <div class="kicker">Guía de clase</div>
-            <h2>Introducción</h2>
-            <p>El <strong>Brujo</strong> utiliza maldiciones, daño periódico y magia oscura, acompañado por demonios que aportan daño, control o capacidad para recibir golpes. Sus habilidades de drenaje y sus piedras de salud ofrecen recursos adicionales para sobrevivir, pero debe vigilar la salud, el maná y los fragmentos de alma. En Hardcore, controlar la amenaza de la mascota y evitar atraer enemigos extra es tan importante como elegir el demonio adecuado para cada situación.</p>
+    <div class="shell content-layout">
+      <article class="article">
+        <div class="kicker">Guía de clase</div>
+        <h2>Introducción</h2>
+        <p>El <strong>Brujo</strong> utiliza maldiciones, daño periódico y magia oscura, acompañado por demonios que
+          aportan daño, control o capacidad para recibir golpes. Sus habilidades de drenaje y sus piedras de salud
+          ofrecen recursos adicionales para sobrevivir, pero debe vigilar la salud, el maná y los fragmentos de alma. En
+          Hardcore, controlar la amenaza de la mascota y evitar atraer enemigos extra es tan importante como elegir el
+          demonio adecuado para cada situación.</p>
 
-            
-              <section class="class-ratings" aria-label="Valoración general de la clase">
-  <div class="ratings-heading"><h2>Valoración de la clase</h2><p>Escala de 1 a 5 · valoración orientativa para leveo y juego general en WoW Classic Forever.</p></div>
-  <div class="ratings-grid">
-    <div class="rating-item score-3" data-score="3">
-      <div class="rating-label"><h3>Dificultad</h3><span>3/5</span></div>
-      <div class="rating-bar difficulty" role="img" aria-label="Dificultad: 3 de 5"><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment"></span><span class="rating-segment"></span></div>
-    </div>
-    <div class="rating-item score-2" data-score="2">
-      <div class="rating-label"><h3>Movilidad</h3><span>2/5</span></div>
-      <div class="rating-bar " role="img" aria-label="Movilidad: 2 de 5"><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment"></span><span class="rating-segment"></span><span class="rating-segment"></span></div>
-    </div>
-    <div class="rating-item score-5" data-score="5">
-      <div class="rating-label"><h3>Daño a un solo objetivo</h3><span>5/5</span></div>
-      <div class="rating-bar " role="img" aria-label="Daño a un solo objetivo: 5 de 5"><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span></div>
-    </div>
-    <div class="rating-item score-4" data-score="4">
-      <div class="rating-label"><h3>Daño a múltiples objetivos</h3><span>4/5</span></div>
-      <div class="rating-bar " role="img" aria-label="Daño a múltiples objetivos: 4 de 5"><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment"></span></div>
-    </div>
-    <div class="rating-item score-4" data-score="4">
-      <div class="rating-label"><h3>Capacidad de supervivencia</h3><span>4/5</span></div>
-      <div class="rating-bar " role="img" aria-label="Capacidad de supervivencia: 4 de 5"><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment"></span></div>
-    </div>
-    <div class="rating-item score-3" data-score="3">
-      <div class="rating-label"><h3>Ritmo de juego</h3><span>3/5</span></div>
-      <div class="rating-bar " role="img" aria-label="Ritmo de juego: 3 de 5"><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment"></span><span class="rating-segment"></span></div>
-    </div>
-    <div class="rating-item score-4" data-score="4">
-      <div class="rating-label"><h3>Utilidad en grupo</h3><span>4/5</span></div>
-      <div class="rating-bar " role="img" aria-label="Utilidad en grupo: 4 de 5"><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment filled"></span><span class="rating-segment"></span></div>
-    </div>
-  </div>
-  <p class="ratings-note">En Dificultad, una puntuación alta indica mayor exigencia. En las demás categorías, una puntuación alta indica una mayor fortaleza.</p>
-</section>
-              <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
-                <button type="button" role="tab" aria-selected="true" class="active" data-tab="resumen">Resumen</button><button type="button" role="tab" aria-selected="false" class="" data-tab="leveling">Niveles</button><button type="button" role="tab" aria-selected="false" class="" data-tab="atributos">Atributos</button><button type="button" role="tab" aria-selected="false" class="" data-tab="habilidades">Habilidades</button><button type="button" role="tab" aria-selected="false" class="" data-tab="consejos">Consejos</button><button type="button" role="tab" aria-selected="false" class="" data-tab="macros">Macros</button>
+        <section class="class-ratings" aria-label="Valoración general de la clase">
+          <div class="ratings-heading">
+            <h2>Valoración de la clase</h2>
+          </div>
+          <div class="ratings-grid">
+            <div class="rating-item score-2" data-score="2">
+              <div class="rating-label">
+                <h3>Dificultad</h3><span>2/5</span>
               </div>
-              
-                <section class="guide-panel " role="tabpanel" data-panel="resumen">
-                  <h3>Resumen de la clase</h3><p>El Brujo desgasta a sus enemigos con maldiciones y daño periódico mientras utiliza un demonio para controlar la amenaza. Drenar vida convierte parte del daño en recuperación, y las piedras de salud ofrecen una curación instantánea adicional. El Abisario es una herramienta defensiva importante, aunque debe mantenerse vivo y con amenaza suficiente para proteger al personaje.</p><p>Aflicción y Demonología son opciones muy sólidas para subir de nivel. Aflicción favorece la eficiencia mediante daño periódico y drenajes; Demonología mejora la resistencia y utilidad del demonio. Destrucción puede infligir mucho daño directo, pero suele exigir más maná y control de amenaza.</p>
-                </section>
-              
-                <section class="guide-panel hidden" role="tabpanel" data-panel="leveling">
-                  <h3>Guía de subir de nivel</h3><p>Elige un demonio según la situación: el Abisario puede recibir daño y ayudarte a luchar contra un objetivo, el Diablillo aporta daño a distancia y el Súcubo ofrece control. Mantén la mascota en defensivo o pasivo según tu estilo y evita que ataque a objetivos no deseados.</p><details class="level-accordion"><summary>Niveles 1–19</summary><ul><li>Usa Corrupción y otras maldiciones de daño periódico; permite que el efecto haga su trabajo antes de gastar más maná.</li><li>Aprende a invocar al Abisario y a utilizar Sacrificio cuando sea necesario.</li><li>Recoge fragmentos de alma de enemigos adecuados, pero evita llenar todas las bolsas.</li><li>Usa Drenar vida cuando necesites recuperar salud, teniendo en cuenta que también consume tiempo de lanzamiento.</li></ul></details><details class="level-accordion"><summary>Niveles 20–39</summary><ul><li>Demonología mejora la mascota y puede hacer la progresión más estable.</li><li>Aprende Miedo, pero úsalo con cuidado: un enemigo que huye puede atraer a otros.</li><li>Crea piedras de salud y llévalas contigo.</li><li>Gestiona la amenaza del demonio; no uses todo el daño explosivo antes de que la mascota establezca control.</li></ul></details><details class="level-accordion"><summary>Niveles 40–60</summary><ul><li>Aflicción mantiene una buena eficiencia de maná en objetivos individuales.</li><li>La mascota debe tener habilidades entrenadas, rango adecuado y felicidad/salud si el sistema de Forever lo requiere.</li><li>En mazmorras, coordina Miedo y evita que un enemigo corra por pasillos con grupos adicionales.</li></ul></details>
-                </section>
-              
-                <section class="guide-panel hidden" role="tabpanel" data-panel="atributos">
-                  <h3>Atributos y equipo</h3><div class="priority-intro">★ Orden de prioridad <span>1 = más importante · continúa en orden descendente</span></div><p>Prioridad práctica para Brujo de leveo y Hardcore. El orden puede variar si juegas Demonología defensiva o Destrucción de daño.</p><div class="attribute-pills" aria-label="Prioridad de atributos"><span class="attribute-pill"><b>1</b>Aguante</span><span class="attribute-pill"><b>2</b>Intelecto</span><span class="attribute-pill"><b>3</b>Poder con hechizos</span><span class="attribute-pill"><b>4</b>Espíritu</span><span class="attribute-pill"><b>5</b>MP5</span><span class="attribute-pill"><b>6</b>Crítico de hechizos</span></div><h4>Equipo</h4><ul><li>Usa varita para terminar enemigos y ahorrar maná.</li><li>Conserva piezas de Aguante para zonas con enemigos que golpean fuerte.</li><li>El arma puede aportar estadísticas; no necesitas priorizar DPS físico mientras la mascota tanquea.</li><li>Ten piedras de salud y fragmentos de alma disponibles sin llenar todo el inventario.</li></ul>
-                </section>
-              
-                <section class="guide-panel hidden" role="tabpanel" data-panel="habilidades">
-                  <h3>Habilidades esenciales</h3><div class="skill-grid"><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/172" target="_blank" rel="noopener noreferrer">
-        <img src="https://www.foreverdb.app/data/v1/icons/136118" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
-        <span><strong>Corrupción</strong><small>Daño periódico eficiente que permite al Brujo seguir drenando o reposicionándose.</small><em>Ver habilidad en ForeverDB ↗</em></span>
-      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/689" target="_blank" rel="noopener noreferrer">
-        <img src="https://www.foreverdb.app/data/v1/icons/136169" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
-        <span><strong>Drenar vida</strong><small>Inflige daño y recupera salud. Úsalo para estabilizar, no cuando el enemigo te interrumpe constantemente.</small><em>Ver habilidad en ForeverDB ↗</em></span>
-      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/5782" target="_blank" rel="noopener noreferrer">
-        <img src="https://www.foreverdb.app/data/v1/icons/136183" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
-        <span><strong>Miedo</strong><small>Hace huir al enemigo. Puede salvarte o crear un pull mucho peor si no controlas el entorno.</small><em>Ver habilidad en ForeverDB ↗</em></span>
-      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/697" target="_blank" rel="noopener noreferrer">
-        <img src="https://www.foreverdb.app/data/v1/icons/136221" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
-        <span><strong>Invocar abisario</strong><small>Invoca un demonio resistente que puede protegerte. Vigila su amenaza y salud.</small><em>Ver habilidad en ForeverDB ↗</em></span>
-      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/6201" target="_blank" rel="noopener noreferrer">
-        <img src="https://www.foreverdb.app/data/v1/icons/135230" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
-        <span><strong>Crear piedra de salud</strong><small>Crea una curación de emergencia. Fabrica una antes de salir y revisa que lleves una.</small><em>Ver habilidad en ForeverDB ↗</em></span>
-      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/7812" target="_blank" rel="noopener noreferrer">
-        <img src="https://www.foreverdb.app/data/v1/icons/136184" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
-        <span><strong>Sacrificio</strong><small>El Abisario se sacrifica para otorgar un escudo. Es una herramienta temporal, no una solución permanente.</small><em>Ver habilidad en ForeverDB ↗</em></span>
-      </a></div>
-                </section>
-              
-                <section class="guide-panel hidden" role="tabpanel" data-panel="consejos">
-                  <h3>Consejos para Hardcore</h3><ul><li><strong>Elige bien el demonio:</strong> Abisario para seguridad y control; otras mascotas para utilidad concreta. No dejes que ataque grupos por su cuenta.</li><li><strong>Ten piedra de salud:</strong> créala antes de salir y úsala antes de que sea demasiado tarde.</li><li><strong>Miedo con espacio:</strong> no temas a un enemigo hacia un campamento, patrulla o puerta estrecha.</li><li><strong>Fragmentos de alma:</strong> mantén suficientes para invocar y crear piedra, pero deja espacio para botín.</li><li><strong>Gestiona vida y maná:</strong> Drenar vida puede mantenerte, pero si el enemigo pega demasiado fuerte, prioriza control y retirada.</li><li><strong>Sacrificio:</strong> si dependes del escudo, confirma que el Abisario está vivo y disponible antes de activar la habilidad.</li><li><strong>Evita DoT en enemigos que quieras controlar:</strong> daño periódico rompe Miedo y otros efectos de control.</li><li><strong>Consumibles:</strong> pociones de sanación, rapidez, acción libre y muñecos-diana complementan tus herramientas.</li><li><strong>En mazmorras:</strong> informa antes de usar Miedo; controla al demonio en pasillos y no envíes a la mascota a explorar.</li></ul>
-                <div class="advice-divider"></div>
-                  <h3>Consejos y estrategia</h3><p>El Brujo debe controlar simultáneamente salud, maná, fragmentos de alma y amenaza de la mascota. La mascota no es invulnerable: si muere en un pull complicado, el enemigo puede cambiar de objetivo justo cuando tú tienes menos recursos.</p><ul><li><strong>Daño periódico:</strong> aplica Corrupción y maldiciones con criterio. Evita colocar daño sobre objetivos que quieres mantener bajo Miedo o control.</li><li><strong>Mascota:</strong> mantén al Abisario en defensivo o pasivo según el pull. Ordena atacar solo cuando el objetivo esté elegido y hazlo seguir antes de moverte.</li><li><strong>Piedra de salud:</strong> créala antes de salir y comprueba que llevas una disponible. No la reserves indefinidamente.</li><li><strong>Fragmentos:</strong> conserva los necesarios para invocación y piedra, pero no llenes el inventario a costa de consumibles.</li><li><strong>Miedo:</strong> úsalo solo cuando sabes hacia dónde puede correr el enemigo. En mazmorras, acuerda el uso con el grupo.</li></ul>
-                </section>
-              
-                <section class="guide-panel hidden" role="tabpanel" data-panel="macros">
-                  <h3>Macros</h3><h4>Ordenar ataque al demonio</h4><pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>/petattack</code></pre><h4>Descarga de las sombras</h4><pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>#showtooltip Shadow Bolt
-/cast Shadow Bolt</code></pre><h4>Crear piedra de salud</h4><pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>#showtooltip Create Healthstone
-/cast Create Healthstone</code></pre><h4>Sacrificio del Abisario</h4><pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>#showtooltip Sacrifice
-/cast Sacrifice</code></pre><h4>Pasar mascota a pasivo y seguir</h4><pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>/petpassive
-/petfollow</code></pre>
-                </section>
-              
-                
-              
-            
-
-            <section class="talent-section">
-              <div class="kicker">Talentos y progresión</div>
-              <h2>Builds recomendadas</h2>
-              
-              <div class="build-grid build-grid-embeds wowhead-grid">
-                
-                  <div class="build-card build-embed-card wowhead-card"><span class="build-tag">Brujo · Recomendado</span><strong>Build recomendada — Supervivencia Hardcore</strong><p>Una de las mejores builds y más duraderas para Hardcore. Excelente supervivencia, con un 30% de reducción de daño permanente y la Súcubo como tanque.</p><a class="button build-modal-trigger" href="#build-modal-brujo-1" aria-haspopup="dialog">Ver build</a>
-                  
-                  </div>
-<div class="build-modal" id="build-modal-brujo-1" role="dialog" aria-modal="true" aria-label="Abrir build en ForeverDB ↗">
-                    <a class="build-modal-backdrop" href="#" aria-label="Cerrar ventana"></a>
-                    <div class="build-modal-dialog">
-                      <div class="build-modal-head"><strong>Build de talentos — Wowhead</strong><a class="build-modal-close" href="#" aria-label="Cerrar">×</a></div>
-                      <iframe class="wowhead-talent-embed" src="https://www.wowhead.com/forever/talent-calc/embed/warlock" title="Calculadora de talentos WoW Forever" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                      <div class="build-modal-fallback"><span>Si la calculadora no se muestra, ábrela directamente.</span><a class="wowhead-open" href="https://www.wowhead.com/forever/talent-calc/warlock" target="_blank" rel="noopener noreferrer">Abrir en Wowhead ↗</a></div>
-                    </div>
-                  </div>
-                
+              <div class="rating-bar difficulty" role="img" aria-label="Dificultad: 2 de 5"><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment"></span><span class="rating-segment"></span><span class="rating-segment"></span>
               </div>
-            </section>
+            </div>
+            <div class="rating-item score-2" data-score="2">
+              <div class="rating-label">
+                <h3>Movilidad</h3><span>2/5</span>
+              </div>
+              <div class="rating-bar " role="img" aria-label="Movilidad: 2 de 5"><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment"></span><span class="rating-segment"></span><span class="rating-segment"></span>
+              </div>
+            </div>
+            <div class="rating-item score-4" data-score="5">
+              <div class="rating-label">
+                <h3>Daño a un solo objetivo</h3><span>4/5</span>
+              </div>
+              <div class="rating-bar " role="img" aria-label="Daño a un solo objetivo: 4 de 5"><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment"></span></div>
+            </div>
+            <div class="rating-item score-4" data-score="4">
+              <div class="rating-label">
+                <h3>Daño a múltiples objetivos</h3><span>4/5</span>
+              </div>
+              <div class="rating-bar " role="img" aria-label="Daño a múltiples objetivos: 4 de 5"><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment"></span></div>
+            </div>
+            <div class="rating-item score-4" data-score="5">
+              <div class="rating-label">
+                <h3>Capacidad de supervivencia</h3><span>5/5</span>
+              </div>
+              <div class="rating-bar " role="img" aria-label="Capacidad de supervivencia: 5 de 5"><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment filled"></span></div>
+            </div>
+            <div class="rating-item score-4" data-score="4">
+              <div class="rating-label">
+                <h3>Ritmo de juego</h3><span>4/5</span>
+              </div>
+              <div class="rating-bar " role="img" aria-label="Ritmo de juego: 4 de 5"><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment"></span></div>
+            </div>
+            <div class="rating-item score-4" data-score="3">
+              <div class="rating-label">
+                <h3>Utilidad en grupo</h3><span>3/5</span>
+              </div>
+              <div class="rating-bar " role="img" aria-label="Utilidad en grupo: 3 de 5"><span
+                  class="rating-segment filled"></span><span class="rating-segment filled"></span><span
+                  class="rating-segment filled"></span><span class="rating-segment"></span><span
+                  class="rating-segment"></span></div>
+            </div>
+          </div>
 
-            
-              <h2>Progresión de armas y varitas</h2>
-              <p>Ruta orientativa de mejoras para subir de nivel. El orden usa el nivel mínimo de uso cuando ForeverDB lo publica; si el objeto no exige nivel, se indica el nivel aproximado de la misión que lo entrega. Los objetos se enlazan a ForeverDB y las etiquetas distinguen mazmorra, Quest, fabricación y facción.</p>
-              <div class="table-wrap"><table class="weapon-table">
-                <thead><tr><th>Objeto</th><th>Obtención / notas</th><th>Origen</th></tr></thead>
-                <tbody><tr><td><a href="https://www.foreverdb.app/en/forever/items/247789/novice-s-practice-wand" class="item-link " data-item="novice-practice-wand" target="_blank" rel="noopener noreferrer">Varita de práctica del novicio</a></td><td>Varita nueva de Forever fabricada con Encantamiento 1; receta conocida desde el inicio.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 1</span><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/11287/lesser-magic-wand" class="item-link common" data-item="lesser-magic-wand" target="_blank" rel="noopener noreferrer">Varita mágica inferior</a></td><td>Varita fabricada para ahorrar maná y terminar enemigos bajo el control del demonio.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 5–15</span><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/11288/greater-magic-wand" class="item-link uncommon" data-item="greater-magic-wand" target="_blank" rel="noopener noreferrer">Varita mágica superior</a></td><td>Mejora de varita de fabricación. Una de las actualizaciones tempranas más importantes para lanzadores.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 13–25</span><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/276888/quilboar-toothpick" class="item-link rare" data-item="quilboar-toothpick" target="_blank" rel="noopener noreferrer">Palillo de jabalí</a></td><td>Daga de mano principal nueva en Forever, +2 Intelecto y +2 Espíritu; recompensa de Chol'aruk the Ravener.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest (15+)</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/5252/wand-of-decay" class="item-link rare" data-item="wand-of-decay" target="_blank" rel="noopener noreferrer">Varita de la Decadencia</a></td><td>Recompensa de Beren's Peril en Bosque de Argénteos; exclusiva de la Horda.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest (16+)</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/6505/crescent-staff" class="item-link rare" data-item="crescent-staff" target="_blank" rel="noopener noreferrer">Bastón creciente</a></td><td>Bastón de dos manos de Leaders of the Fang; +6 Espíritu y +4 Aguante. Recompensa Horda de Cuevas de los Lamentos.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source source-dungeon">Mazmorra (17+)</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/7001/gravestone-scepter" class="item-link rare" data-item="gravestone-scepter" target="_blank" rel="noopener noreferrer">Cetro de lápida</a></td><td>Varita de Castillo de Colmillo Oscuro. Objetivo de mazmorra que puede superar a las varitas de fabricación.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra (18+)</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/5092/charred-razormane-wand" class="item-link " data-item="charred-razormane-wand" target="_blank" rel="noopener noreferrer">Varita chamuscada de los Razorfen</a></td><td>Botín de los Videntes Razormane en Los Baldíos; varita de fuego, requiere nivel 18.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 18+</span><span class="weapon-source source-world">Mundo / botín</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/11289/lesser-mystic-wand" class="item-link rare" data-item="lesser-mystic-wand" target="_blank" rel="noopener noreferrer">Varita mística inferior</a></td><td>Fabricada con Encantamiento 155; requiere nivel 26 y aporta +4 Intelecto.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 26+</span><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/7714/hypnotic-blade" class="item-link rare" data-item="hypnotic-blade" target="_blank" rel="noopener noreferrer">Hoja hipnótica</a></td><td>Daga de Monasterio Escarlata con estadísticas útiles para lanzadores.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra (30–40)</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/4547/gnomish-zapper" class="item-link rare" data-item="gnomish-zapper" target="_blank" rel="noopener noreferrer">Irradiador gnómico</a></td><td>Recompensa de Sunken Treasure; +4 Aguante y +3 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest (35+)</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/271799/desert-crawler-s-claw" class="item-link rare" data-item="desert-crawlers-claw" target="_blank" rel="noopener noreferrer">Garra de reptador del desierto</a></td><td>Daga nueva de Forever con +5 Intelecto y +2 Aguante; recompensa de Test Your Theory.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest (35+)</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/249144/twisted-nether-wand" class="item-link rare" data-item="twisted-nether-wand" target="_blank" rel="noopener noreferrer">Varita del Vacío Retorcido</a></td><td>Varita nueva de Forever fabricada con Encantamiento 185; requiere nivel 37 y aporta +6 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 37+</span><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/5239/blackbone-wand" class="item-link " data-item="blackbone-wand" target="_blank" rel="noopener noreferrer">Varita de hueso negro</a></td><td>Varita de vendedor en Orgrimmar, Ventormenta y Forjaz; requiere nivel 41.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 41+</span><span class="weapon-source source-class">Vendedor</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/249234/dreambough-wand" class="item-link rare" data-item="dreambough-wand" target="_blank" rel="noopener noreferrer">Varita de Brote Onírico</a></td><td>Varita nueva de Forever, requiere nivel 43; fabricada con Encantamiento 215 y aporta +7 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 43+</span><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/249232/lesser-eternal-wand" class="item-link rare" data-item="lesser-eternal-wand" target="_blank" rel="noopener noreferrer">Varita eterna inferior</a></td><td>Varita nueva de Forever, requiere nivel 49; fabricada con Encantamiento 245 y aporta +8 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 49+</span><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/249385/brilliant-wand" class="item-link rare" data-item="brilliant-wand" target="_blank" rel="noopener noreferrer">Varita brillante</a></td><td>Varita nueva de Forever fabricada con Encantamiento 275; requiere nivel 55 y aporta +7 Intelecto y +9 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 55+</span><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td><a href="https://www.foreverdb.app/en/forever/items/249237/greater-eternal-wand" class="item-link rare" data-item="greater-eternal-wand" target="_blank" rel="noopener noreferrer">Varita eterna superior</a></td><td>Varita nueva de Forever, requiere nivel 55; fabricada con Encantamiento 275 y aporta +9 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-level">Nivel 55+</span><span class="weapon-source source-class">Fabricación</span></div></td></tr></tbody>
-              </table></div>
-            
-          </article>
-
-
+        </section>
+        <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
+          <button type="button" role="tab" aria-selected="true" class="active"
+            data-tab="resumen">Resumen</button><button type="button" role="tab" aria-selected="false" class=""
+            data-tab="atributos">Atributos</button><button type="button" role="tab" aria-selected="false" class=""
+            data-tab="habilidades">Habilidades</button><button type="button" role="tab" aria-selected="false" class=""
+            data-tab="consejos">Consejos</button><button type="button" role="tab" aria-selected="false" class=""
+            data-tab="macros">Macros</button>
         </div>
-      </main><footer class="site-footer">
+
+        <section class="guide-panel " role="tabpanel" data-panel="resumen">
+          <h3>Resumen</h3>
+          <p>El Brujo desgasta a sus enemigos con maldiciones y daño periódico mientras utiliza un demonio para
+            controlar la amenaza. Drenar vida convierte parte del daño en recuperación, y las piedras de salud ofrecen
+            una curación instantánea adicional.</p>
+          <p>Aflicción y Demonología son opciones muy sólidas para subir de nivel. Aflicción favorece la eficiencia
+            mediante daño periódico y drenajes. Demonología mejora la resistencia y utilidad del demonio y es nuestro
+            build recomendado.</p>
+          <p>Elige un demonio según la situación: el Abisario puede recibir daño y ayudarte a luchar contra un objetivo,
+            el Diablillo aporta daño a distancia muy útil en mazmorras y el Súcubo ofrece control y daño a cuerpo.
+            Mantén la mascota en defensivo o pasivo según tu estilo y evita que ataque a objetivos no deseados.</p>
+          <p>Los demonios no necesitan comida ni tienen un sistema de felicidad, sin embargo, debes enseñarles nuevas
+            habilidades utilizando grimorios que venden los entrenadores de demonios en tu ciudad.</p>
+        </section>
+
+        <section class="guide-panel hidden" role="tabpanel" data-panel="atributos">
+          <h3>Atributos y equipo</h3>
+          <div class="attribute-pills" aria-label="Prioridad de atributos"><span
+              class="attribute-pill"><b>1</b>Aguante</span><span class="attribute-pill"><b>2</b>Intelecto</span><span
+              class="attribute-pill"><b>3</b>Poder con hechizos</span><span
+              class="attribute-pill"><b>4</b>Espíritu</span><span
+              class="attribute-pill"><b>5</b>Crítico de hechizos</span></div>
+          <h4>Equipo</h4>
+          <ul>
+            <li>Usa tu varita para terminar enemigos y ahorrar maná.</li>
+            <li>Tu arma aporta estadísticas; el daño del arma no importa para un Brujo.</li>
+            <li>Ten siempre contigo fragmentos de alma sin llenar todo tu inventario.</li>
+          </ul>
+        </section>
+
+        <section class="guide-panel hidden" role="tabpanel" data-panel="habilidades">
+          <h3>Habilidades esenciales</h3>
+          <div class="skill-grid"><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/172"
+              target="_blank" rel="noopener noreferrer">
+              <img src="https://www.foreverdb.app/data/v1/icons/136118" alt="" loading="lazy"
+                onerror="this.style.visibility='hidden'">
+              <span><strong>Corrupción</strong><small>Daño periódico que permite al Brujo seguir drenando o
+                  reposicionándose.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+            </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/689" target="_blank"
+              rel="noopener noreferrer">
+              <img src="https://www.foreverdb.app/data/v1/icons/136169" alt="" loading="lazy"
+                onerror="this.style.visibility='hidden'">
+              <span><strong>Drenar vida</strong><small>Inflige daño y recupera salud. Úsalo para estabilizar, no cuando
+                  el enemigo te interrumpe constantemente.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+            </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/5782" target="_blank"
+              rel="noopener noreferrer">
+              <img src="https://www.foreverdb.app/data/v1/icons/136183" alt="" loading="lazy"
+                onerror="this.style.visibility='hidden'">
+              <span><strong>Miedo</strong><small>Hace huir al enemigo. Puede salvarte o crear un pull mucho peor si no
+                  controlas el entorno.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+            </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/1714" target="_blank"
+              rel="noopener noreferrer">
+              <img src="https://www.foreverdb.app/data/v1/icons/136140" alt="" loading="lazy"
+                onerror="this.style.visibility='hidden'">
+              <span><strong>Maldicion de las lenguas</strong><small>Una maldición que hace que el enemigo tarde 50% más de tiempo en lanzar un hechizo.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+            </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/698" target="_blank"
+              rel="noopener noreferrer">
+              <img src="https://www.foreverdb.app/data/v1/icons/136223" alt="" loading="lazy"
+                onerror="this.style.visibility='hidden'">
+              <span><strong>Ritual de la invocación</strong><small>Crea un portal el cual te permite teletransportar a tus amigos desde cualquier lado del mundo a ti.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+            </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/7812" target="_blank"
+              rel="noopener noreferrer">
+              <img src="https://www.foreverdb.app/data/v1/icons/136184" alt="" loading="lazy"
+                onerror="this.style.visibility='hidden'">
+              <span><strong>Sacrificio</strong><small>El Abisario se sacrifica para otorgar un escudo temporal al Brujo.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+            </a></div>
+        </section>
+
+        <section class="guide-panel hidden" role="tabpanel" data-panel="consejos">
+          <h3>Consejos para Hardcore</h3>
+          <ul>
+            <li>Permite que tus hechizos de daño periódico hagan su trabajo y evita reutilizarlos antes de tiempo para no desperdiciar maná.</li>
+            <li>Consigue una varita lo antes posible. Las varitas aportan daño significativo y evitan que te quedes sin maná, sobre todo en niveles bajos.</li>
+            <li>Aprende <b>Miedo</b>, pero úsalo con cuidado: un enemigo que huye puede atraer a otros y no hay forma de controlar la dirección en la que va a correr.</li>
+            <li>Aprende a controlar a tu mascota y a utilizar hechizos como Sacrificio cuando sea necesario. Agrega acciones como llamar a tu mascota a un <i>macro</i>.</li>
+            <li>Aprende a invocar al Súcubo lo antes posible, es el demonio con mayor daño.</li>
+            <li><b>Marca demoniaca</b> permite que tu demonio tanquee al enemigo de manera más eficiente.</li>
+            <li>Aprende <b>Vínculo de alma</b>, esto te dará un 30% de reducción de daño permanente.</li>
+            <li><b>Pacto demoniaco</b> te permite obtener los beneficios de <b>Sacrificio demoniaco</b> y de <b>Vínculo
+                de alma</b> al mismo tiempo.</li>
+            <li>mantén suficientes <b>Fragmentos de alma</b> en tu inventario pero deja espacio
+              para botín.</li>
+          </ul>
+        </section>
+
+        <section class="guide-panel hidden" role="tabpanel" data-panel="macros">
+          <h3>Macros</h3>
+          <h4>Ordenar ataque al demonio</h4>
+          <pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>/petattack</code></pre>
+          <h4>Sacrificio del Abisario</h4>
+          <pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>#showtooltip Sacrifice
+/cast Sacrifice</code></pre>
+          <h4>Pasar mascota a pasivo y seguir</h4>
+          <pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>/petpassive
+/petfollow</code></pre>
+        </section>
+
+        <section class="talent-section">
+          <div class="kicker">Talentos</div>
+          <h2>Builds recomendadas</h2>
+
+          <div class="build-grid build-grid-embeds wowhead-grid">
+
+            <div class="build-card build-embed-card wowhead-card"><strong>Demonología</strong>
+              <p>Una de las mejores builds y más duraderas para Hardcore. Excelente supervivencia, con un 30% de
+                reducción de daño permanente y la Súcubo como tanque.</p><a class="button build-modal-trigger"
+                href="#build-modal-brujo-1" aria-haspopup="dialog">Ver build</a>
+
+            </div>
+            <div class="build-modal" id="build-modal-brujo-1" role="dialog" aria-modal="true"
+              aria-label="Abrir build en ForeverDB ↗">
+              <a class="build-modal-backdrop" href="#" aria-label="Cerrar ventana"></a>
+              <div class="build-modal-dialog">
+                <div class="build-modal-head"><strong>Demonología</strong><a class="build-modal-close"
+                    href="#" aria-label="Cerrar">×</a></div>
+                <iframe class="wowhead-talent-embed" src="https://www.wowhead.com/forever/talent-calc/embed/warlock/vohgvt0550002003-0055003201201301351_t0/1CGHkMddpQdsTdVw0CBGK1d"
+                  title="Calculadora de talentos WoW Forever" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div class="build-modal-fallback"><span>Si la calculadora no se muestra, ábrela directamente.</span><a
+                    class="wowhead-open" href="https://www.wowhead.com/forever/talent-calc/warlock" target="_blank"
+                    rel="noopener noreferrer">Abrir en Wowhead ↗</a></div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <h2>Progresión de armas y varitas</h2>
+        <p>Ruta orientativa de mejoras para subir de nivel.</p>
+        <div class="table-wrap">
+          <table class="weapon-table">
+            <thead>
+              <tr>
+                <th>Objeto</th>
+                <th>Obtención / notas</th>
+                <th>Origen</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/247789/novice-s-practice-wand"
+                    class="item-link " data-item="novice-practice-wand" target="_blank" rel="noopener noreferrer">Varita
+                    de práctica del novicio</a></td>
+                <td>Varita nueva en Forever fabricada con Encantamiento; receta conocida desde el inicio.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 1</span><span
+                      class="weapon-source source-class">Fabricación</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/11287/lesser-magic-wand"
+                    class="item-link common" data-item="lesser-magic-wand" target="_blank"
+                    rel="noopener noreferrer">Varita mágica inferior</a></td>
+                <td>Varita fabricada con Encantamiento; receta conocida en nivel 10.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 5–15</span><span
+                      class="weapon-source source-class">Fabricación</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/11288/greater-magic-wand"
+                    class="item-link uncommon" data-item="greater-magic-wand" target="_blank"
+                    rel="noopener noreferrer">Varita mágica superior</a></td>
+                <td>Varita fabricada con Encantamiento; receta conocida en nivel 110.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 13–25</span><span
+                      class="weapon-source source-class">Fabricación</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/5198/cookie-s-stirring-rod"
+                    class="item-link rare" data-item="cookie-s-stirring-rod" target="_blank"
+                    rel="noopener noreferrer">Vara para remover de Cocinitas</a></td>
+                <td>Botín de Cocinitas en Las Minas de la Muerte.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-quest">Quest (15+)</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/11289/lesser-mystic-wand" class="item-link rare"
+                    data-item="lesser-mystic-wand" target="_blank" rel="noopener noreferrer">Varita mística inferior</a>
+                </td>
+                <td>Varita fabricada con Encantamiento; receta conocida en nivel 175.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 26+</span><span
+                      class="weapon-source source-class">Fabricación</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/7001/gravestone-scepter" class="item-link rare"
+                    data-item="gravestone-scepter" target="_blank" rel="noopener noreferrer">Cetro de lápida</a></td>
+                <td>Recompensa de la misión Villanía de Blackfathom en Cavernas de Brazanegra</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra (18+)</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/4547/gnomish-zapper" class="item-link rare"
+                    data-item="gnomish-zapper" target="_blank" rel="noopener noreferrer">Irradiador gnómico</a></td>
+                <td>Recompensa de la misión El tesoro sumergido en Tierras Altas de Arathi.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-quest">Quest (35+)</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/5239/blackbone-wand" class="item-link "
+                    data-item="blackbone-wand" target="_blank" rel="noopener noreferrer">Varita de hueso negro</a></td>
+                <td>Varita de vendedor en Orgrimmar, Ventormenta y Forjaz; requiere nivel 41.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 41+</span><span
+                      class="weapon-source source-class">Vendedor</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/249232/lesser-eternal-wand"
+                    class="item-link rare" data-item="lesser-eternal-wand" target="_blank"
+                    rel="noopener noreferrer">Varita eterna inferior</a></td>
+                <td>Varita nueva en Forever fabricada con Encantamiento; receta conocida en nivel 245.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 49+</span><span
+                      class="weapon-source source-class">Fabricación</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/249237/greater-eternal-wand"
+                    class="item-link rare" data-item="greater-eternal-wand" target="_blank"
+                    rel="noopener noreferrer">Varita eterna superior</a></td>
+                <td>Varita nueva en Forever fabricada con Encantamiento; receta conocida en nivel 275.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 55+</span><span
+                      class="weapon-source source-class">Fabricación</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/17745/noxious-shooter"
+                    class="item-link rare" data-item="noxious-shooter" target="_blank"
+                    rel="noopener noreferrer">Pistola ponzoñosa</a></td>
+                <td>Recompensa de Noxxion en Maraudon.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 55+</span><span
+                      class="weapon-source source-class">Fabricación</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="https://www.foreverdb.app/en/forever/items/249385/brilliant-wand" class="item-link rare"
+                    data-item="brilliant-wand" target="_blank" rel="noopener noreferrer">Varita brillante</a></td>
+                <td>Varita nueva de Forever fabricada con Encantamiento 275; requiere nivel 55 y aporta +7 Intelecto y
+                  +9 poder con hechizos.</td>
+                <td>
+                  <div class="weapon-pills"><span class="weapon-source source-level">Nivel 55+</span><span
+                      class="weapon-source source-class">Fabricación</span></div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </article>
+
+    </div>
+  </main>
+  <footer class="site-footer">
     <div class="shell footer-row">
       <div>
-        <div class="footer-brand"><span style="font-family: &quot;Chakra Petch&quot;, Manrope, sans-serif; font-size: 17px; font-weight: 600; letter-spacing: 0.255px; background-color: rgb(13, 7, 22);">Guía Forever</span></div><span style="color: rgb(203, 187, 216); font-size: 9px; letter-spacing: 1.55px; text-transform: uppercase; background-color: rgb(13, 7, 22);">Guías, consejos, lore y más<br>Copyright 2027.</span></div>
-      <div style="font-family: &quot;Chakra Petch&quot;, Manrope, sans-serif; letter-spacing: 0.255px; background-color: rgb(13, 7, 22);">
+        <div class="footer-brand"><span
+            style="font-family: &quot;Chakra Petch&quot;, Manrope, sans-serif; font-size: 17px; font-weight: 600; letter-spacing: 0.255px; background-color: rgb(13, 7, 22);">Guía
+            Forever</span></div><span
+          style="color: rgb(203, 187, 216); font-size: 9px; letter-spacing: 1.55px; text-transform: uppercase; background-color: rgb(13, 7, 22);">Guías,
+          consejos, lore y más<br>Copyright 2027.</span>
+      </div>
+      <div
+        style="font-family: &quot;Chakra Petch&quot;, Manrope, sans-serif; letter-spacing: 0.255px; background-color: rgb(13, 7, 22);">
         Proyecto fan-made, no afiliado con Blizzard Entertainment.<br>
-        ¿Quieres apoyar al desarrollo? <a class="text-link" href="https://ko-fi.com/guiaforever" target="_blank" rel="noopener">Ko-fi</a><br>
+        ¿Quieres apoyar al desarrollo? <a class="text-link" href="https://ko-fi.com/guiaforever" target="_blank"
+          rel="noopener">Ko-fi</a><br>
         ¿Notas algún error? <a class="text-link" href="mailto:snkio@icloud.com">Contáctanos</a>
       </div>
     </div>
-  </footer><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));
+  </footer>
+  <script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));
 let buildModalScrollY=0;
 document.addEventListener("click",event=>{
  const trigger=event.target.closest(".build-modal-trigger");
