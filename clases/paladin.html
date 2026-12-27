@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090511">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Guía de Paladín | Guía Forever</title><meta name="description" content="Guía de Paladín para WoW Forever.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- =========================================================
+       GUÍA FOREVER | ESTILOS
+       Colores, tipografía, navegación, tarjetas y tooltips.
+       ========================================================= -->
+  <link rel="stylesheet" href="/styles.css">
+</head><body><header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="/guia-forever-logo.png" alt="Logo de Guía Forever">
+        <span>
+          <span class="brand-name">Guía Forever</span>
+          <span class="brand-subtitle">Guías, consejos, lore y más</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="/" data-nav="inicio">Inicio</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button">Clases ▾</button>
+          <div class="dropdown-menu" id="classDropdown"><a href="/clases/warrior.html">Guerrero</a><a href="/clases/paladin.html">Paladín</a><a href="/clases/hunter.html">Cazador</a><a href="/clases/rogue.html">Pícaro</a><a href="/clases/priest.html">Sacerdote</a><a href="/clases/shaman.html">Chamán</a><a href="/clases/mage.html">Mago</a><a href="/clases/warlock.html">Brujo</a><a href="/clases/druid.html">Druida</a></div>
+        </div>
+        <a href="/lore/" data-nav="lore">Lore</a>
+        <a href="/hardcore/" data-nav="hardcore">Hardcore</a>
+        <a href="/addons/" data-nav="addons">Addons</a>
+      </nav>
+    </div>
+  </header><main id="app">
+        <section class="page-hero"><div class="shell">
+          <div class="breadcrumb">Clases / Paladín</div>
+          <h1><img class="" src="https://wow.zamimg.com/images/wow/icons/large/classicon_paladin.jpg" alt="Icono de Paladín" loading="lazy" onerror="this.style.visibility='hidden'"> Paladín</h1>
+          <p>La luz como escudo y como arma.</p>
+        </div></section>
+
+        <div class="shell content-layout">
+          <article class="article">
+            <div class="kicker">Guía de clase</div>
+            <h2>Introducción</h2>
+            <p>El <strong>Paladín</strong> combina combate cuerpo a cuerpo, sanación y herramientas defensivas basadas en el poder de la Luz. Puede adaptarse a distintos roles gracias a sus ramas Sagrado, Protección y Retribución: sanar a sus aliados, resistir el daño como tanque o enfrentarse a sus enemigos con armas y bendiciones. Su principal limitación es el maná, por lo que administrar los recursos y reservar habilidades para emergencias resulta fundamental en Hardcore.</p>
+
+            
+              <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
+                <button type="button" role="tab" aria-selected="true" class="active" data-tab="resumen">Resumen de la clase</button><button type="button" role="tab" aria-selected="false" class="" data-tab="leveling">Guía de subir de nivel</button><button type="button" role="tab" aria-selected="false" class="" data-tab="atributos">Atributos y equipo</button><button type="button" role="tab" aria-selected="false" class="" data-tab="habilidades">Habilidades esenciales</button><button type="button" role="tab" aria-selected="false" class="" data-tab="hardcore">Consejos para Hardcore</button><button type="button" role="tab" aria-selected="false" class="" data-tab="macros">Macros</button><button type="button" role="tab" aria-selected="false" class="" data-tab="estrategia">Consejos y estrategia</button>
+              </div>
+              
+                <section class="guide-panel " role="tabpanel" data-panel="resumen">
+                  <h3>Resumen de la clase</h3><p>El Paladín es una clase híbrida que combina daño cuerpo a cuerpo, bendiciones, auras, sanación y defensas muy potentes. Su recurso es el maná, por lo que el ritmo de combate y el uso de Sentencia importan tanto como el daño del arma. Puede recuperarse de errores que serían letales para otras clases, pero gastar todo el maná en daño deja al personaje sin capacidad de curarse.</p><p>Retribución es la ruta más cómoda para subir de nivel en solitario; Protección puede funcionar para mazmorras y Sagrado para sanar grupos. El Paladín no debe confundirse con una clase invulnerable: Escudo divino tiene reutilización larga, puede impedir atacar mientras está activo y no resuelve todas las mecánicas.</p><h4>Fortalezas</h4><ul><li>Gran supervivencia mediante curas, bendiciones y defensas.</li><li>Puede limpiar venenos y enfermedades con herramientas específicas.</li><li>Puede apoyar a grupos con bendiciones y auras sin cambiar de equipo.</li></ul><h4>Limitaciones</h4><ul><li>Daño de subida de nivel más lento que clases especializadas.</li><li>Gestión de maná y dependencia de golpes automáticos.</li><li>Movilidad limitada: planifica rutas y evita pulls que requieran escapar rápidamente.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="leveling">
+                  <h3>Guía de subir de nivel</h3><p>Retribución es la elección más práctica para progresar. El combate gira en torno a mantener un sello apropiado, golpear con el arma y usar Sentencia con criterio. No conviertas cada enemigo en una secuencia de hechizos caros: el Paladín necesita maná para curarse después de un pull malo.</p><h4>Niveles 1–19</h4><ul><li>Aprende los sellos y sentencias disponibles y compara su coste de maná con el tiempo que ahorran.</li><li>Usa Sello de rectitud como opción sencilla de daño estable.</li><li>Mantén una bendición adecuada: Poder para daño físico, Sabiduría si el maná es tu limitación o protección situacional.</li><li>Entrena Primeros auxilios y usa vendas cuando sea seguro.</li></ul><h4>Niveles 20–39</h4><ul><li>Invierte en Retribución para mejorar el daño de arma y la frecuencia de críticos.</li><li>Usa Martillo de justicia para interrumpir o crear una ventana de curación/retirada.</li><li>Aprende a reservar Bendición de protección para daño físico o para rescatar a un aliado.</li><li>Exorcismo es útil contra no-muertos y demonios, pero vigila el gasto de maná.</li></ul><h4>Niveles 40–60</h4><ul><li>Con una montura y mejor equipo, la movilidad mejora, pero el coste de maná sigue siendo importante.</li><li>En mazmorras, define si vas a curar, tanquear o hacer daño y lleva equipo acorde.</li><li>Conserva Escudo divino para una emergencia real; no lo gastes para ahorrar unos segundos.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="atributos">
+                  <h3>Atributos y equipo</h3><div class="priority-intro">★ Orden de prioridad <span>1 = más importante · continúa en orden descendente</span></div><p>Prioridad para Retribución en solitario; cambia el orden si tu objetivo principal es sanar o tanquear.</p><ol><li><strong>Daño del arma / velocidad adecuada:</strong> gran parte del daño procede de ataques automáticos y efectos de sello. Una mejora de arma puede ser más valiosa que varias piezas menores.</li><li><strong>Fuerza:</strong> aumenta poder de ataque cuerpo a cuerpo y mejora la presión sostenida.</li><li><strong>Aguante:</strong> aumenta la salud y es especialmente importante en Hardcore, donde una curación puede necesitar tiempo para lanzarse.</li><li><strong>Intelecto:</strong> amplía el maná y ayuda a mantener curas, bendiciones y habilidades.</li><li><strong>Espíritu:</strong> ayuda a regenerar maná fuera de la regla de cinco segundos; útil cuando alternas golpes y pausas.</li><li><strong>Agilidad / crítico:</strong> aporta armadura y críticos, pero suele quedar detrás de Fuerza y Aguante.</li></ol><h4>Equipo</h4><ul><li>Usa placas cuando estén disponibles, pero no rechaces una pieza de malla o cuero si ofrece una mejora grande.</li><li>Conserva un conjunto con Intelecto para curar mazmorras.</li><li>Para tanqueo, prioriza armadura, Aguante y defensa; el daño no sirve si pierdes el control del grupo.</li><li>Evita comparar únicamente el nivel del objeto: revisa el total de estadísticas y el tipo de contenido.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="habilidades">
+                  <h3>Habilidades esenciales</h3><p>Las fichas enlazan a ForeverDB para revisar los rangos y los datos del hechizo.</p><div class="skill-grid"><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/20271" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135959" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Sentencia</strong><small>Libera el efecto del sello activo. Úsala cuando el daño inmediato compense su coste de maná.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/19750" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135907" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Destello de luz</strong><small>Curación rápida y eficiente para estabilizarte o ayudar a un compañero.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/853" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135963" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Martillo de justicia</strong><small>Aturde al objetivo. Puede interrumpir lanzamientos y darte tiempo para curarte o retirarte.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/642" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135896" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Escudo divino</strong><small>Defensa extrema temporal. Úsala para sobrevivir, no como sustituto de una retirada planificada.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/1022" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135964" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Bendición de protección</strong><small>Protege de ataques físicos durante su duración. No protege frente a todo tipo de daño y puede cambiar la amenaza.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/879" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135903" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Exorcismo</strong><small>Hechizo ofensivo especialmente útil contra no-muertos y demonios.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a></div>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="hardcore">
+                  <h3>Consejos para Hardcore</h3><ul><li>Reserva maná suficiente para una curación. No gastes el último porcentaje en una Sentencia que no necesitas.</li><li>Usa Bendición de protección para sobrevivir a daño físico o liberar a un aliado, pero recuerda que puede afectar a la amenaza del grupo.</li><li>Martillo de justicia puede interrumpir lanzamientos peligrosos; no lo gastes en enemigos débiles si estás entrando a una zona desconocida.</li><li>Escudo divino es una de las mejores herramientas de emergencia, pero tiene reutilización larga y no te permite resolver cualquier combate.</li><li>Aprende qué efectos puedes limpiar con Limpiar y qué efectos requieren otro tipo de respuesta.</li><li>Lleva pociones de maná y sanación, además de comida. Las pociones son más valiosas cuando se usan antes de que la situación sea irrecuperable.</li><li>En mazmorras, avisa antes de usar bendiciones que cambien la amenaza o inmunidades; no provoques cambios de objetivo inesperados.</li><li>Si vas a tanquear, ten escudo equipado y practica cómo generar amenaza con Consagración sin atraer grupos fuera de control.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="macros">
+                  <h3>Macros</h3><h4>Sentencia con ataque automático</h4><pre><code>#showtooltip Judgement
+/startattack
+/cast Judgement</code></pre><h4>Martillo de justicia</h4><pre><code>#showtooltip Hammer of Justice
+/stopcasting
+/cast Hammer of Justice</code></pre><h4>Curación con mouseover o sobre ti</h4><pre><code>#showtooltip Flash of Light
+/cast [@mouseover,help,nodead][help,nodead][@player] Flash of Light</code></pre><h4>Limpiar sobre mouseover</h4><pre><code>#showtooltip Cleanse
+/cast [@mouseover,help,nodead][help,nodead][@player] Cleanse</code></pre><p class="muted">Cambia los nombres por los de tu cliente. Comprueba que los modificadores mouseover estén admitidos por el cliente Forever.</p>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="estrategia">
+                  <h3>Consejos y estrategia</h3><p>El Paladín destaca cuando prepara el combate antes de que empiece. Elige una bendición y un aura según la zona, mantén el sello que corresponda a tu arma y evita gastar maná en Sentencias que no aceleran realmente el combate.</p><ul><li><strong>Sellos:</strong> aprende el tiempo de duración y el coste de cada sello. Sentencia consume el sello activo, por lo que conviene sincronizarla con el momento en que necesitas daño o utilidad.</li><li><strong>Curación:</strong> usa curas eficientes para recuperar salud después de un combate y reserva Destello de luz para una emergencia o daño rápido.</li><li><strong>Utilidad:</strong> Bendición de libertad, protección y Limpiar resuelven problemas distintos. Aprende qué efectos son físicos, mágicos, venenos o enfermedades.</li><li><strong>Contra no-muertos:</strong> Exorcismo y Cólera sagrada pueden ser valiosos, pero no vacíes el maná solo por acelerar un enemigo sencillo.</li><li><strong>En grupo:</strong> coordina bendiciones, auras y función. Si vas a tanquear, usa escudo y habilidades de amenaza; si curas, cambia a equipo con Intelecto y poder de sanación.</li></ul>
+                </section>
+              
+            
+
+            <section class="talent-section">
+              <div class="kicker">Talentos y progresión</div>
+              <h2>Builds recomendadas</h2>
+              
+              <div class="build-grid build-grid-embeds wowhead-grid">
+                
+                  <div class="build-card build-embed-card wowhead-card"><span class="build-tag">Paladín · Recomendado</span><strong>Build recomendada</strong><p>Configuración recomendada para progresar con Paladín.</p><img class="warrior-build-image" src="./paladin-recomendado.webp" alt="Paladín recomendado" loading="lazy" width="1400" height="640"><a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/paladin?build=yyyyyBBBAAGGFCCJJJICMMMLKNNNNNO1111144444hhhhhjjj33" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a></div>
+                  <div class="build-card build-embed-card wowhead-card"><span class="build-tag">Paladín · Experimental</span><strong>Shockadin — Daño y sanación</strong><p>Build experimental que permite sanar en mazmorras y hacer daño. Una alternativa divertida para jugadores con más experiencia que quieren cumplir múltiples roles. Su daño es muy bueno.</p><img class="warrior-build-image" src="./paladin-shockadin.webp" alt="Paladín Shockadin" loading="lazy" width="1400" height="640"><a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/paladin?build=1111144444883359956bdcczzzzzBBBAAGGFCCJJJICMMMhhhhh" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a></div>
+                
+              </div>
+            </section>
+
+            
+              <h2>Progresión de armas</h2>
+              <p>Ruta orientativa de mejoras para subir de nivel. El orden usa el nivel mínimo de uso cuando ForeverDB lo publica; si el objeto no exige nivel, se indica el nivel aproximado de la misión que lo entrega. Los objetos se enlazan a ForeverDB y las etiquetas distinguen mazmorra, Quest, fabricación y facción.</p>
+              <div class="table-wrap"><table class="weapon-table">
+                <thead><tr><th>Etapa</th><th>Objeto</th><th>Obtención / notas</th><th>Origen</th></tr></thead>
+                <tbody><tr><td>Quest 15+</td><td><a href="https://www.foreverdb.app/en/forever/items/276887/big-bad-basher" class="item-link uncommon" data-item="big-bad-basher" target="_blank" rel="noopener noreferrer">Gran machacador (Big Bad Basher)</a></td><td>Maza de dos manos nueva en Forever. Recompensa elegible de Chol'aruk el Devorador; disponible para ambas facciones.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 15+</td><td><a href="https://www.foreverdb.app/en/forever/items/276886/chol-aruk-s-trophy-sword" class="item-link rare" data-item="chol-aruks-trophy-sword" target="_blank" rel="noopener noreferrer">Espada trofeo de Chol'aruk (Chol'aruk's Trophy Sword)</a></td><td>Espada de mano principal nueva en Forever, +2 Aguante y +4 poder de ataque; recompensa de Chol'aruk the Ravener para ambas facciones.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Nivel 20–30</td><td><a href="https://www.foreverdb.app/en/forever/items/6953/verigans-fist" class="item-link rare" data-item="verigans-fist" target="_blank" rel="noopener noreferrer">Puño de Verigan (Verigan's Fist)</a></td><td>Arma icónica de la cadena de clase del Paladín. Recompensa exclusiva de la Alianza; requiere completar una serie de objetivos y mazmorras.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Misión de clase</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Nivel 23+ (Alianza)</td><td><a href="https://www.foreverdb.app/en/forever/items/273817/graverobber-s-shovel" class="item-link rare" data-item="graverobbers-shovel" target="_blank" rel="noopener noreferrer">Pala del saqueatumbas (Graverobber's Shovel)</a></td><td>Maza de dos manos nueva en Forever, botín de Dextren Ward en la Mazmorra de Ventormenta.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Nivel 29–40</td><td><a href="https://www.foreverdb.app/en/forever/items/6687/corpsemaker" class="item-link rare" data-item="corpsemaker" target="_blank" rel="noopener noreferrer">Fabricante de cadáveres (Corpsemaker)</a></td><td>Hacha de dos manos que cae en Zahúrda Rajacieno. Puede ser una opción de mazmorra para ambas facciones.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 30–40</td><td><a href="https://www.foreverdb.app/en/forever/items/6830/bonebiter" class="item-link rare" data-item="bonebiter" target="_blank" rel="noopener noreferrer">Mordedora de huesos (Bonebiter)</a></td><td>Arma de dos manos de una cadena de misión de la Alianza. Excelente para Retribución si no tienes una mejora equivalente.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Quest 35+ (Alianza)</td><td><a href="https://www.foreverdb.app/en/forever/items/271795/wanderer-s-broadsword" class="item-link rare" data-item="wanderers-broadsword" target="_blank" rel="noopener noreferrer">Espada ancha del errante (Wanderer's Broadsword)</a></td><td>Espada de dos manos nueva en Forever, recompensa de Test Your Theory. Alternativa a las mazas lentas si su DPS supera tu arma actual.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Nivel 45+</td><td><a href="https://www.foreverdb.app/en/forever/items/17705/thrash-blade" class="item-link rare" data-item="thrash-blade" target="_blank" rel="noopener noreferrer">Zumbaespada (Thrash Blade)</a></td><td>Espada de recompensa de Maraudon. Alternativa de una mano para configuraciones que prefieren escudo o velocidad de golpe.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 54+</td><td><a href="https://www.foreverdb.app/en/forever/items/274265/brush-cutter" class="item-link rare" data-item="brush-cutter" target="_blank" rel="noopener noreferrer">Cortador de maleza (Brush Cutter)</a></td><td>Hacha de una mano nueva en Forever, +5 Aguante y efecto tóxico contra plantas; recompensa de Celastrus the Bitter.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 54+</td><td><a href="https://www.foreverdb.app/en/forever/items/274270/weed-whacker" class="item-link rare" data-item="weed-whacker" target="_blank" rel="noopener noreferrer">Cortahierbas (Weed Whacker)</a></td><td>Hacha de dos manos nueva en Forever, +12 Fuerza y efecto tóxico contra plantas; recompensa de Celastrus the Bitter.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 54+</td><td><a href="https://www.foreverdb.app/en/forever/items/275700/glaive-thrower-muffler" class="item-link rare" data-item="glaive-thrower-muffler" target="_blank" rel="noopener noreferrer">Silenciador de lanzagujas (Glaive Thrower Muffler)</a></td><td>Maza de una mano nueva en Forever, +6 Fuerza y +7 Aguante; +15 poder de ataque contra mecánicos, recompensa de Drum Up Trouble.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr></tbody>
+              </table></div>
+            
+          </article>
+
+
+        </div>
+      </main><footer class="site-footer">
+    <div class="shell footer-row">
+      <div>
+        <div class="footer-brand">Guía Forever</div>
+        Una biblioteca comunitaria para WoW Forever.
+      </div>
+      <div>
+        Proyecto fan-made, no afiliado con Blizzard Entertainment.<br>
+        ¿Quieres apoyar al desarrollo? <a class="text-link" href="https://ko-fi.com/guiaforever" target="_blank" rel="noopener">Ko-fi</a><br>
+        ¿Notas algún error? <a class="text-link" href="mailto:snkio@icloud.com">Contáctanos</a>
+      </div>
+    </div>
+  </footer><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{const s=b.closest(".article")||document;s.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-selected",x===b?"true":"false")});s.querySelectorAll("[data-panel]").forEach(x=>x.classList.toggle("hidden",x.dataset.panel!==b.dataset.tab))}));const t=location.hash.slice(1);if(t)[...document.querySelectorAll("[data-tab]")].find(b=>b.dataset.tab===t)?.click();document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});</script><script>window.foreverdbTooltips={colorLinks:true,iconizeLinks:true};</script><script src="https://www.foreverdb.app/widgets/tooltips.js" async></script><script src="https://www.foreverdb.app/widgets/embed.js" async></script></body></html>
