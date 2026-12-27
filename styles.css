@@ -873,3 +873,17 @@ body { font-size:16px; }
   .article p,.article li,.guide-panel p,.guide-panel li { font-size:15px; }
   .info-card strong { font-size:19px !important; }
 }
+
+
+/* Colores por puntuación: 1 rojo, 2 naranja, 3 amarillo, 4-5 verde.
+   La dificultad invierte la escala: más dificultad = más rojo. */
+.rating-item[data-score="1"] .rating-segment.filled { background:#e32727; }
+.rating-item[data-score="2"] .rating-segment.filled { background:#f39a18; }
+.rating-item[data-score="3"] .rating-segment.filled { background:#e6d000; }
+.rating-item[data-score="4"] .rating-segment.filled,
+.rating-item[data-score="5"] .rating-segment.filled { background:#138b22; }
+.rating-item:first-child[data-score="1"] .rating-segment.filled { background:#138b22; }
+.rating-item:first-child[data-score="2"] .rating-segment.filled { background:#e6d000; }
+.rating-item:first-child[data-score="3"] .rating-segment.filled { background:#f39a18; }
+.rating-item:first-child[data-score="4"] .rating-segment.filled,
+.rating-item:first-child[data-score="5"] .rating-segment.filled { background:#e32727; }
