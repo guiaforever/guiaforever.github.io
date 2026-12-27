@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090511">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Guía de Mago | Guía Forever</title><meta name="description" content="Guía de Mago para WoW Forever.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- =========================================================
+       GUÍA FOREVER | ESTILOS
+       Colores, tipografía, navegación, tarjetas y tooltips.
+       ========================================================= -->
+  <link rel="stylesheet" href="/styles.css">
+</head><body><header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="/guia-forever-logo.png" alt="Logo de Guía Forever">
+        <span>
+          <span class="brand-name">Guía Forever</span>
+          <span class="brand-subtitle">Guías, consejos, lore y más</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="/" data-nav="inicio">Inicio</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button">Clases ▾</button>
+          <div class="dropdown-menu" id="classDropdown"><a href="/clases/guerrero.html">Guerrero</a><a href="/clases/paladin.html">Paladín</a><a href="/clases/cazador.html">Cazador</a><a href="/clases/picaro.html">Pícaro</a><a href="/clases/sacerdote.html">Sacerdote</a><a href="/clases/chaman.html">Chamán</a><a href="/clases/mago.html">Mago</a><a href="/clases/brujo.html">Brujo</a><a href="/clases/druida.html">Druida</a></div>
+        </div>
+        <a href="/lore/" data-nav="lore">Lore</a>
+        <a href="/hardcore/" data-nav="hardcore">Hardcore</a>
+        <a href="/addons/" data-nav="addons">Addons</a>
+      </nav>
+    </div>
+  </header><main id="app">
+        <section class="page-hero"><div class="shell">
+          <div class="breadcrumb">Clases / Mago</div>
+          <h1><img class="" src="https://wow.zamimg.com/images/wow/icons/large/classicon_mage.jpg" alt="Icono de Mago" loading="lazy" onerror="this.style.visibility='hidden'"> Mago</h1>
+          <p>Dominio de la magia arcana.</p>
+        </div></section>
+
+        <div class="shell content-layout">
+          <article class="article">
+            <div class="kicker">Guía de clase</div>
+            <h2>Introducción</h2>
+            <p>El <strong>Mago</strong> domina las escuelas de magia Arcana, Fuego y Escarcha para infligir daño a distancia y controlar el campo de batalla. Sus ralentizaciones, congelaciones y herramientas de escape permiten mantener a los enemigos lejos, mientras que la comida y el agua creadas con sus hechizos facilitan la recuperación entre combates. En Hardcore, el posicionamiento y la gestión del maná son esenciales: un enemigo que alcanza al Mago puede convertirse rápidamente en una amenaza.</p>
+
+            
+              <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
+                <button type="button" role="tab" aria-selected="true" class="active" data-tab="resumen">Resumen de la clase</button><button type="button" role="tab" aria-selected="false" class="" data-tab="leveling">Guía de subir de nivel</button><button type="button" role="tab" aria-selected="false" class="" data-tab="atributos">Atributos y equipo</button><button type="button" role="tab" aria-selected="false" class="" data-tab="habilidades">Habilidades esenciales</button><button type="button" role="tab" aria-selected="false" class="" data-tab="hardcore">Consejos para Hardcore</button><button type="button" role="tab" aria-selected="false" class="" data-tab="macros">Macros</button><button type="button" role="tab" aria-selected="false" class="" data-tab="estrategia">Consejos y estrategia</button>
+              </div>
+              
+                <section class="guide-panel " role="tabpanel" data-panel="resumen">
+                  <h3>Resumen de la clase</h3><p>El Mago controla el combate a través de ralentizaciones, congelaciones, Polimorfia, Contrahechizo y movilidad. Su supervivencia no se basa en aguantar golpes, sino en impedir que el enemigo llegue hasta él. Escarcha es la rama más segura para subir de nivel en Hardcore por la capacidad de reducir velocidad, congelar y crear distancia.</p><p>El Mago puede conjurar comida y agua, teletransportarse, crear gemas de maná y aportar control en mazmorras. A cambio, tiene poca armadura y puede morir rápidamente si queda acorralado o si utiliza sus herramientas de escape demasiado tarde.</p>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="leveling">
+                  <h3>Guía de subir de nivel</h3><p>Escarcha de objetivo único es la opción recomendada para una progresión conservadora. Descarga de escarcha ralentiza, Nova de escarcha crea espacio y Traslación permite reposicionarte. El leveo de área puede ser eficiente, pero exige práctica, conocimiento de rutas y herramientas suficientes; no es recomendable improvisarlo en Hardcore.</p><h4>Niveles 1–19</h4><ul><li>Usa Descarga de escarcha para ralentizar y varita para conservar maná.</li><li>Aprende a posicionarte antes de lanzar: no esperes a que el enemigo esté a rango cuerpo a cuerpo.</li><li>Polimorfia puede separar humanoides, pero no todos los enemigos son susceptibles.</li><li>Conjura agua y comida antes de salir de ciudad.</li></ul><h4>Niveles 20–39</h4><ul><li>Invierte en Escarcha y talentos que mejoren control, críticos y eficiencia.</li><li>Usa Nova de escarcha para crear distancia y continúa moviéndote; no te quedes quieto golpeando a un enemigo congelado.</li><li>Contrahechizo interrumpe lanzamientos peligrosos; guárdalo para curas, miedos y daño alto.</li><li>Traslación puede fallar si hay obstáculos o desniveles: conoce el terreno.</li></ul><h4>Niveles 40–60</h4><ul><li>Escarcha mejora mucho su control con talentos clave y reinicios de enfriamientos.</li><li>Evita pulls de área grandes salvo que domines la técnica y la zona.</li><li>En mazmorras, asigna Polimorfia a un objetivo y no uses daño de área que la rompa.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="atributos">
+                  <h3>Atributos y equipo</h3><div class="priority-intro">★ Orden de prioridad <span>1 = más importante · continúa en orden descendente</span></div><p>Prioridad de referencia para Mago Escarcha de objetivo único. Para Hardcore defensivo, puedes subir Aguante por encima de poder con hechizos.</p><ol><li><strong>Poder con hechizos:</strong> aumenta el daño de tus hechizos y puede reducir el número de lanzamientos necesarios para matar.</li><li><strong>Intelecto:</strong> amplía maná máximo y crítico de hechizos; aporta consistencia en encuentros largos.</li><li><strong>Aguante:</strong> aumenta la salud. En Hardcore puede ser más valioso que una pequeña mejora de daño si todavía estás aprendiendo a controlar pulls.</li><li><strong>MP5:</strong> regeneración de maná constante, útil en rutas largas y mazmorras.</li><li><strong>Espíritu:</strong> mejora la regeneración de maná fuera de la regla de cinco segundos y ayuda a reducir pausas.</li><li><strong>Crítico de hechizos:</strong> aumenta el potencial de daño, especialmente con talentos de Escarcha, pero no debe sacrificar toda la supervivencia.</li></ol><h4>Equipo</h4><ul><li>Usa varita para ahorrar maná y rematar enemigos.</li><li>Conserva una pieza con Aguante para zonas de alto riesgo.</li><li>Elige equipo de daño de Escarcha solo si no te deja demasiado frágil.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="habilidades">
+                  <h3>Habilidades esenciales</h3><div class="skill-grid"><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/116" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135846" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Descarga de escarcha</strong><small>Daño principal de Escarcha y ralentización. Mantiene al enemigo a distancia.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/122" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135848" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Nova de escarcha</strong><small>Congela enemigos cercanos. Aprovecha la ventana para alejarte, no para quedarte en melee.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/1953" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135736" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Traslación</strong><small>Reposicionamiento instantáneo. Puede fallar contra obstáculos; conoce el terreno.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/2139" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135856" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Contrahechizo</strong><small>Interrumpe y bloquea una escuela de magia. Prioriza lanzamientos que puedan matarte.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/118" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/136071" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Polimorfia</strong><small>Control de un enemigo humanoide. Evita daño accidental mientras dure el efecto.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/11426" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135988" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Barrera de hielo</strong><small>Absorbe daño y puede darte tiempo para lanzar o escapar.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a></div>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="hardcore">
+                  <h3>Consejos para Hardcore</h3><ul><li><strong>Escarcha para seguridad:</strong> ralentizar reduce el daño recibido y te permite elegir cuándo entrar y salir del combate.</li><li><strong>No confíes solo en Nova:</strong> algunos enemigos resisten, son inmunes o pueden volver a alcanzarte cuando termina.</li><li><strong>Traslación requiere espacio:</strong> evita usarla hacia una pared, una roca o una zona con más enemigos.</li><li><strong>Polimorfia antes del pull:</strong> separa objetivos cuando sea posible y avisa al grupo para que no rompa el control.</li><li><strong>Maná de emergencia:</strong> conserva una gema, poción o agua; no llegues a un pull peligroso sin recursos.</li><li><strong>Evita AoE sin experiencia:</strong> agrupar enemigos puede parecer rápido, pero un error de posicionamiento suele ser letal.</li><li><strong>Controla enemigos que huyen:</strong> los objetivos con poca vida pueden correr hacia otros grupos; ralentízalos y remátalos a distancia.</li><li><strong>En mazmorras:</strong> mantén distancia, no avances delante del tanque y reserva Contrahechizo para habilidades peligrosas.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="macros">
+                  <h3>Macros</h3><h4>Descarga de escarcha</h4><pre><code>#showtooltip Frostbolt
+/cast Frostbolt</code></pre><h4>Nova y detener ataques</h4><pre><code>#showtooltip Frost Nova
+/cast Frost Nova
+/stopattack</code></pre><h4>Polimorfia a mouseover</h4><pre><code>#showtooltip Polymorph
+/cast [@mouseover,harm,nodead][harm,nodead] Polymorph</code></pre><h4>Contrahechizo a mouseover</h4><pre><code>#showtooltip Counterspell
+/cast [@mouseover,harm,nodead][harm,nodead] Counterspell</code></pre>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="estrategia">
+                  <h3>Consejos y estrategia</h3><p>El Mago gana al mantener al enemigo fuera de alcance. Antes de lanzar, comprueba si hay una patrulla detrás, una pendiente que bloquee Traslación o una puerta que limite la retirada. Usa Escarcha para controlar el ritmo y no conviertas una situación sencilla en un pull de área improvisado.</p><ul><li><strong>Secuencia segura:</strong> ralentiza con Descarga de escarcha, conserva distancia y usa Nova cuando el enemigo se acerque demasiado. Muévete inmediatamente después de congelar.</li><li><strong>Polimorfia:</strong> separa al objetivo más peligroso y evita que daño de área o efectos periódicos rompan el control.</li><li><strong>Contrahechizo:</strong> prioriza hechizos que curan, temen o infligen daño alto. No lo gastes en un lanzamiento inocuo si se acerca otro enemigo peligroso.</li><li><strong>Recursos:</strong> conjura agua, lleva gemas de maná y conserva una poción. Intelecto aumenta la reserva, Aguante el margen de error.</li><li><strong>Área:</strong> usa técnicas AoE solo si conoces el número de enemigos, el terreno y la ruta de salida.</li></ul>
+                </section>
+              
+            
+
+            <section class="talent-section">
+              <div class="kicker">Talentos y progresión</div>
+              <h2>Builds recomendadas</h2>
+              
+              <div class="build-grid build-grid-embeds wowhead-grid">
+                
+                  <div class="build-card build-embed-card wowhead-card"><span class="build-tag">Mago · Recomendado</span><strong>Build recomendada — Control y supervivencia</strong><p>Excelente para jugar solo o en equipo. Tiene un gran control para Hardcore, con múltiples formas de congelar y ralentizar a los enemigos.</p><img class="warrior-build-image" src="/mage-recomendado.webp" alt="Mago recomendado" loading="lazy" width="1400" height="640"><a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/mage?build=AAABBDDDCCICCCAKLLLGOONGGPPPPPQMMMBA111116655555339" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a></div>
+                
+              </div>
+            </section>
+
+            
+              <h2>Progresión de armas y varitas</h2>
+              <p>Ruta orientativa de mejoras para subir de nivel. El orden usa el nivel mínimo de uso cuando ForeverDB lo publica; si el objeto no exige nivel, se indica el nivel aproximado de la misión que lo entrega. Los objetos se enlazan a ForeverDB y las etiquetas distinguen mazmorra, Quest, fabricación y facción.</p>
+              <div class="table-wrap"><table class="weapon-table">
+                <thead><tr><th>Etapa</th><th>Objeto</th><th>Obtención / notas</th><th>Origen</th></tr></thead>
+                <tbody><tr><td>Nivel 1</td><td><a href="https://www.foreverdb.app/en/forever/items/247789/novice-s-practice-wand" class="item-link " data-item="novice-practice-wand" target="_blank" rel="noopener noreferrer">Varita de práctica del novicio (Novice's Practice Wand)</a></td><td>Varita nueva de Forever fabricada con Encantamiento 1; receta conocida desde el inicio.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td>Nivel 5–15</td><td><a href="https://www.foreverdb.app/en/forever/items/11287/lesser-magic-wand" class="item-link common" data-item="lesser-magic-wand" target="_blank" rel="noopener noreferrer">Varita mágica inferior (Lesser Magic Wand)</a></td><td>Varita fabricada de bajo nivel. Prioriza conseguir una pronto para conservar maná.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td>Nivel 13–25</td><td><a href="https://www.foreverdb.app/en/forever/items/11288/greater-magic-wand" class="item-link uncommon" data-item="greater-magic-wand" target="_blank" rel="noopener noreferrer">Varita mágica superior (Greater Magic Wand)</a></td><td>Varita de fabricación de mayor daño. Excelente mejora temprana para Mago.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td>Quest 15+</td><td><a href="https://www.foreverdb.app/en/forever/items/276888/quilboar-toothpick" class="item-link rare" data-item="quilboar-toothpick" target="_blank" rel="noopener noreferrer">Palillo de jabalí (Quilboar Toothpick)</a></td><td>Daga de mano principal nueva en Forever, +2 Intelecto y +2 Espíritu; recompensa de Chol'aruk the Ravener.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 16+ (Horda)</td><td><a href="https://www.foreverdb.app/en/forever/items/5252/wand-of-decay" class="item-link rare" data-item="wand-of-decay" target="_blank" rel="noopener noreferrer">Varita de la Decadencia (Wand of Decay)</a></td><td>Recompensa de Beren's Peril en Bosque de Argénteos; varita de Sombras con +2 Intelecto, exclusiva de la Horda.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Mazmorra 17+ (Horda)</td><td><a href="https://www.foreverdb.app/en/forever/items/6505/crescent-staff" class="item-link rare" data-item="crescent-staff" target="_blank" rel="noopener noreferrer">Bastón creciente (Crescent Staff)</a></td><td>Bastón de dos manos de Leaders of the Fang; +6 Espíritu y +4 Aguante. Recompensa Horda de Cuevas de los Lamentos.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Nivel 18+ (Horda)</td><td><a href="https://www.foreverdb.app/en/forever/items/5092/charred-razormane-wand" class="item-link " data-item="charred-razormane-wand" target="_blank" rel="noopener noreferrer">Varita chamuscada de los Razorfen (Charred Razormane Wand)</a></td><td>Botín de los Videntes Razormane en Los Baldíos; varita de fuego, requiere nivel 18.</td><td><div class="weapon-pills"><span class="weapon-source source-world">Mundo / botín</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Nivel 26+</td><td><a href="https://www.foreverdb.app/en/forever/items/11289/lesser-mystic-wand" class="item-link rare" data-item="lesser-mystic-wand" target="_blank" rel="noopener noreferrer">Varita mística inferior (Lesser Mystic Wand)</a></td><td>Fabricada con Encantamiento 155; requiere nivel 26 y aporta +4 Intelecto.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td>Nivel 30–40</td><td><a href="https://www.foreverdb.app/en/forever/items/7714/hypnotic-blade" class="item-link rare" data-item="hypnotic-blade" target="_blank" rel="noopener noreferrer">Hoja hipnótica (Hypnotic Blade)</a></td><td>Daga de Monasterio Escarlata. Combinada con un buen objeto de mano izquierda puede mejorar poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Quest 35+</td><td><a href="https://www.foreverdb.app/en/forever/items/4547/gnomish-zapper" class="item-link rare" data-item="gnomish-zapper" target="_blank" rel="noopener noreferrer">Irradiador gnómico (Gnomish Zapper)</a></td><td>Recompensa de Sunken Treasure en Tierras Altas de Arathi; +4 Aguante y +3 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 35+ (Alianza)</td><td><a href="https://www.foreverdb.app/en/forever/items/271799/desert-crawler-s-claw" class="item-link rare" data-item="desert-crawlers-claw" target="_blank" rel="noopener noreferrer">Garra de reptador del desierto (Desert Crawler's Claw)</a></td><td>Daga nueva de Forever con +5 Intelecto y +2 Aguante; recompensa de Test Your Theory.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Nivel 37+</td><td><a href="https://www.foreverdb.app/en/forever/items/249144/twisted-nether-wand" class="item-link rare" data-item="twisted-nether-wand" target="_blank" rel="noopener noreferrer">Varita del Vacío Retorcido (Twisted Nether Wand)</a></td><td>Varita nueva de Forever fabricada con Encantamiento 185; requiere nivel 37 y aporta +6 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td>Nivel 40+</td><td><a href="https://www.foreverdb.app/en/forever/items/873/staff-jordan" class="item-link epic" data-item="staff-jordan" target="_blank" rel="noopener noreferrer">Bastón de Jordan (Staff of Jordan)</a></td><td>Bastón raro de mundo con estadísticas útiles para lanzadores. Puede ser caro en subasta.</td><td><div class="weapon-pills"><span class="weapon-source source-world">Botín de mundo / subasta</span></div></td></tr><tr><td>Nivel 41+</td><td><a href="https://www.foreverdb.app/en/forever/items/5239/blackbone-wand" class="item-link " data-item="blackbone-wand" target="_blank" rel="noopener noreferrer">Varita de hueso negro (Blackbone Wand)</a></td><td>Varita de vendedor en Orgrimmar, Ventormenta y Forjaz; requiere nivel 41.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Vendedor</span></div></td></tr><tr><td>Nivel 43+</td><td><a href="https://www.foreverdb.app/en/forever/items/249234/dreambough-wand" class="item-link rare" data-item="dreambough-wand" target="_blank" rel="noopener noreferrer">Varita de Brote Onírico (Dreambough Wand)</a></td><td>Varita nueva de Forever, requiere nivel 43; fabricada con Encantamiento 215 y aporta +7 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td>Nivel 49+</td><td><a href="https://www.foreverdb.app/en/forever/items/249232/lesser-eternal-wand" class="item-link rare" data-item="lesser-eternal-wand" target="_blank" rel="noopener noreferrer">Varita eterna inferior (Lesser Eternal Wand)</a></td><td>Varita nueva de Forever, requiere nivel 49; fabricada con Encantamiento 245 y aporta +8 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td>Nivel 55+</td><td><a href="https://www.foreverdb.app/en/forever/items/249385/brilliant-wand" class="item-link rare" data-item="brilliant-wand" target="_blank" rel="noopener noreferrer">Varita brillante (Brilliant Wand)</a></td><td>Varita nueva de Forever fabricada con Encantamiento 275; requiere nivel 55 y aporta +7 Intelecto y +9 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr><tr><td>Nivel 55+</td><td><a href="https://www.foreverdb.app/en/forever/items/249237/greater-eternal-wand" class="item-link rare" data-item="greater-eternal-wand" target="_blank" rel="noopener noreferrer">Varita eterna superior (Greater Eternal Wand)</a></td><td>Varita nueva de Forever, requiere nivel 55; fabricada con Encantamiento 275 y aporta +9 poder con hechizos.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Fabricación</span></div></td></tr></tbody>
+              </table></div>
+            
+          </article>
+
+
+        </div>
+      </main><footer class="site-footer">
+    <div class="shell footer-row">
+      <div>
+        <div class="footer-brand">Guía Forever</div>
+        Una biblioteca comunitaria para WoW Forever.
+      </div>
+      <div>
+        Proyecto fan-made, no afiliado con Blizzard Entertainment.<br>
+        ¿Quieres apoyar al desarrollo? <a class="text-link" href="https://ko-fi.com/guiaforever" target="_blank" rel="noopener">Ko-fi</a><br>
+        ¿Notas algún error? <a class="text-link" href="mailto:snkio@icloud.com">Contáctanos</a>
+      </div>
+    </div>
+  </footer><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{const s=b.closest(".article")||document;s.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-selected",x===b?"true":"false")});s.querySelectorAll("[data-panel]").forEach(x=>x.classList.toggle("hidden",x.dataset.panel!==b.dataset.tab))}));const t=location.hash.slice(1);if(t)[...document.querySelectorAll("[data-tab]")].find(b=>b.dataset.tab===t)?.click();document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});</script><script>window.foreverdbTooltips={colorLinks:true,iconizeLinks:true};</script><script src="https://www.foreverdb.app/widgets/tooltips.js" async></script><script src="https://www.foreverdb.app/widgets/embed.js" async></script></body></html>
