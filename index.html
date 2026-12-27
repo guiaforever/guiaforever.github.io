@@ -9,6 +9,9 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
   <title>Guía Forever — WoW Forever</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- =========================================================
        GUÍA FOREVER | ESTILOS
@@ -607,8 +610,7 @@
       .article h2 { font-size:24px !important; }
     }
 
-    /* Tipografía y superficies ajustadas al emblema del dragón. */
-    @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    /* Tipografía aplicada desde la hoja de estilos cargada en head. */
     h1,h2,h3,h4,
     .section-heading h2,.feature-card h3,.quick-card h3,
     .page-hero h1,.article h2,.article h3,.guide-panel h3,
@@ -700,6 +702,44 @@
       .shell { width:calc(100% - 36px) !important; }
       .article { padding-left:3px !important; padding-right:3px !important; }
       .guide-panel { padding-left:15px !important; padding-right:15px !important; }
+    }
+
+    /* Fondo continuo con padding interior real para el contenido. */
+    @media (max-width:760px) {
+      .content-layout {
+        width:calc(100% - 36px) !important;
+        max-width:none !important;
+        margin-left:auto !important;
+        margin-right:auto !important;
+        padding:24px 14px 38px !important;
+        background:#170d24 !important;
+        border-radius:0 0 12px 12px;
+      }
+      .content-layout > .article,
+      .content-layout > .sidebar {
+        min-width:0;
+        width:100%;
+        padding-left:0 !important;
+        padding-right:0 !important;
+        background:transparent !important;
+      }
+      .content-layout .article > p,
+      .content-layout .article > h2,
+      .content-layout .article > h3,
+      .content-layout .article > h4,
+      .content-layout .article > ul,
+      .content-layout .article > ol {
+        margin-left:0 !important;
+        margin-right:0 !important;
+      }
+    }
+    @media (max-width:420px) {
+      .content-layout { width:calc(100% - 30px) !important; padding:20px 12px 32px !important; }
+    }
+    h1,h2,h3,h4,.section-heading h2,.class-card h3,.feature-card h3,
+    .quick-card h3,.page-hero h1,.article h2,.article h3,.guide-panel h3,
+    .side-box h3,.brand-name {
+      font-family:'Chakra Petch','Manrope',sans-serif !important;
     }
 </style>
 </head>
