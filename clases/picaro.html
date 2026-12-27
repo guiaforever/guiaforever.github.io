@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090511">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Guía de Pícaro | Guía Forever</title><meta name="description" content="Guía de Pícaro para WoW Forever.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- =========================================================
+       GUÍA FOREVER | ESTILOS
+       Colores, tipografía, navegación, tarjetas y tooltips.
+       ========================================================= -->
+  <link rel="stylesheet" href="/styles.css">
+</head><body><header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="/guia-forever-logo.png" alt="Logo de Guía Forever">
+        <span>
+          <span class="brand-name">Guía Forever</span>
+          <span class="brand-subtitle">Guías, consejos, lore y más</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="/" data-nav="inicio">Inicio</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button">Clases ▾</button>
+          <div class="dropdown-menu" id="classDropdown"><a href="/clases/guerrero.html">Guerrero</a><a href="/clases/paladin.html">Paladín</a><a href="/clases/cazador.html">Cazador</a><a href="/clases/picaro.html">Pícaro</a><a href="/clases/sacerdote.html">Sacerdote</a><a href="/clases/chaman.html">Chamán</a><a href="/clases/mago.html">Mago</a><a href="/clases/brujo.html">Brujo</a><a href="/clases/druida.html">Druida</a></div>
+        </div>
+        <a href="/lore/" data-nav="lore">Lore</a>
+        <a href="/hardcore/" data-nav="hardcore">Hardcore</a>
+        <a href="/addons/" data-nav="addons">Addons</a>
+      </nav>
+    </div>
+  </header><main id="app">
+        <section class="page-hero"><div class="shell">
+          <div class="breadcrumb">Clases / Pícaro</div>
+          <h1><img class="" src="https://wow.zamimg.com/images/wow/icons/large/classicon_rogue.jpg" alt="Icono de Pícaro" loading="lazy" onerror="this.style.visibility='hidden'"> Pícaro</h1>
+          <p>Sigilo, precisión y control.</p>
+        </div></section>
+
+        <div class="shell content-layout">
+          <article class="article">
+            <div class="kicker">Guía de clase</div>
+            <h2>Introducción</h2>
+            <p>El <strong>Pícaro</strong> es un combatiente cuerpo a cuerpo que aprovecha el sigilo, los ataques precisos y el control del enemigo para elegir cuándo luchar. Sus habilidades de aturdimiento, interrupción y escape permiten resolver encuentros peligrosos si se utilizan con criterio. En Hardcore, la energía y los puntos de combo deben gestionarse bien, y conviene reservar herramientas como Evasión, Sprint y Vanish para cuando realmente sean necesarias.</p>
+
+            
+              <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
+                <button type="button" role="tab" aria-selected="true" class="active" data-tab="resumen">Resumen de la clase</button><button type="button" role="tab" aria-selected="false" class="" data-tab="leveling">Guía de subir de nivel</button><button type="button" role="tab" aria-selected="false" class="" data-tab="atributos">Atributos y equipo</button><button type="button" role="tab" aria-selected="false" class="" data-tab="habilidades">Habilidades esenciales</button><button type="button" role="tab" aria-selected="false" class="" data-tab="hardcore">Consejos para Hardcore</button><button type="button" role="tab" aria-selected="false" class="" data-tab="macros">Macros</button><button type="button" role="tab" aria-selected="false" class="" data-tab="estrategia">Consejos y estrategia</button>
+              </div>
+              
+                <section class="guide-panel " role="tabpanel" data-panel="resumen">
+                  <h3>Resumen de la clase</h3><p>El Pícaro utiliza energía para ejecutar ataques y puntos de combo para rematar con habilidades finales. Su mayor fortaleza es el control: puede iniciar desde Sigilo, interrumpir, desarmar, aturdir, cegar y desaparecer de un combate mediante Esfumarse. Es una clase muy capaz en solitario, pero exige comprender qué habilidades generan amenaza y qué efectos pueden romper el sigilo.</p><p>Combate suele ser la rama más cómoda para subir de nivel por su daño constante y herramientas de arma. Asesinato ofrece sinergias con venenos y críticos, mientras que Sutileza potencia el control y las aperturas. La supervivencia depende de gestionar energía, enfriamientos y posicionamiento.</p>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="leveling">
+                  <h3>Guía de subir de nivel</h3><p>Combate es una ruta equilibrada para subir de nivel. Elige un tipo de arma que puedas mantener actualizado y especialízate en una habilidad de arma; cambiar constantemente de tipo reduce el valor de tus puntos de habilidad y equipo.</p><h4>Niveles 1–19</h4><ul><li>Abre con Garrote o Emboscada según el enemigo y el objetivo del combate.</li><li>Usa Golpe siniestro para generar puntos de combo y Eviscerar para rematar.</li><li>Aprende Gubia y Patada cuanto antes: son herramientas defensivas, no solo botones de rotación.</li><li>Consigue venenos y manténlos aplicados; Veneno entorpecedor puede ayudar con enemigos que huyen.</li></ul><h4>Niveles 20–39</h4><ul><li>Invierte en Combate y mejora tu habilidad de arma principal.</li><li>Usa Evasión contra enemigos que golpean fuerte y recuerda que no evita hechizos.</li><li>Ceguera puede separar un enemigo de un grupo, pero se rompe con daño.</li><li>Aprende a utilizar Esfumarse con tiempo: efectos periódicos pueden sacarte del sigilo.</li></ul><h4>Niveles 40–60</h4><ul><li>Aluvión de acero mejora tu capacidad contra varios enemigos, pero no justifica iniciar pulls múltiples.</li><li>Desguarnecer puede neutralizar enemigos que dependen de armas, pero no funciona con todos.</li><li>En mazmorras, reserva Patada para lanzamientos peligrosos y evita usar Ceguera sobre objetivos que reciben daño de área.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="atributos">
+                  <h3>Atributos y equipo</h3><div class="priority-intro">★ Orden de prioridad <span>1 = más importante · continúa en orden descendente</span></div><p>Prioridad para Pícaro Combate de subida de nivel.</p><ol><li><strong>Daño y habilidad de arma:</strong> actualiza tu arma y mantén entrenada la habilidad correspondiente. El daño base afecta a Golpe siniestro y a tus ataques automáticos.</li><li><strong>Agilidad:</strong> aumenta poder de ataque, armadura y probabilidad de crítico; es el atributo principal de daño.</li><li><strong>Fuerza:</strong> aporta poder de ataque cuerpo a cuerpo y es una mejora sólida si la pieza ofrece buenos valores.</li><li><strong>Aguante:</strong> aumenta salud y margen para sobrevivir a críticos y errores.</li><li><strong>Golpe crítico:</strong> mejora daño y sinergias de talentos, aunque la agilidad suele aportar más de forma global.</li><li><strong>Índice de golpe:</strong> reduce fallos frente a enemigos de nivel superior. Valóralo, pero no sacrifiques grandes mejoras de Agilidad o arma para perseguir un cap de nivel 60.</li></ol><h4>Elección de armas</h4><ul><li>Usa el tipo de arma en el que tengas talentos y habilidad alta.</li><li>Para Combate, una espada principal lenta puede favorecer habilidades que escalan con daño de arma; la mano secundaria suele valorar velocidad y DPS.</li><li>Daggers requieren una configuración y aperturas distintas; no mezcles una build de espada con rotación de daga sin adaptar talentos.</li><li>Conserva un arma secundaria apropiada para habilidades como Desguarnecer o para cambiar de estilo.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="habilidades">
+                  <h3>Habilidades esenciales</h3><div class="skill-grid"><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/1752" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132282" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Golpe siniestro</strong><small>Generador de puntos de combo y herramienta básica de combate.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/1776" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132155" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Gubia</strong><small>Desorienta brevemente al objetivo. Detén los ataques para no romper el control con daño automático.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/1766" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132219" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Patada</strong><small>Interrumpe lanzamientos. Vigila la escuela de magia y úsala antes de que termine el hechizo.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/5277" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132205" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Evasión</strong><small>Aumenta evasión frente a ataques cuerpo a cuerpo. No te protege de hechizos ni de todas las habilidades especiales.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/1856" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132331" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Esfumarse</strong><small>Permite abandonar combate y volver a Sigilo si no hay efectos que lo impidan. No esperes al último instante.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/2094" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132310" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Ceguera</strong><small>Control de larga duración que puede separar un enemigo. Evita daño periódico y daño de área sobre el objetivo.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a></div>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="hardcore">
+                  <h3>Consejos para Hardcore</h3><ul><li><strong>Esfumarse temprano:</strong> no esperes a estar a un golpe de morir. Comprueba si tienes venenos, sangrados o daño periódico que pueda romper el sigilo.</li><li><strong>Patada es prevención:</strong> interrumpe curas, miedos y hechizos peligrosos antes de que se resuelvan.</li><li><strong>Gubia requiere disciplina:</strong> detén ataques automáticos y evita aplicar daño periódico si necesitas mantener al enemigo controlado.</li><li><strong>Ceguera no es un botón de reset universal:</strong> puede fallar por inmunidades, daño o proximidad de enemigos.</li><li><strong>Conserva energía:</strong> no gastes toda la energía en un objetivo débil si vas a encadenar otro pull.</li><li><strong>Vigila los enemigos que huyen:</strong> aplica veneno entorpecedor y evita rematarlos cerca de grupos.</li><li><strong>En interiores:</strong> ten cuidado con pasillos estrechos, puertas y patrullas. El sigilo no evita todos los encuentros si un enemigo tiene detección o está demasiado cerca.</li><li><strong>En mazmorras:</strong> no abras cofres ni pases por delante del tanque si hay enemigos patrullando; mantén Ceguera disponible para un add.</li></ul>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="macros">
+                  <h3>Macros</h3><h4>Golpe siniestro y ataque automático</h4><pre><code>#showtooltip Sinister Strike
+/startattack
+/cast Sinister Strike</code></pre><h4>Patada a mouseover o al objetivo</h4><pre><code>#showtooltip Kick
+/cast [@mouseover,harm,nodead][harm,nodead] Kick</code></pre><h4>Gubia y detener ataques</h4><pre><code>#showtooltip Gouge
+/cast Gouge
+/stopattack</code></pre><h4>Robar y Garrote</h4><pre><code>#showtooltip Garrote
+/cast Pick Pocket
+/cast Garrote</code></pre><p class="muted">Las acciones pueden necesitar pulsaciones separadas. Prueba la macro de robar con un enemigo aislado para no provocar un pull accidental.</p>
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="estrategia">
+                  <h3>Consejos y estrategia</h3><p>El Pícaro tiene muchas respuestas, pero casi todas requieren anticipación. Mantén energía suficiente para Gubia, Patada o Evasión en lugar de gastar todo en daño. Elige un enemigo aislado y revisa el entorno antes de abrir desde Sigilo.</p><ul><li><strong>Generación de combo:</strong> Golpe siniestro es fiable; usa remates cuando los puntos y la energía hagan que valga la pena.</li><li><strong>Interrupciones:</strong> Patada puede detener una habilidad que cambie el combate. Prioriza curas, miedos e invocaciones.</li><li><strong>Control limpio:</strong> Gubia y Ceguera se rompen con daño. Detén ataques automáticos y evita venenos de daño si necesitas mantener el control.</li><li><strong>Esfumarse:</strong> revisa sangrados, venenos y efectos periódicos antes de confiar en el sigilo. Actívalo pronto si el combate se tuerce.</li><li><strong>Venenos:</strong> usa el veneno adecuado al enemigo. Entorpecedor ayuda contra corredores; los venenos de daño pueden romper controles.</li></ul>
+                </section>
+              
+            
+
+            <section class="talent-section">
+              <div class="kicker">Talentos y progresión</div>
+              <h2>Builds recomendadas</h2>
+              
+              <div class="build-grid build-grid-embeds wowhead-grid">
+                
+                  <div class="build-card build-embed-card wowhead-card"><span class="build-tag">Pícaro · Recomendado</span><strong>Build recomendada</strong><p>Configuración de talentos recomendada para Pícaro.</p><img class="warrior-build-image" src="/rogue-recomendado.webp" alt="Pícaro recomendado" loading="lazy" width="1400" height="640"><a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/rogue?build=iihhhmmmlllpoonsttuuwvvxxyyyyyzxxxnu222225553388663" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a></div>
+                
+              </div>
+            </section>
+
+            
+              <h2>Progresión de armas</h2>
+              <p>Ruta orientativa de mejoras para subir de nivel. El orden usa el nivel mínimo de uso cuando ForeverDB lo publica; si el objeto no exige nivel, se indica el nivel aproximado de la misión que lo entrega. Los objetos se enlazan a ForeverDB y las etiquetas distinguen mazmorra, Quest, fabricación y facción.</p>
+              <div class="table-wrap"><table class="weapon-table">
+                <thead><tr><th>Etapa</th><th>Objeto</th><th>Obtención / notas</th><th>Origen</th></tr></thead>
+                <tbody><tr><td>Quest 15+</td><td><a href="https://www.foreverdb.app/en/forever/items/276886/chol-aruk-s-trophy-sword" class="item-link rare" data-item="chol-aruks-trophy-sword" target="_blank" rel="noopener noreferrer">Espada trofeo de Chol'aruk (Chol'aruk's Trophy Sword)</a></td><td>Espada de mano principal nueva en Forever, +2 Aguante y +4 poder de ataque; recompensa de Chol'aruk the Ravener para ambas facciones.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 15+</td><td><a href="https://www.foreverdb.app/en/forever/items/276888/quilboar-toothpick" class="item-link rare" data-item="quilboar-toothpick" target="_blank" rel="noopener noreferrer">Palillo de jabalí (Quilboar Toothpick)</a></td><td>Daga de mano principal nueva en Forever, +2 Intelecto y +2 Espíritu; recompensa de Chol'aruk the Ravener.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Nivel 17–25</td><td><a href="https://www.foreverdb.app/en/forever/items/3186/cruel-barb" class="item-link rare" data-item="cruel-barb" target="_blank" rel="noopener noreferrer">Barba cruel (Cruel Barb)</a></td><td>Espada de una mano de Las Minas de la Muerte. Una mejora temprana para la Alianza y grupos que puedan farmear la mazmorra.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Quest 19+ (Horda)</td><td><a href="https://www.foreverdb.app/en/forever/items/281293/weathered-deathstalkers-blade" class="item-link uncommon" data-item="weathered-deathstalkers-blade" target="_blank" rel="noopener noreferrer">Hoja desgastada de los Desuelladestinos (Weathered Deathstalker's Blade)</a></td><td>Espada nueva en Forever y recompensa elegible de Valuable Vantages; exclusiva de la Horda.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Nivel 20–30</td><td><a href="https://www.foreverdb.app/en/forever/items/1482/shadowfang" class="item-link rare" data-item="shadowfang" target="_blank" rel="noopener noreferrer">Colmillo de las Sombras (Shadowfang)</a></td><td>Daga de Castillo de Colmillo Oscuro. Objetivo de mazmorra para Pícaros que usan dagas.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 21+</td><td><a href="https://www.foreverdb.app/en/forever/items/15241/battle-knife" class="item-link uncommon" data-item="battle-knife" target="_blank" rel="noopener noreferrer">Cuchillo de batalla (Battle Knife)</a></td><td>Daga de una mano nueva en el registro de Forever; botín de Lorgus Jett en Profundidades de Brazanegra o del Centinela inestable en Ciudad de Dalaran.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 23+</td><td><a href="https://www.foreverdb.app/en/forever/items/2819/cross-dagger" class="item-link uncommon" data-item="cross-dagger" target="_blank" rel="noopener noreferrer">Daga cruzada (Cross Dagger)</a></td><td>Daga de una mano confirmada en Forever; puede caer de Señor de la Guerra Ramtusk en Zahúrda Rajacieno y de Anomalía Arcana en Ciudad de Dalaran.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 27+</td><td><a href="https://www.foreverdb.app/en/forever/items/9453/toxic-revenger" class="item-link rare" data-item="toxic-revenger" target="_blank" rel="noopener noreferrer">Vengador tóxico (Toxic Revenger)</a></td><td>Daga nueva en Forever, botín de Residuo viscoso en Gnomeregan. Su efecto de daño de Naturaleza en área puede ser peligroso si hay enemigos cerca.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 28+</td><td><a href="https://www.foreverdb.app/en/forever/items/19553/legionnaires-sword" class="item-link rare" data-item="legionnaires-sword" target="_blank" rel="noopener noreferrer">Espada de legionario (Legionnaire's Sword)</a></td><td>Espada vendida por Kelm Hargunth, intendente de los Warsong en Los Baldíos. Requiere reputación/moneda de facción según el cliente.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Vendedor</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Nivel 30+</td><td><a href="https://www.foreverdb.app/en/forever/items/6802/sword-omen" class="item-link rare" data-item="sword-omen" target="_blank" rel="noopener noreferrer">Espada del augurio (Sword of Omen)</a></td><td>Espada de recompensa de misión de la Horda. Buena opción para una progresión con espadas.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Nivel 30+</td><td><a href="https://www.foreverdb.app/en/forever/items/6692/pronged-reaver" class="item-link rare" data-item="pronged-reaver" target="_blank" rel="noopener noreferrer">Hendedor dentado (Pronged Reaver)</a></td><td>Hacha de una mano nueva en Forever, botín de Charlga Razorflank en Zahúrda Rajacieno; usable por Pícaro.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 40+</td><td><a href="https://www.foreverdb.app/en/forever/items/274753/jhordy-s-misplaced-screwdriver" class="item-link rare" data-item="jhordys-misplaced-screwdriver" target="_blank" rel="noopener noreferrer">Destornillador extraviado de Jhordy (Jhordy's Misplaced Screwdriver)</a></td><td>Daga rara nueva en Forever, disponible en Tanaris. +9 Agilidad y +6 Fuerza.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Vendedor</span></div></td></tr><tr><td>Nivel 45+</td><td><a href="https://www.foreverdb.app/en/forever/items/17705/thrash-blade" class="item-link rare" data-item="thrash-blade" target="_blank" rel="noopener noreferrer">Zumbaespada (Thrash Blade)</a></td><td>Recompensa de misión de Maraudon. Una mejora notable para una configuración de espadas.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 54+</td><td><a href="https://www.foreverdb.app/en/forever/items/275700/glaive-thrower-muffler" class="item-link rare" data-item="glaive-thrower-muffler" target="_blank" rel="noopener noreferrer">Silenciador de lanzagujas (Glaive Thrower Muffler)</a></td><td>Maza de una mano nueva en Forever, +6 Fuerza y +7 Aguante; +15 poder de ataque contra mecánicos, recompensa de Drum Up Trouble.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr></tbody>
+              </table></div>
+            
+          </article>
+
+
+        </div>
+      </main><footer class="site-footer">
+    <div class="shell footer-row">
+      <div>
+        <div class="footer-brand">Guía Forever</div>
+        Una biblioteca comunitaria para WoW Forever.
+      </div>
+      <div>
+        Proyecto fan-made, no afiliado con Blizzard Entertainment.<br>
+        ¿Quieres apoyar al desarrollo? <a class="text-link" href="https://ko-fi.com/guiaforever" target="_blank" rel="noopener">Ko-fi</a><br>
+        ¿Notas algún error? <a class="text-link" href="mailto:snkio@icloud.com">Contáctanos</a>
+      </div>
+    </div>
+  </footer><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{const s=b.closest(".article")||document;s.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-selected",x===b?"true":"false")});s.querySelectorAll("[data-panel]").forEach(x=>x.classList.toggle("hidden",x.dataset.panel!==b.dataset.tab))}));const t=location.hash.slice(1);if(t)[...document.querySelectorAll("[data-tab]")].find(b=>b.dataset.tab===t)?.click();document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});</script><script>window.foreverdbTooltips={colorLinks:true,iconizeLinks:true};</script><script src="https://www.foreverdb.app/widgets/tooltips.js" async></script><script src="https://www.foreverdb.app/widgets/embed.js" async></script></body></html>
