@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090511">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Guía de Guerrero | Guía Forever</title><meta name="description" content="Guía de Guerrero para WoW Forever.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- =========================================================
+       GUÍA FOREVER | ESTILOS
+       Colores, tipografía, navegación, tarjetas y tooltips.
+       ========================================================= -->
+  <link rel="stylesheet" href="/styles.css">
+</head><body><header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="/guia-forever-logo.png" alt="Logo de Guía Forever">
+        <span>
+          <span class="brand-name">Guía Forever</span>
+          <span class="brand-subtitle">Guías, consejos, lore y más</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="/" data-nav="inicio">Inicio</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button">Clases ▾</button>
+          <div class="dropdown-menu" id="classDropdown"><a href="/clases/warrior.html">Guerrero</a><a href="/clases/paladin.html">Paladín</a><a href="/clases/hunter.html">Cazador</a><a href="/clases/rogue.html">Pícaro</a><a href="/clases/priest.html">Sacerdote</a><a href="/clases/shaman.html">Chamán</a><a href="/clases/mage.html">Mago</a><a href="/clases/warlock.html">Brujo</a><a href="/clases/druid.html">Druida</a></div>
+        </div>
+        <a href="/lore/" data-nav="lore">Lore</a>
+        <a href="/hardcore/" data-nav="hardcore">Hardcore</a>
+        <a href="/addons/" data-nav="addons">Addons</a>
+      </nav>
+    </div>
+  </header><main id="app">
+        <section class="page-hero"><div class="shell">
+          <div class="breadcrumb">Clases / Guerrero</div>
+          <h1><img class="" src="https://wow.zamimg.com/images/wow/icons/large/classicon_warrior.jpg" alt="Icono de Guerrero" loading="lazy" onerror="this.style.visibility='hidden'"> Guerrero</h1>
+          <p>La fuerza bruta, la disciplina y el dominio de las armas.</p>
+        </div></section>
+
+        <div class="shell content-layout">
+          <article class="article">
+            <div class="kicker">Guía de clase</div>
+            <h2>Introducción</h2>
+            <p>
+          El <strong>Guerrero</strong> es una clase que utiliza la ira como recurso
+          para ejecutar habilidades. Puede especializarse en daño cuerpo a cuerpo o asumir
+          el papel de tanque gracias a sus tres ramas de talentos: Armas, Furia y Protección.
+          Su rendimiento depende mucho del arma equipada, la gestión de ira y la elección
+          del momento adecuado para usar sus habilidades.
+        </p>
+
+            
+              <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
+                <button type="button" role="tab" aria-selected="true" class="active" data-tab="resumen">Resumen de la clase</button><button type="button" role="tab" aria-selected="false" class="" data-tab="leveling">Guía de subir de nivel</button><button type="button" role="tab" aria-selected="false" class="" data-tab="atributos">Atributos y equipo</button><button type="button" role="tab" aria-selected="false" class="" data-tab="habilidades">Habilidades esenciales</button><button type="button" role="tab" aria-selected="false" class="" data-tab="hardcore">Consejos para Hardcore</button><button type="button" role="tab" aria-selected="false" class="" data-tab="macros">Macros</button><button type="button" role="tab" aria-selected="false" class="" data-tab="estrategia">Consejos y estrategia</button>
+              </div>
+              
+                <section class="guide-panel " role="tabpanel" data-panel="resumen">
+                  <h3>Resumen de la clase</h3>
+            <p>El Guerrero convierte el daño recibido y los golpes que conecta en <strong>ira</strong>, el recurso que alimenta casi todas sus habilidades. No dispone de una reserva de maná ni de una curación propia fiable: su rendimiento depende de controlar el ritmo del combate, escoger bien el arma y llegar a cada encuentro con salud, ira y enfriamientos suficientes.</p>
+            <p>En solitario es una clase exigente, sobre todo en los primeros niveles. Tiene pocas herramientas para romper contacto y puede quedarse sin recursos cuando un enemigo golpea más fuerte de lo esperado. A cambio, escala de forma extraordinaria con el equipo, aprende a tanquear mazmorras con mucha solvencia y cuenta con un repertorio amplio de herramientas para controlar amenazas.</p>
+            <h4>Qué aporta cada rama</h4><ul><li><strong>Armas:</strong> la ruta más cómoda para subir de nivel con arma de dos manos; ofrece Golpes de barrido y Golpe mortal.</li><li><strong>Furia:</strong> aumenta el daño sostenido y gana valor con armas y equipo de calidad.</li><li><strong>Protección:</strong> orientada a tanqueo, mitigación y generación de amenaza; no suele ser la ruta más rápida para progresar en solitario.</li></ul>
+            <p><strong>Perfil recomendado:</strong> jugador que disfruta optimizando armas, rotaciones y recursos. Si eres nuevo en Hardcore, juega con margen: un Guerrero rara vez puede corregir un pull mal planteado con una sola habilidad.</p>
+          
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="leveling">
+                  <h3>Guía de subir de nivel</h3>
+            <p>La prioridad absoluta es mantener un arma apropiada para tu nivel. Una mejora de daño base puede aumentar la generación de ira, acortar el tiempo que el enemigo permanece vivo y reducir el daño total que recibes. No elijas automáticamente un arma por su color: compara DPS, velocidad, atributos y habilidad de arma.</p>
+            <h4>Niveles 1–19</h4><ul><li>Usa un arma de dos manos si encuentras una claramente superior; en caso contrario, un arma de una mano y escudo puede ser más segura contra enemigos duros.</li><li>Aprende a alternar Golpe heroico con ataques automáticos: no conviertas toda la ira en un golpe mejorado si necesitas conservarla para una emergencia.</li><li>Grito de batalla mejora el daño y merece la pena mantenerlo cuando encadenas combates.</li><li>Primeros auxilios es especialmente valioso: vendas después de un combate y evita gastar tiempo esperando regeneración natural.</li><li>Enemigos que huyen pueden atraer más criaturas; reserva Aporrear o una herramienta de control para el final del combate.</li></ul>
+            <h4>Niveles 20–39</h4><ul><li>Armas gana herramientas de daño y control. Golpes de barrido es excelente cuando sabes controlar dos enemigos, pero no justifica provocar grupos grandes.</li><li>Aprende Abrumar: úsalo cuando el enemigo esquiva y tengas una ventana segura.</li><li>Interrumpe lanzamientos peligrosos con Azote de escudo si llevas escudo y estás en la actitud correcta.</li><li>Usa Intimidar para ganar tiempo o cortar una situación peligrosa; no cuentes con que el miedo sea una salida limpia en zonas pobladas.</li></ul>
+            <h4>Niveles 40–60</h4><ul><li>Golpe mortal es un punto de inflexión para Armas. A partir de aquí, compara las armas de misión y mazmorra con mucha atención.</li><li>Una configuración de Furia puede ser viable si consigues dos armas de una mano excelentes, pero no sacrifiques una mejora enorme de arma de dos manos solo por seguir una plantilla.</li><li>Prepara un conjunto de tanqueo con escudo, defensa y aguante para mazmorras; cambia de equipo antes de entrar, no durante un pull.</li><li>Practica el cambio de actitud con Maestría táctica para conservar parte de la ira.</li></ul>
+            <p><strong>Regla de oro:</strong> no empieces un combate con poca salud, sin ira y con habilidades defensivas en reutilización si el enemigo está en tu nivel o por encima.</p>
+          
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="atributos">
+                  <h3>Atributos y equipo</h3><div class="priority-intro">★ Orden de prioridad <span>1 = más importante · continúa en orden descendente</span></div>
+            <p>Prioridad orientativa para Guerrero Armas mientras subes de nivel en Hardcore. La calidad y el daño del arma pueden superar cualquier comparación de atributos: evalúa siempre el objeto completo.</p>
+            <ol><li><strong>Daño del arma / habilidad de arma:</strong> no es un atributo secundario, sino la mejora más determinante de tu progresión. Busca un arma con buen daño por golpe y DPS para tu nivel.</li><li><strong>Fuerza:</strong> aumenta el poder de ataque cuerpo a cuerpo y mejora el daño de tus golpes.</li><li><strong>Aguante:</strong> aumenta la salud máxima. En Hardcore su valor práctico es enorme porque permite sobrevivir a críticos, adds y errores de ejecución.</li><li><strong>Agilidad:</strong> aporta armadura y probabilidad de crítico; es buena, pero normalmente queda detrás de Fuerza y Aguante durante el progreso.</li><li><strong>Golpe crítico:</strong> incrementa el daño explosivo y puede activar efectos de talentos, aunque su valor depende del nivel y del equipo.</li><li><strong>Índice de golpe / habilidad de arma:</strong> reduce fallos frente a objetivos de nivel alto. A nivel bajo no persigas un umbral de banda: valora la mejora real que ofrece cada pieza.</li><li><strong>Intelecto y Espíritu:</strong> suelen ser secundarios para Guerrero; no los priorices salvo que el objeto aporte una mejora excepcional en otros aspectos.</li></ol>
+            <h4>Cómo elegir equipo</h4><ul><li>Compara DPS, daño máximo y velocidad del arma. Las habilidades que escalan con el daño del arma suelen beneficiarse de golpes base fuertes.</li><li>Conserva un escudo decente para enemigos de élite, lanzadores y mazmorras.</li><li>Un objeto verde de tu nivel puede superar a un azul antiguo si ofrece mucho más daño o aguante.</li><li>En mazmorras, ten un conjunto alternativo con defensa, aguante y armadura para tanquear.</li></ul>
+            <p class="notice">La lista es una prioridad práctica de leveo, no una simulación de DPS de nivel 60. Para tanqueo, aumenta el peso de Aguante, Defensa, armadura y bloqueo.</p>
+          
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="habilidades">
+                  <h3>Habilidades esenciales</h3>
+            <p>Aprende a reconocer visualmente tus habilidades clave. Los iconos y fichas enlazan a los registros de hechizos de ForeverDB; abre cada ficha para consultar rangos y datos disponibles.</p>
+            <div class="skill-grid">
+              <a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/100" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132337" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Cargar</strong><small>Inicia el combate desde distancia y genera ira. No puede usarse en combate; evita cargar hacia zonas con enemigos adicionales.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a>
+              <a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/6673" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132333" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Grito de batalla</strong><small>Aumenta el poder de ataque. Mantén el beneficio antes de iniciar una cadena de combates.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a>
+              <a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/7384" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132223" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Abrumar</strong><small>Ataque reactivo cuando el enemigo esquiva. Excelente para convertir una ventana defensiva en daño.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a>
+              <a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/5308" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/135358" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Ejecutar</strong><small>Remate contra enemigos con poca salud. Comprueba cuánta ira necesitas y no gastes la reserva si hay otro enemigo cerca.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a>
+              <a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/5246" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132154" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Grito intimidador</strong><small>Provoca miedo en enemigos cercanos. Úsalo para crear espacio, pero vigila que los enemigos no huyan hacia otros grupos.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a>
+              <a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/871" target="_blank" rel="noopener noreferrer">
+        <img src="https://www.foreverdb.app/data/v1/icons/132362" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span><strong>Muro de escudo</strong><small>Gran herramienta defensiva con escudo. Resérvala para daño peligroso o situaciones donde no puedas retirarte.</small><em>Ver habilidad en ForeverDB ↗</em></span>
+      </a>
+            </div>
+          
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="hardcore">
+                  <h3>Consejos para Hardcore</h3>
+            <ul><li><strong>Entra con recursos:</strong> salud completa, arma reparada, comida, vendas y pociones. La ira se genera luchando; no cuentes con tenerla al iniciar.</li><li><strong>Controla el número de enemigos:</strong> un Guerrero sin habilidades listas puede perder el control rápidamente con dos o tres objetivos.</li><li><strong>Ten escudo en las bolsas:</strong> equiparlo puede reducir el daño recibido y habilitar Bloqueo con escudo o Azote de escudo. Practica el cambio antes de necesitarlo.</li><li><strong>No sobrevalores el miedo:</strong> Grito intimidador puede dispersar enemigos y provocar pulls nuevos.</li><li><strong>Usa Aporrear para retirarte:</strong> aplica la ralentización, aléjate en línea recta y evita pasar junto a otros grupos.</li><li><strong>Vigila el estado de combate:</strong> no te quedes esperando una regeneración larga dentro de una zona con respawns.</li><li><strong>En mazmorras:</strong> marca objetivos, avisa si pierdes amenaza y no persigas enemigos que huyen hacia pasillos sin explorar.</li><li><strong>Ingeniería y consumibles:</strong> un muñeco-diana, una granada o una poción de rapidez pueden darte segundos vitales. Tenlos en una tecla accesible.</li><li><strong>Retírate pronto:</strong> si estás usando todas tus habilidades solo para mantenerte vivo, el combate ya está perdido como objetivo; céntrate en escapar.</li></ul>
+            <p>La mayor fortaleza del Guerrero es su capacidad para adaptarse con equipo y preparación. Su mayor riesgo es creer que puede aguantar cualquier combate porque tiene mucha armadura.</p>
+          
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="macros">
+                  <h3>Macros</h3>
+            <h4>Ataque automático y Golpe heroico</h4><pre><code>#showtooltip Heroic Strike
+/startattack
+/cast Heroic Strike</code></pre>
+            <h4>Abrumar con cambio a Actitud de batalla</h4><pre><code>#showtooltip Overpower
+/cast Battle Stance
+/cast Overpower</code></pre>
+            <h4>Provocar con cambio a Actitud defensiva</h4><pre><code>#showtooltip Taunt
+/cast Defensive Stance
+/cast Taunt</code></pre>
+            <h4>Equipar escudo e interrumpir</h4><pre><code>#showtooltip Shield Bash
+/equip NOMBRE_DE_ARMA
+/equip NOMBRE_DE_ESCUDO
+/cast Shield Bash</code></pre>
+            <p class="muted">Sustituye los nombres por los de tu cliente. Las habilidades protegidas pueden requerir pulsaciones separadas para cambiar de actitud y lanzar la habilidad; una macro no puede saltarse las restricciones del cliente.</p>
+          
+                </section>
+              
+                <section class="guide-panel hidden" role="tabpanel" data-panel="estrategia">
+                  <h3>Consejos y estrategia</h3><p>El Guerrero funciona mejor cuando controla la secuencia de cada encuentro. Antes de acercarte, identifica al enemigo que puede huir, lanzar un hechizo o llamar refuerzos. Abre con Cargar solo cuando el espacio esté despejado; si el pull es delicado, acércate caminando para conservar una ruta de salida.</p><ul><li><strong>Ritmo de ira:</strong> usa Golpe heroico cuando tengas ira de sobra o necesites acelerar el remate. Si el combate siguiente puede ser peligroso, conserva recursos para Aporrear, Grito intimidador o un cambio de actitud.</li><li><strong>Control reactivo:</strong> Abrumar castiga esquivas; no la dejes sin usar cuando se activa. Interrumpe lanzamientos peligrosos con Azote de escudo.</li><li><strong>Dos objetivos:</strong> Golpes de barrido puede ser eficiente, pero el daño adicional también puede atraer enemigos cercanos. Evalúa el espacio antes de usarlo.</li><li><strong>Armas:</strong> mantén entrenada la habilidad del arma que equipas. Una gran mejora con habilidad baja puede fallar más de lo esperado.</li><li><strong>Mazmorras:</strong> alterna entre daño y tanqueo con un equipo preparado. Marca al objetivo principal y evita cambiar de enemigo sin comunicarlo.</li></ul>
+                </section>
+              
+            
+
+            <section class="talent-section">
+              <div class="kicker">Talentos y progresión</div>
+              <h2>Builds recomendadas</h2>
+              
+              <div class="build-grid build-grid-embeds wowhead-grid">
+                
+                  <div class="build-card build-embed-card wowhead-card"><span class="build-tag">Guerrero · Tanque</span><strong>Build 1 — Tanque resistente</strong><p>Recomendada para subir de nivel con mucha resistencia y aguante. También permite tanquear mazmorras y controlar a los enemigos.</p><img class="warrior-build-image" src="./warrior-tanque.webp" alt="Árbol de talentos de Guerrero tanque" loading="lazy" width="1400" height="640"><a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/warrior?build=AAAAADDDEEGGFEzKzIIINOOOMPPPPPQiiiiikkkkkoooooqM222" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a></div>
+                  <div class="build-card build-embed-card wowhead-card"><span class="build-tag">Guerrero · Armas</span><strong>Build 2 — Armas de dos manos</strong><p>Recomendada para subir de nivel en grupo con un sanador. Es más difícil que la primera y no se recomienda para principiantes; a cambio, ofrece un estilo más satisfactorio con armas grandes de dos manos y golpes poderosos.</p><img class="warrior-build-image" src="./warrior-armas-dos-manos.webp" alt="Árbol de talentos de Guerrero de armas de dos manos" loading="lazy" width="1400" height="640"><a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/warrior?build=22200553347774486999cbbddddd0egeaaiiiiikkkkkoooooqm" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a></div>
+                
+              </div>
+            </section>
+
+            
+              <h2>Progresión de armas</h2>
+              <p>Ruta orientativa de mejoras para subir de nivel. El orden usa el nivel mínimo de uso cuando ForeverDB lo publica; si el objeto no exige nivel, se indica el nivel aproximado de la misión que lo entrega. Los objetos se enlazan a ForeverDB y las etiquetas distinguen mazmorra, Quest, fabricación y facción.</p>
+              <div class="table-wrap"><table class="weapon-table">
+                <thead><tr><th>Etapa</th><th>Objeto</th><th>Obtención / notas</th><th>Origen</th></tr></thead>
+                <tbody><tr><td>Quest 15+</td><td><a href="https://www.foreverdb.app/en/forever/items/276886/chol-aruk-s-trophy-sword" class="item-link rare" data-item="chol-aruks-trophy-sword" target="_blank" rel="noopener noreferrer">Espada trofeo de Chol'aruk (Chol'aruk's Trophy Sword)</a></td><td>Espada de mano principal nueva en Forever, +2 Aguante y +4 poder de ataque; recompensa de Chol'aruk the Ravener para ambas facciones.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 15+</td><td><a href="https://www.foreverdb.app/en/forever/items/276887/big-bad-basher" class="item-link uncommon" data-item="big-bad-basher" target="_blank" rel="noopener noreferrer">Gran machacador (Big Bad Basher)</a></td><td>Maza de dos manos nueva en Forever, +4 Fuerza y +6 Aguante; recompensa de Chol'aruk the Ravener.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Mazmorra 17+ (Horda)</td><td><a href="https://www.foreverdb.app/en/forever/items/270018/hammerbone" class="item-link rare" data-item="hammerbone" target="_blank" rel="noopener noreferrer">Huesomartillo (Hammerbone)</a></td><td>Maza de dos manos nueva en Forever, +7 Fuerza y +10 Espíritu; recompensa de Leaders of the Fang tras completar Cuevas de los Lamentos.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Nivel 18+</td><td><a href="https://www.foreverdb.app/en/forever/items/5194/taskmaster-axe" class="item-link rare" data-item="taskmaster-axe" target="_blank" rel="noopener noreferrer">Hacha del capataz (Taskmaster Axe)</a></td><td>Hacha de dos manos de Sneed en Las Minas de la Muerte; opción de progreso temprano.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Quest 19+ (Horda)</td><td><a href="https://www.foreverdb.app/en/forever/items/281293/weathered-deathstalkers-blade" class="item-link uncommon" data-item="weathered-deathstalkers-blade" target="_blank" rel="noopener noreferrer">Hoja desgastada de los Desuelladestinos (Weathered Deathstalker's Blade)</a></td><td>Espada nueva en Forever, recompensa de Valuable Vantages; exclusiva de la Horda.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Nivel 21+</td><td><a href="https://www.foreverdb.app/en/forever/items/15241/battle-knife" class="item-link uncommon" data-item="battle-knife" target="_blank" rel="noopener noreferrer">Cuchillo de batalla (Battle Knife)</a></td><td>Daga de una mano confirmada en Forever; botín de Lorgus Jett en Profundidades de Brazanegra o del Centinela inestable.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 23+ (Alianza)</td><td><a href="https://www.foreverdb.app/en/forever/items/273817/graverobber-s-shovel" class="item-link rare" data-item="graverobbers-shovel" target="_blank" rel="noopener noreferrer">Pala del saqueatumbas (Graverobber's Shovel)</a></td><td>Maza de dos manos nueva en Forever. Botín de Dextren Ward en la Mazmorra de Ventormenta; acceso desde la Alianza.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Nivel 28+</td><td><a href="https://www.foreverdb.app/en/forever/items/19553/legionnaires-sword" class="item-link rare" data-item="legionnaires-sword" target="_blank" rel="noopener noreferrer">Espada de legionario (Legionnaire's Sword)</a></td><td>Espada vendida por el intendente de los Warsong en Los Baldíos; exclusiva de la Horda.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Vendedor</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Nivel 29–40</td><td><a href="https://www.foreverdb.app/en/forever/items/6687/corpsemaker" class="item-link rare" data-item="corpsemaker" target="_blank" rel="noopener noreferrer">Fabricante de cadáveres (Corpsemaker)</a></td><td>Hacha de dos manos de la mazmorra Zahúrda Rajacieno (Razorfen Kraul). Botín de jefe; útil para personajes que pueden usar hachas.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 30–40</td><td><a href="https://www.foreverdb.app/en/forever/items/6830/bonebiter" class="item-link rare" data-item="bonebiter" target="_blank" rel="noopener noreferrer">Mordedora de huesos (Bonebiter)</a></td><td>Hacha de dos manos obtenida como recompensa de una cadena de misión de la Alianza. Una alternativa importante para progresión de esa facción.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Nivel 30+</td><td><a href="https://www.foreverdb.app/en/forever/items/6975/whirlwind-axe" class="item-link rare" data-item="whirlwind-axe" target="_blank" rel="noopener noreferrer">Hacha de torbellino (Whirlwind Axe)</a></td><td>Recompensa de la cadena de clase del Guerrero, disponible para ambas facciones. Excelente arma de dos manos si completas el desafío y consigues ayuda para los componentes.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Misión de clase</span></div></td></tr><tr><td>Quest 35+ (Alianza)</td><td><a href="https://www.foreverdb.app/en/forever/items/271795/wanderer-s-broadsword" class="item-link rare" data-item="wanderers-broadsword" target="_blank" rel="noopener noreferrer">Espada ancha del errante (Wanderer's Broadsword)</a></td><td>Recompensa de Test Your Theory. Espada de dos manos nueva en Forever con +8 Aguante y 1% de golpe; alternativa si no has conseguido una buena hacha.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Quest 35+ (Alianza)</td><td><a href="https://www.foreverdb.app/en/forever/items/271794/centaur-spear" class="item-link rare" data-item="centaur-spear" target="_blank" rel="noopener noreferrer">Lanza centauro (Centaur Spear)</a></td><td>Arma de asta nueva en Forever, requiere nivel 35; +9 Fuerza y +11 Aguante, recompensa de Test Your Theory.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Quest 35+ (Alianza)</td><td><a href="https://www.foreverdb.app/en/forever/items/270078/guardian-staff" class="item-link rare" data-item="guardian-staff" target="_blank" rel="noopener noreferrer">Bastón del Guardián (Guardian Staff)</a></td><td>Bastón nuevo de Forever, +11 Agilidad y +11 Aguante; recompensa de The Hidden Chamber.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Quest 36+ (Alianza)</td><td><a href="https://www.foreverdb.app/en/forever/items/274940/unbalanced-fighting-stick" class="item-link rare" data-item="unbalanced-fighting-stick" target="_blank" rel="noopener noreferrer">Bastón de combate desequilibrado (Unbalanced Fighting Stick)</a></td><td>Arma de asta nueva en Forever, recompensa de Snargl's Snout. Requiere aprender la habilidad de armas de asta; +13 Fuerza y +8 Aguante.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-alliance">Alianza</span></div></td></tr><tr><td>Nivel 37+</td><td><a href="https://www.foreverdb.app/en/forever/items/7717/ravager" class="item-link rare" data-item="ravager" target="_blank" rel="noopener noreferrer">Devastadora (Ravager)</a></td><td>Hacha de dos manos que puede caer en la Armería del Monasterio Escarlata. Su efecto de torbellino es potente, pero puede ser incómodo cerca de enemigos adicionales.</td><td><div class="weapon-pills"><span class="weapon-source source-dungeon">Mazmorra</span></div></td></tr><tr><td>Nivel 40+</td><td><a href="https://www.foreverdb.app/en/forever/items/274753/jhordy-s-misplaced-screwdriver" class="item-link rare" data-item="jhordys-misplaced-screwdriver" target="_blank" rel="noopener noreferrer">Destornillador extraviado de Jhordy (Jhordy's Misplaced Screwdriver)</a></td><td>Daga rara nueva en Forever con +6 Fuerza y +9 Agilidad; vendida por Rettrick en Tanaris.</td><td><div class="weapon-pills"><span class="weapon-source source-class">Vendedor</span></div></td></tr><tr><td>Nivel 45+</td><td><a href="https://www.foreverdb.app/en/forever/items/17705/thrash-blade" class="item-link rare" data-item="thrash-blade" target="_blank" rel="noopener noreferrer">Zumbaespada (Thrash Blade)</a></td><td>Espada de una mano de recompensa de misión en Maraudon. Muy buena opción para Furia o para llevar con escudo según la configuración.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 54+</td><td><a href="https://www.foreverdb.app/en/forever/items/274270/weed-whacker" class="item-link rare" data-item="weed-whacker" target="_blank" rel="noopener noreferrer">Cortahierbas (Weed Whacker)</a></td><td>Hacha de dos manos nueva en Forever, recompensa de Celastrus the Bitter. Opción tardía con daño adicional contra plantas.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 54+ (Horda)</td><td><a href="https://www.foreverdb.app/en/forever/items/281588/nature-s-cull" class="item-link rare" data-item="natures-cull" target="_blank" rel="noopener noreferrer">Desbrozadora de la naturaleza (Nature's Cull)</a></td><td>Arma de asta nueva de nivel de objeto 60, +26 Aguante y +23 poder de ataque; recompensa de Head Scratcher.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-horde">Horda</span></div></td></tr><tr><td>Quest 54+</td><td><a href="https://www.foreverdb.app/en/forever/items/274265/brush-cutter" class="item-link rare" data-item="brush-cutter" target="_blank" rel="noopener noreferrer">Cortador de maleza (Brush Cutter)</a></td><td>Hacha de una mano nueva en Forever, +5 Aguante y efecto tóxico contra plantas; recompensa de Celastrus the Bitter.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 54+</td><td><a href="https://www.foreverdb.app/en/forever/items/275700/glaive-thrower-muffler" class="item-link rare" data-item="glaive-thrower-muffler" target="_blank" rel="noopener noreferrer">Silenciador de lanzagujas (Glaive Thrower Muffler)</a></td><td>Maza de una mano nueva en Forever, +6 Fuerza y +7 Aguante; +15 poder de ataque contra mecánicos, recompensa de Drum Up Trouble.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span></div></td></tr><tr><td>Quest 54+ (Horda)</td><td><a href="https://www.foreverdb.app/en/forever/items/281586/elderwild-construction-hammer" class="item-link rare" data-item="elderwild-construction-hammer" target="_blank" rel="noopener noreferrer">Martillo de construcción de Elderwild (Elderwild Construction Hammer)</a></td><td>Maza de mano principal nueva de Forever, +8 Aguante, +10 Intelecto y +4 Espíritu; recompensa de Head Scratcher.</td><td><div class="weapon-pills"><span class="weapon-source source-quest">Quest</span><span class="weapon-source faction-horde">Horda</span></div></td></tr></tbody>
+              </table></div>
+            
+          </article>
+
+
+        </div>
+      </main><footer class="site-footer">
+    <div class="shell footer-row">
+      <div>
+        <div class="footer-brand">Guía Forever</div>
+        Una biblioteca comunitaria para WoW Forever.
+      </div>
+      <div>
+        Proyecto fan-made, no afiliado con Blizzard Entertainment.<br>
+        ¿Quieres apoyar al desarrollo? <a class="text-link" href="https://ko-fi.com/guiaforever" target="_blank" rel="noopener">Ko-fi</a><br>
+        ¿Notas algún error? <a class="text-link" href="mailto:snkio@icloud.com">Contáctanos</a>
+      </div>
+    </div>
+  </footer><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{const s=b.closest(".article")||document;s.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-selected",x===b?"true":"false")});s.querySelectorAll("[data-panel]").forEach(x=>x.classList.toggle("hidden",x.dataset.panel!==b.dataset.tab))}));const t=location.hash.slice(1);if(t)[...document.querySelectorAll("[data-tab]")].find(b=>b.dataset.tab===t)?.click();document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});</script><script>window.foreverdbTooltips={colorLinks:true,iconizeLinks:true};</script><script src="https://www.foreverdb.app/widgets/tooltips.js" async></script><script src="https://www.foreverdb.app/widgets/embed.js" async></script></body></html>
