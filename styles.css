@@ -1591,3 +1591,37 @@ body { font-size:16px; }
   line-height:1 !important;
   transform:translate(5px,-3px) !important;
 }
+
+
+/* Botón de copia para cada bloque de macro. */
+.guide-panel[data-panel="macros"] pre {
+  position:relative !important;
+  padding:48px 16px 16px !important;
+}
+.guide-panel[data-panel="macros"] pre .macro-copy {
+  position:absolute !important;
+  top:9px !important;
+  right:10px !important;
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  min-width:82px !important;
+  min-height:30px !important;
+  padding:5px 12px !important;
+  border:1px solid #8960ad !important;
+  border-radius:7px !important;
+  background:linear-gradient(135deg,#38204c,#241531) !important;
+  color:#f2d78c !important;
+  font:700 12px/1.2 inherit !important;
+  cursor:pointer !important;
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+.guide-panel[data-panel="macros"] pre .macro-copy:hover {
+  border-color:#d2ad65 !important;
+  background:#4a2d60 !important;
+}
+.guide-panel[data-panel="macros"] pre .macro-copy.copied {
+  border-color:#64bd79 !important;
+  background:#173d2a !important;
+  color:#baf2c5 !important;
+}
