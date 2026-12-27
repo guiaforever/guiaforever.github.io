@@ -470,6 +470,62 @@
       .brand-name { font-size: 15px; }
       .brand-subtitle { font-size: 8px; letter-spacing: 1px; }
     }
+
+    /* Ajuste global de componentes heredados al branding violeta/oro. */
+    :root {
+      --bg:#090511; --panel:#140b20; --panel-light:#21102f;
+      --line:#51265f; --gold:#e9a83d; --gold-light:#ffd27a;
+      --green:#c66be8; --text:#f7efff; --muted:#bba9c9;
+      --danger:#ff718b; --purple:#a52bd0; --purple-bright:#df62ff;
+    }
+    body, #app { background-color:#090511; color:#f7efff; }
+    .site-header,.dropdown-menu,.side-box,.info-card,.build-card,
+    .notice,.guide-panel,.item-tooltip,.modal,.tooltip,.search-panel {
+      background-color:#170d24 !important; border-color:#51265f !important;
+    }
+    .hero,.page-hero { background-color:#0c0615; }
+    .hero { background-image:linear-gradient(90deg,#090511 0%,#090511e8 38%,#09051177 100%),var(--hero-image); }
+    .page-hero { background-image:radial-gradient(ellipse at 15% 0%,#42104e 0,transparent 60%),linear-gradient(120deg,#1c0b29,#100719 68%,#090511); }
+    .article h2,.article h3,.article h4,.side-box h3,.page-hero h1,.hero h1,
+    .brand-name,.info-card strong,.build-card strong { color:#ffd27a; }
+    .article p,.article li,.muted,.brand-subtitle { color:#cbbbd8; }
+    .article pre,.build-embed-card iframe,.warrior-build-image { border-color:#51265f !important; background:#0d0716 !important; }
+    .guide-tabs button,.tab-button,[role="tab"] {
+      color:#e9d8f5 !important; background:#21102f !important;
+      border:1px solid #653276 !important; box-shadow:none !important;
+    }
+    .guide-tabs button:hover,.tab-button:hover,[role="tab"]:hover {
+      color:#ffd27a !important; background:#351543 !important;
+      border-color:#a34cbd !important;
+    }
+    .guide-tabs button.active,.tab-button.active,[role="tab"][aria-selected="true"] {
+      color:#ffe0a0 !important; background:linear-gradient(135deg,#552064,#32113f) !important;
+      border-color:#d28a3b !important; box-shadow:inset 0 -2px #e9a83d !important;
+    }
+    .button,.button.primary,button.button {
+      color:#1b0c22 !important; background:linear-gradient(135deg,#ffd27a,#d98a2e) !important;
+      border-color:#e9a83d !important;
+    }
+    .button.secondary { color:#f1dfff !important; background:#21102f !important; border-color:#75408a !important; }
+    .main-nav a,.nav-trigger { color:#e5d5ef; }
+    .main-nav a:hover,.main-nav a.active,.nav-trigger:hover { color:#ffd27a; background:#351543; }
+    .dropdown-menu a:hover,.side-box a:hover,.text-link:hover { color:#e6a7ff; }
+    .support-banner { color:#f5d9ff; background:#21102f; border-color:#75408a; }
+    .support-banner strong,.support-banner b { color:#ffd27a; }
+    .table-wrap,table,th,td { border-color:#51265f !important; }
+    th { color:#ffd27a !important; background:#291337 !important; }
+    td { color:#e8dcef; background:#140b20; }
+    tr:nth-child(even) td { background:#1a0e27; }
+    .weapon-source,.build-tag { color:#f4c875; background:#321640; border-color:#75408a; }
+    .source-dungeon,.source-quest,.source-world,.source-class,
+    .faction-horde,.faction-alliance { color:#ead7f4; background:#291337; border-color:#75408a; }
+    .addon-card::before { background:linear-gradient(145deg,#552064,#21102f) !important; border-color:#a34cbd !important; color:#ffd27a !important; }
+    .menu-toggle { color:#ffd27a; background:#21102f; border-color:#75408a; }
+    .notice { color:#eadcf4; }
+    .notice strong { color:#ffd27a; }
+    .class-icon,.class-badge { filter:drop-shadow(0 0 5px #b43bd533); }
+    a { text-decoration-color:#a34cbd; }
+    ::selection { color:#100718; background:#e6a7ff; }
 </style>
 </head>
 
@@ -481,7 +537,7 @@
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#inicio">
-        <img class="brand-logo" src="./guia-forever-logo.webp" alt="Logo de Guía Forever">
+        <img class="brand-logo" src="./guia-forever-logo.png" alt="Logo de Guía Forever">
         <span>
           <span class="brand-name">Guía Forever</span>
           <span class="brand-subtitle">Guías, consejos, lore y más</span>
