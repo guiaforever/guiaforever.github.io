@@ -239,6 +239,15 @@
     .addon-card[data-addon="atlasloot"]::before { content:"AL"; display:grid; place-items:center; color:#f4d98f; font:900 17px/1 Georgia,serif; background:linear-gradient(145deg,#57431e,#211a10); border-color:#b28d4a; }
     .addon-card[data-addon="flareui"]::before { content:"🐾"; display:grid; place-items:center; font:25px/1 sans-serif; background:linear-gradient(145deg,#24433b,#111b17); border-color:#6b9c83; }
 
+    /* Iconos oficiales de CurseForge */
+    .addon-card[data-addon="leatrix-maps"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/thumbnails/483/28/64/64/637782408015473073.png"); background-size:cover; background-repeat:no-repeat; background-color:#101711; }
+    .addon-card[data-addon="leatrix-plus"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/thumbnails/483/32/64/64/637782408501667202.png"); background-size:cover; background-repeat:no-repeat; background-color:#101711; }
+    .addon-card[data-addon="questie"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/thumbnails/351/162/64/64/637505206198965674.png"); background-size:cover; background-repeat:no-repeat; background-color:#101711; }
+    .addon-card[data-addon="oneforall"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/thumbnails/2151/847/64/64/639286533629970446.png"); background-size:cover; background-repeat:no-repeat; background-color:#101711; }
+    .addon-card[data-addon="auctionator"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/thumbnails/1403/232/64/64/638909541952729618.png"); background-size:cover; background-repeat:no-repeat; background-color:#101711; }
+    .addon-card[data-addon="restedxp"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/thumbnails/2066/254/64/64/639257936596340972.png"); background-size:cover; background-repeat:no-repeat; background-color:#101711; }
+    .addon-card[data-addon="pawn"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/thumbnails/320/97/64/64/637427080899696008.jpeg"); background-size:cover; background-repeat:no-repeat; background-color:#101711; }
+
     /* Logos de addons alojados en el CDN de CurseForge */
     .addon-card[data-addon="auctionator"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/452/612/64/64/637716877764090985.png"); background-size:contain; background-repeat:no-repeat; background-color:#fff; }
     .addon-card[data-addon="questie"]::before { content:""; background-image:url("https://media.forgecdn.net/avatars/351/162/64/64/637505206198965674.png"); background-size:contain; background-repeat:no-repeat; background-color:#fff; }
@@ -381,7 +390,6 @@
     .danger-map-grid.danger-map-interactive figcaption { padding:13px 16px 15px; }
     .build-grid-embeds.wowhead-grid { grid-template-columns:minmax(0,1fr); }
     .build-embed-card.wowhead-card iframe { width:100%; height:920px; max-width:100%; border:1px solid #405744; border-radius:8px; background:#101711; }
-    .wowhead-build-preview iframe { display:block; width:100%; min-height:780px; height:780px; border:1px solid #405744; border-radius:8px; background:#101711; }
     .wowhead-build-preview p { margin:12px 0 0; }\n    .build-embed-card.wowhead-card .button { margin-top:12px; }\n    .info-card.addon-card::before { width:52px; height:52px; aspect-ratio:1 / 1; flex:0 0 52px; background-size:contain; background-repeat:no-repeat; }
     .build-embed-card.wowhead-card .wowhead-fallback { display:inline-flex; margin-top:10px; }
     @media(max-width:720px){ .danger-map-frame{height:560px;} .build-embed-card.wowhead-card iframe{height:1050px;} }
@@ -1394,14 +1402,14 @@
         intro: "Guías de instalación, configuración y addons recomendados para WoW Forever.",
         tabs: {
           imprescindibles: { title: "Addons imprescindibles", body: `<div class="two-column">
-            <div class="info-card addon-card" data-addon="restedxp"><strong>RestedXP Guide</strong><small>Guías de subir de nivel paso a paso dentro del juego. En CurseForge figura como compatible con WoW Forever 1.60.1. Hay rutas gratuitas adaptadas a Forever y otras guías pueden requerir compra.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/restedxp-guide" target="_blank" rel="noopener noreferrer">Descargar RestedXP ↗</a> · <a class="text-link" href="https://www.curseforge.com/wow/addons/free-adapted-routes-for-restedxp-en-ru" target="_blank" rel="noopener noreferrer">Rutas adaptadas gratuitas ↗</a></div>
+            <div class="info-card addon-card" data-addon="restedxp"><strong>RestedXP Guide</strong><small>Guías de subir de nivel paso a paso dentro del juego. En CurseForge figura como compatible con WoW Forever 1.60.1.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/restedxp-guide" target="_blank" rel="noopener noreferrer">Descargar RestedXP ↗</a></div>
             <div class="info-card addon-card" data-addon="auctionator"><strong>Auctionator</strong><small>Herramienta para buscar, comparar, comprar y publicar objetos en la casa de subastas. La página de CurseForge ofrece archivos específicos para Forever 1.60.1.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/auctionator" target="_blank" rel="noopener noreferrer">Descargar Auctionator ↗</a></div>
             <div class="info-card addon-card" data-addon="questie"><strong>Questie</strong><small>Ayudante de misiones: objetivos, ubicaciones, seguimiento y mapa. Existe una versión compatible con WoW Forever.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/questie" target="_blank" rel="noopener">Descargar en CurseForge ↗</a></div>
             <div class="info-card addon-card" data-addon="oneforall"><strong>OneForAll — Forever</strong><small>Suite modular para profesiones, recetas, mascotas, mazmorras, misiones, libros y herramientas de planificación.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/oneforall-forever" target="_blank" rel="noopener">Descargar en CurseForge ↗</a></div>
             <div class="info-card addon-card" data-addon="leatrix-plus"><strong>Leatrix Plus</strong><small>Mejoras de calidad de vida: automatizaciones opcionales, chat, minimapa, vendedores y ajustes de interfaz.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/leatrix-plus" target="_blank" rel="noopener">Descargar en CurseForge ↗</a></div>
             <div class="info-card addon-card" data-addon="leatrix-maps"><strong>Leatrix Maps</strong><small>Mejoras de mapa, puntos de interés, exploración y navegación.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/leatrix-maps" target="_blank" rel="noopener">Descargar en CurseForge ↗</a></div>
             <div class="info-card addon-card" data-addon="pawn"><strong>Pawn</strong><small>Compara equipo mediante pesos de estadísticas. En Forever revisa y personaliza los pesos; no tomes su puntuación predeterminada como verdad absoluta.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/pawn" target="_blank" rel="noopener">Descargar en CurseForge ↗</a></div>
-            <div class="info-card addon-card" data-addon="atlasloot"><strong>AtlasLoot Classic Forever</strong><small>Tablas de botín, objetos de jefes y listas de equipo recomendado para Forever.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/atlasloot-forever" target="_blank" rel="noopener">Descargar en CurseForge ↗</a></div>
+            
           </div>` },
           interfaz: { title: "Interfaz", body: `<div class="two-column"><div class="info-card addon-card" data-addon="flareui"><strong>FlareUI</strong><small>Mejora modular de la interfaz original: barras, marcos, HUD, chat y tooltips sin reemplazar por completo el estilo de Blizzard.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/flareui" target="_blank" rel="noopener">Descargar FlareUI ↗</a></div><div class="info-card"><strong>Leatrix Plus</strong><small>Opciones para ordenar minimapa, chat, alertas y pequeños detalles de la interfaz.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/leatrix-plus" target="_blank" rel="noopener">Descargar Leatrix Plus ↗</a></div><div class="info-card"><strong>Leatrix Maps</strong><small>Mapa más cómodo y configurable.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/leatrix-maps" target="_blank" rel="noopener">Descargar Leatrix Maps ↗</a></div></div>` },
           combate: { title: "Combate", body: `<p>Combina herramientas que no se solapen: barras de lanzamiento, temporizadores de auras, medidores de amenaza y registros de combate. Comprueba compatibilidad específica con Forever antes de instalar.</p><div class="info-card"><strong>Pawn</strong><small>Comparación de equipo y mejoras. Recuerda configurar pesos de estadísticas apropiados para tu clase y especialización.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/pawn" target="_blank" rel="noopener">Descargar Pawn ↗</a></div><div class="info-card"><strong>OneForAll</strong><small>Herramientas de personaje, equipo, profesiones y seguimiento.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/oneforall-forever" target="_blank" rel="noopener">Descargar OneForAll ↗</a></div>` },
@@ -1556,7 +1564,7 @@
                     <span class="build-tag">Guerrero · Tanque</span>
                     <strong>Build recomendada para subir de nivel 1 - 60</strong>
                     <p>Configuración de tanque para progresar del nivel 1 al 60, con talentos orientados a aguantar y controlar los enemigos.</p>
-                    <div class="wowhead-build-preview"><iframe src="https://www.wowhead.com/forever/talent-calc/warrior/vohgvt003-0505000501-250033120301021351_t0/2BEffHgAnfKrSqTvq1BDHk0C" title="Wowhead Forever — Guerrero Tanque, build recomendada nivel 1 a 60" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p><a class="button" href="https://www.wowhead.com/forever/talent-calc/warrior/vohgvt003-0505000501-250033120301021351_t0/2BEffHgAnfKrSqTvq1BDHk0C" target="_blank" rel="noopener noreferrer">Abrir build en Wowhead ↗</a></p></div>
+                    <p class="build-availability-note">La vista previa incrustada no está disponible. Abre la build directamente en Wowhead para verla completa.</p><a class="button" href="https://www.wowhead.com/forever/talent-calc/warrior/vohgvt003-0505000501-250033120301021351_t0/2BEffHgAnfKrSqTvq1BDHk0C" target="_blank" rel="noopener noreferrer">Ver build en Wowhead ↗</a>
                   </div>
                   <div class="build-card build-embed-card wowhead-card">
                     <span class="build-tag">Calculadora · WoW Forever</span>
@@ -1628,7 +1636,7 @@
               `).join("")}
             </div>
           </article>
-          <aside class="sidebar"><div class="side-box"><h3>Secciones</h3><a href="#hardcore">Hardcore</a><a href="#addons">Addons</a></div></aside>
+          <aside class="sidebar"><div class="side-box"><h3>Biblioteca</h3><a href="#lore">Lore</a><a href="#hardcore">Hardcore</a><a href="#addons">Addons</a></div></aside>
         </div>
       `;
     }
@@ -1646,9 +1654,7 @@
             ${article.body || `<div class="notice">Contenido aún no disponible. Estamos trabajando en ello.</div>`}
             <a class="text-link" href="#lore">← Volver a Lore</a>
           </article>
-          <aside class="sidebar"><div class="side-box"><h3>Más artículos</h3>
-            ${LORE_ARTICLES.filter(item => item.id !== article.id).map(item => `<a href="#lore/${item.id}">${item.title}</a>`).join("")}
-          </div></aside>
+          <aside class="sidebar"><div class="side-box"><h3>Biblioteca</h3><a href="#lore">Lore</a><a href="#hardcore">Hardcore</a><a href="#addons">Addons</a></div></aside>
         </div>
       `;
     }
@@ -1662,6 +1668,10 @@
       const hasTabs = tabKeys.length > 0;
 
       let sectionContent = "";
+      if (sectionId === "addons") {
+        const flare = '<div class="info-card addon-card" data-addon="flareui"><strong>FlareUI</strong><small>Mejora modular de la interfaz original: barras, marcos, HUD, chat y tooltips sin reemplazar por completo el estilo de Blizzard.</small><br><a class="text-link" href="https://www.curseforge.com/wow/addons/flareui" target="_blank" rel="noopener noreferrer">Descargar FlareUI ↗</a></div>';
+        sectionContent = (tabs.imprescindibles ? tabs.imprescindibles.body.replace("</div>", flare + "</div>") : '<div class="two-column">' + flare + '</div>');
+      } else if (hasTabs) {
       if (hasTabs) {
         sectionContent = `
           <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
