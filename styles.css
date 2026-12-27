@@ -1884,3 +1884,9 @@ body { font-size:16px; }
 .guide-panel[data-panel="macros"] pre .macro-copy:hover {
   background:linear-gradient(135deg,#ffe09a,#e7a13e) !important;border-color:#f1b34e !important;
 }
+
+
+/* Los modales de Builds deben poder abrirse aunque su pestaña esté oculta. */
+.guide-panel[data-panel="builds"].hidden:has(.build-modal.is-open) {
+  display:block !important;
+}
