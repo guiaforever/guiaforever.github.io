@@ -1022,3 +1022,66 @@ body { font-size:16px; }
   .build-modal-dialog { width:98vw; height:94vh; padding:9px; }
   .attribute-pill { font-size:12px; }
 }
+
+
+/* Correcciones visuales solicitadas */
+.support-banner { align-items:center !important; }
+.support-cup {
+  align-self:center !important;
+  display:flex !important; align-items:center !important; justify-content:center !important;
+  line-height:1 !important; padding:0 !important; margin:0 !important;
+  transform:translateY(0) !important;
+}
+.rating-label { align-items:center !important; min-height:34px; }
+.rating-label h3 { font-size:17px !important; line-height:1.4 !important; }
+@media(max-width:720px){ .rating-label h3 { font-size:16px !important; } }
+
+/* Acordeones de niveles */
+.level-accordion {
+  margin:12px 0; border:1px solid #563267; border-radius:9px;
+  background:linear-gradient(135deg,#1b1026,#120a1a); overflow:hidden;
+}
+.level-accordion summary {
+  position:relative; cursor:pointer; list-style:none;
+  padding:13px 42px 13px 16px; color:#f2d990; font-size:16px;
+  font-weight:850; user-select:none;
+}
+.level-accordion summary::-webkit-details-marker { display:none; }
+.level-accordion summary::after {
+  content:"+"; position:absolute; right:16px; top:50%;
+  transform:translateY(-50%); color:#ffd27a; font-size:22px; line-height:1;
+}
+.level-accordion[open] summary { border-bottom:1px solid #563267; background:#241331; }
+.level-accordion[open] summary::after { content:"−"; }
+.level-accordion ul { padding:14px 22px 8px 40px !important; }
+
+/* El panel de habilidades usa el mismo tema morado que las demás tarjetas. */
+.guide-panel[data-panel="habilidades"] {
+  background:#100718 !important; border-color:#432050 !important;
+}
+.guide-panel[data-panel="habilidades"] .info-card,
+.guide-panel[data-panel="habilidades"] .build-card {
+  background:#170d24 !important; border-color:#51265f !important;
+}
+
+/* Los colores de obtención y facción prevalecen sobre los estilos genéricos. */
+.weapon-source.faction-horde {
+  color:#ffd6d6 !important; background:#6b1e2a !important; border-color:#d34d5b !important;
+}
+.weapon-source.faction-alliance {
+  color:#d8ecff !important; background:#173e69 !important; border-color:#4c9be8 !important;
+}
+.weapon-source.source-dungeon {
+  color:#ffe0a8 !important; background:#63350e !important; border-color:#e59a38 !important;
+}
+.weapon-source.source-quest {
+  color:#fff0a6 !important; background:#66500d !important; border-color:#d6b83f !important;
+}
+
+/* Arte de Hakkar para la tarjeta de la epidemia: imagen verificada del incidente. */
+.article .two-column > .info-card:nth-child(4)::before {
+  background-image:url("https://i.kym-cdn.com/photos/images/newsfeed/001/170/194/6e8.jpg") !important;
+  background-position:center 42% !important;
+  opacity:1 !important;
+  filter:blur(1px) saturate(.9) brightness(.55) !important;
+}
