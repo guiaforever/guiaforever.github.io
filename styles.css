@@ -1701,3 +1701,48 @@ body { font-size:16px; }
     box-shadow:0 0 0 4px #160d20 !important;
   }
 }
+
+
+/* Las tarjetas destacadas del Home son superficies clicables completas. */
+.feature-grid .feature-card {
+  position:relative !important;
+  cursor:pointer !important;
+}
+.feature-grid .feature-card .text-link {
+  position:static !important;
+  display:inline-block;
+}
+.feature-grid .feature-card .text-link::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  border-radius:inherit;
+}
+.feature-grid .feature-card:focus-within {
+  outline:2px solid rgba(196,157,232,.72);
+  outline-offset:3px;
+}
+.feature-grid .feature-card:hover {
+  border-color:rgba(186,139,221,.72);
+}
+
+/* Alinear el nombre de cada addon con el borde superior de su icono. */
+.info-card.addon-card {
+  padding-top:16px !important;
+}
+.info-card.addon-card > strong {
+  display:block !important;
+  margin:0 0 4px !important;
+  padding:0 !important;
+  line-height:1.2 !important;
+  vertical-align:top !important;
+}
+.info-card.addon-card > small {
+  display:block !important;
+  margin:0 !important;
+  line-height:1.35 !important;
+}
+.info-card.addon-card > .addon-logo {
+  top:16px !important;
+}
