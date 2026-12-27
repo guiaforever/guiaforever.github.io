@@ -1,0 +1,41 @@
+= Guía Forever
+:description: Guía comunitaria en español para WoW Classic Forever y el modo Hardcore.
+:toc: left
+:toclevels: 2
+:sectnums:
+
+Guía Forever es un sitio comunitario en español dedicado a ayudar a los jugadores de *World of Warcraft Classic Forever*, con especial atención a la experiencia *Hardcore*.
+
+Sitio web: https://guiaforever.com/
+
+== Contenido del sitio
+
+* Guías de clases y recomendaciones para progresar.
+* Builds de talentos con capturas optimizadas y enlaces a la calculadora de https://www.foreverdb.app/[ForeverDB].
+* Consejos y recursos para jugar en solitario o en grupo.
+* Mapas y referencias para zonas, enemigos y objetivos.
+* Selección de addons útiles para mejorar la experiencia de juego.
+
+== Builds y calculadoras
+
+Las builds publicadas son recomendaciones orientativas para distintos estilos de juego y etapas de progresión. Cada configuración que dispone de una captura incluye un enlace para abrirla en ForeverDB y consultarla o modificarla.
+
+Las recomendaciones pueden variar según el nivel, el equipo, la composición del grupo y los cambios del juego. Úsalas como punto de partida y adapta los talentos a tu forma de jugar.
+
+== Filosofía de la guía
+
+Guía Forever busca reunir información práctica, clara y accesible en español. El objetivo es ayudar a la comunidad a prepararse mejor, tomar decisiones informadas y disfrutar de sus aventuras en Azeroth.
+
+== Contribuciones y sugerencias
+
+Las correcciones, sugerencias y aportaciones de la comunidad son bienvenidas. Si encuentras información desactualizada o tienes una recomendación que pueda mejorar una guía, compártela con el equipo del proyecto.
+
+== Tecnologías y recursos
+
+* Sitio estático publicado mediante https://pages.github.com/[GitHub Pages].
+* Código fuente y contenido alojados en https://github.com/guiaforever/guiaforever.github.io[GitHub].
+* Calculadoras de talentos enlazadas desde https://www.foreverdb.app/[ForeverDB].
+
+== Aviso
+
+Guía Forever es un proyecto comunitario y no está afiliado ni respaldado oficialmente por Blizzard Entertainment. World of Warcraft y sus elementos relacionados son marcas de sus respectivos propietarios.
