@@ -1274,3 +1274,65 @@ body { font-size:16px; }
 @media(max-width:650px) {
   .page-hero::before { right:-30px !important; opacity:.17 !important; }
 }
+
+/* Ajustes finales solicitados */
+.support-cup { transform:translateY(-2px) !important; }
+
+/* Las tres tarjetas destacadas comparten exactamente el mismo ancho. */
+.feature-grid {
+  display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  align-items:stretch !important;
+}
+.feature-grid .feature-card { grid-column:auto !important; width:100% !important; min-width:0 !important; }
+@media(max-width:760px) {
+  .feature-grid { grid-template-columns:1fr !important; }
+}
+
+/* Pills de navegación de clase en una sola línea; en móvil se desplazan horizontalmente. */
+.guide-tabs {
+  display:flex !important;
+  flex-wrap:nowrap !important;
+  gap:7px !important;
+  overflow-x:auto !important;
+  overflow-y:hidden !important;
+  white-space:nowrap !important;
+  scrollbar-width:thin;
+  padding-bottom:7px !important;
+}
+.guide-tabs button {
+  flex:1 0 auto !important;
+  white-space:nowrap !important;
+}
+@media(min-width:900px) {
+  .guide-tabs button { flex:1 1 0 !important; min-width:0 !important; }
+}
+
+/* Contraste más marcado entre panel de habilidades y tarjetas interiores. */
+.guide-panel[data-panel="habilidades"] {
+  background:#0b0612 !important;
+  border-color:#40234f !important;
+}
+.guide-panel[data-panel="habilidades"] .skill-card {
+  background:linear-gradient(145deg,#100819,#09040f) !important;
+  border-color:#4a2b5d !important;
+  box-shadow:inset 0 1px 0 #ffffff08,0 5px 16px #0006 !important;
+}
+
+/* Sin emblemas grandes en el lado derecho de los banners. */
+.page-hero::before { display:none !important; content:none !important; }
+.page-hero[data-hero="hardcore"]::before,
+.page-hero[data-hero="addons"]::before { display:none !important; content:none !important; }
+
+/* OneForAll: no reutilizar el asset de galería (era una captura de mazmorra/raid).
+   Usar el emblema del addon, alojado localmente para evitar URLs de thumbnails equivocadas. */
+.info-card.addon-card[data-addon="oneforall"]::before,
+.addon-card[data-addon="oneforall"]::before {
+  content:"" !important;
+  background-image:url("/oneforall-icon.svg") !important;
+  background-size:contain !important;
+  background-position:center !important;
+  background-repeat:no-repeat !important;
+  background-color:#100d0b !important;
+  border:1px solid #a8894e !important;
+}
