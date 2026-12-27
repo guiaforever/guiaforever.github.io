@@ -1509,3 +1509,35 @@ body { font-size:16px; }
 .hero-actions > .support-banner .support-cup {
   transform:translate(5px,0px) !important;
 }
+
+
+/* En escritorio, una guía visual tenue conecta cada categoría con su nota. */
+@media(min-width:761px) {
+  .rating-label {
+    display:flex !important;
+    align-items:center !important;
+    gap:12px !important;
+  }
+  .rating-label h3 {
+    display:flex !important;
+    flex:1 1 auto !important;
+    align-items:center !important;
+    min-width:0 !important;
+    gap:12px !important;
+  }
+  .rating-label h3::after {
+    content:"";
+    display:block;
+    flex:1 1 auto;
+    min-width:18px;
+    height:1px;
+    border-top:1px dotted rgba(190,151,218,.32);
+    transform:translateY(1px);
+  }
+  .rating-label > span {
+    position:relative;
+    z-index:1;
+    flex:0 0 auto !important;
+    box-shadow:0 0 0 4px rgba(18,9,27,.72);
+  }
+}
