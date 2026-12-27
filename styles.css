@@ -1746,3 +1746,33 @@ body { font-size:16px; }
 .info-card.addon-card > .addon-logo {
   top:16px !important;
 }
+
+
+/* FIX definitivo: el estilo general de .info-card las anclaba abajo.
+   Las tarjetas de addons deben empezar arriba junto al icono. */
+.article .two-column > .info-card.addon-card {
+  display:block !important;
+  flex-direction:initial !important;
+  justify-content:flex-start !important;
+  align-items:initial !important;
+  min-height:170px !important;
+  padding:16px 16px 18px 82px !important;
+}
+.article .two-column > .info-card.addon-card > strong {
+  display:block !important;
+  position:relative !important;
+  top:0 !important;
+  margin:0 0 5px !important;
+  padding:0 !important;
+  line-height:1.2 !important;
+}
+.article .two-column > .info-card.addon-card > small {
+  display:block !important;
+  position:relative !important;
+  margin:0 !important;
+  line-height:1.4 !important;
+}
+.article .two-column > .info-card.addon-card::before,
+.article .two-column > .info-card.addon-card > .addon-logo {
+  top:16px !important;
+}
