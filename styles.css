@@ -935,3 +935,90 @@ body { font-size:16px; }
   font-size:11px !important;
   font-weight:600 !important;
 }
+
+
+/* Puntuaciones: cifra centrada verticalmente y con mayor presencia. */
+.rating-label { align-items:center !important; }
+.rating-label span {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:42px;
+  min-height:30px;
+  padding:3px 8px;
+  border:1px solid #634477;
+  border-radius:8px;
+  background:#1b0d28;
+  color:#ffe0a0 !important;
+  font-size:16px !important;
+  font-weight:900 !important;
+  line-height:1 !important;
+}
+
+/* Atributos en formato compacto y horizontal. */
+.attribute-pills { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px; }
+.attribute-pill {
+  display:inline-flex; align-items:center; gap:7px;
+  padding:7px 11px;
+  border:1px solid #634477; border-radius:999px;
+  background:linear-gradient(135deg,#21102f,#15091f);
+  color:#f2e8f8; font-size:13px; font-weight:750; line-height:1.25;
+}
+.attribute-pill b {
+  display:inline-grid; place-items:center; width:19px; height:19px;
+  border-radius:50%; background:#3a2050; color:#ffd27a; font-size:11px;
+}
+.advice-divider { height:1px; margin:24px 0; background:linear-gradient(90deg,transparent,#68447a,transparent); }
+
+/* Modal de builds: el iframe solo carga al abrir la build. */
+.build-modal { display:none; position:fixed; inset:0; z-index:9999; padding:24px; place-items:center; }
+.build-modal:target { display:grid; }
+.build-modal-backdrop { position:absolute; inset:0; background:#05030bea; backdrop-filter:blur(7px); }
+.build-modal-dialog {
+  position:relative; z-index:1; display:flex; flex-direction:column;
+  width:min(980px,96vw); height:min(760px,90vh);
+  padding:14px; border:1px solid #68447a; border-radius:14px;
+  background:#100718; box-shadow:0 24px 90px #000c;
+}
+.build-modal-head { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:2px 4px 12px; color:#ffd27a; }
+.build-modal-close { display:grid; place-items:center; width:34px; height:34px; border-radius:8px; background:#24112f; color:#fff; font-size:25px; line-height:1; text-decoration:none; }
+.build-modal-dialog iframe { display:block; flex:1; width:100%; min-height:0; border:1px solid #4a315b; border-radius:8px; background:#090511; }
+.build-modal-external { align-self:flex-end; margin-top:10px; color:#ffd27a; font-size:12px; }
+.build-modal-trigger { margin-top:12px; }
+.weapon-source.source-level { color:#e8d8f2; border-color:#6e5780; background:#241331; }
+.weapon-table td:last-child { min-width:175px; }
+.weapon-table .weapon-pills { flex-wrap:wrap; white-space:normal; }
+
+/* Apoyo en el inicio: icono limpio y más próximo al texto. */
+.support-banner { gap:6px !important; }
+.support-cup { background:transparent !important; width:25px !important; height:25px !important; border-radius:0 !important; font-size:19px !important; }
+
+/* Imágenes atmosféricas en las tarjetas principales de Lore. */
+.article .two-column > .info-card {
+  position:relative; isolation:isolate; overflow:hidden;
+  min-height:170px; display:flex; flex-direction:column; justify-content:flex-end;
+  background:#100718 !important;
+}
+.article .two-column > .info-card::before {
+  content:""; position:absolute; z-index:-2; inset:-5px;
+  background-size:cover; background-position:center;
+  filter:blur(2px) saturate(.78) brightness(.58);
+  transform:scale(1.04); opacity:.9;
+}
+.article .two-column > .info-card::after {
+  content:""; position:absolute; z-index:-1; inset:0;
+  background:linear-gradient(0deg,#090511f2 0%,#090511b8 52%,#09051155 100%);
+}
+.article .two-column > .info-card:nth-child(1)::before { background-image:url("https://cdn.mos.cms.futurecdn.net/TtWrmPwrX54MBwsuokMTSD-1200-80.jpg"); }
+.article .two-column > .info-card:nth-child(2)::before { background-image:url("https://i.pinimg.com/originals/80/f3/8d/80f38de1a7a08981d7ee44d80181a731.jpg"); }
+.article .two-column > .info-card:nth-child(3)::before { background-image:url("https://wow.zamimg.com/uploads/blog/images/27606-17-jahrestag-des-leeroy-jenkins-meme-videos.jpg"); }
+.article .two-column > .info-card:nth-child(4)::before { background-image:url("https://techraptor.net/sites/default/files/2020-03/Hakkar%20the%20Soulflayer%201920x1080%20%281%29.jpg"); }
+.article .two-column > .info-card:nth-child(5)::before { background-image:url("https://static1-us.millenium.gg/articles/6/46/26/%40/51756-battleground-amp_main_media_schema-1.jpg"); }
+.article .two-column > .info-card strong,
+.article .two-column > .info-card small,
+.article .two-column > .info-card .text-link { position:relative; z-index:1; text-shadow:0 2px 8px #000; }
+@media(max-width:700px) {
+  .build-modal { padding:8px; }
+  .build-modal-dialog { width:98vw; height:94vh; padding:9px; }
+  .attribute-pill { font-size:12px; }
+}
