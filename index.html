@@ -673,6 +673,34 @@
     .feature-card,.quick-card {
       background:linear-gradient(145deg,#281238 0%,#1b0d29 55%,#140a20 100%) !important;
     }
+
+    /* Margen interior para que el texto respire en pantallas pequeñas. */
+    @media (max-width:760px) {
+      .shell { width:calc(100% - 40px) !important; }
+      .content-layout { padding-left:0 !important; padding-right:0 !important; }
+      .article {
+        min-width:0;
+        padding-left:4px !important;
+        padding-right:4px !important;
+      }
+      .article > p,.article > h2,.article > h3,.article > h4,
+      .article > ul,.article > ol,.article > blockquote {
+        margin-left:2px;
+        margin-right:2px;
+      }
+      .guide-panel {
+        padding-left:18px !important;
+        padding-right:18px !important;
+      }
+      .guide-panel p,.guide-panel li,.guide-panel h3,.guide-panel h4 {
+        overflow-wrap:anywhere;
+      }
+    }
+    @media (max-width:420px) {
+      .shell { width:calc(100% - 36px) !important; }
+      .article { padding-left:3px !important; padding-right:3px !important; }
+      .guide-panel { padding-left:15px !important; padding-right:15px !important; }
+    }
 </style>
 </head>
 
