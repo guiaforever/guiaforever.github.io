@@ -1541,3 +1541,40 @@ body { font-size:16px; }
     box-shadow:0 0 0 4px rgba(18,9,27,.72);
   }
 }
+
+
+/* Conector visual claro para asociar cada categoría con su calificación. */
+@media(min-width:761px) {
+  .class-ratings .ratings-grid .rating-item .rating-label {
+    display:flex !important;
+    align-items:center !important;
+    gap:14px !important;
+    width:100% !important;
+  }
+  .class-ratings .ratings-grid .rating-item .rating-label h3 {
+    display:flex !important;
+    flex:1 1 auto !important;
+    align-items:center !important;
+    width:auto !important;
+    min-width:0 !important;
+    gap:12px !important;
+  }
+  .class-ratings .ratings-grid .rating-item .rating-label h3::after {
+    content:"" !important;
+    display:block !important;
+    flex:1 1 auto !important;
+    min-width:28px !important;
+    height:1px !important;
+    border:0 !important;
+    background:repeating-linear-gradient(90deg,rgba(190,151,218,.48) 0 3px,transparent 3px 7px) !important;
+    opacity:.75 !important;
+  }
+  .class-ratings .ratings-grid .rating-item .rating-label > span {
+    flex:0 0 auto !important;
+    margin-left:0 !important;
+    position:relative !important;
+    z-index:1 !important;
+    background:#1b0d28 !important;
+    box-shadow:0 0 0 5px #160d20 !important;
+  }
+}
