@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101711">
+  <meta name="theme-color" content="#090511">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -402,6 +402,74 @@
     .wowhead-build-preview p { margin:12px 0 0; }\n    .build-embed-card.wowhead-card .button { margin-top:12px; }\n    .info-card.addon-card::before { width:52px; height:52px; aspect-ratio:1 / 1; flex:0 0 52px; background-size:contain; background-repeat:no-repeat; }
     .build-embed-card.wowhead-card .wowhead-fallback { display:inline-flex; margin-top:10px; }
     @media(max-width:720px){ .danger-map-frame{height:560px;} .build-embed-card.wowhead-card iframe{height:1050px;} }
+
+
+    /* Identidad visual Guía Forever: ónix, violeta y oro. */
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root {
+      --bg: #090511;
+      --panel: #140b20;
+      --panel-light: #21102f;
+      --line: #51265f;
+      --gold: #e9a83d;
+      --gold-light: #ffd27a;
+      --green: #c66be8;
+      --text: #f7efff;
+      --muted: #bba9c9;
+      --danger: #ff718b;
+      --shadow: 0 18px 48px #000b;
+      --purple: #a52bd0;
+      --purple-bright: #df62ff;
+    }
+    body {
+      color: var(--text);
+      background: radial-gradient(ellipse at 50% -18%, #42104e 0, #190b25 34%, transparent 68%), var(--bg);
+      font-family: 'Manrope', system-ui, sans-serif;
+    }
+    h1, h2, h3, h4, .brand-name, .page-hero h1, .hero h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      letter-spacing: .025em;
+    }
+    .site-header { background: #090511ed; border-bottom-color: #673078; }
+    .brand { min-width: 220px; gap: 10px; }
+    .brand-logo { width: 55px; height: 55px; object-fit: contain; flex: 0 0 auto; filter: drop-shadow(0 0 12px #c13de955); }
+    .brand-name { color: var(--gold-light); font-size: 17px; text-shadow: 0 0 18px #e9a83d33; }
+    .brand-subtitle { color: #c7afd4; letter-spacing: 1.55px; }
+    .main-nav a, .nav-trigger { color: #e1d1ed; }
+    .main-nav a:hover, .main-nav a.active, .nav-trigger:hover { color: var(--gold-light); background: #371747; }
+    .dropdown-menu, .side-box, .info-card, .build-card, .notice, .guide-panel, .item-tooltip {
+      background-color: #170d24;
+      border-color: #572866;
+    }
+    .hero {
+      background-color: #0b0613;
+      background-image: linear-gradient(90deg, #090511 0%, #090511e8 36%, #09051188 75%, #09051144 100%), var(--hero-image);
+    }
+    .page-hero { background: linear-gradient(120deg, #1c0b29, #100719 65%, #090511); border-bottom: 1px solid #572866; }
+    .page-hero h1, .hero h1, .article h2, .article h3, .side-box h3 { color: var(--gold-light); }
+    .eyebrow, .kicker, .breadcrumb, .build-tag { color: #e7a83f; }
+    a:hover, .text-link { color: #e6a7ff; }
+    .button, button.button, .guide-tabs button.active {
+      color: #17091e;
+      background: linear-gradient(135deg, #ffd27a, #d98a2e);
+      border-color: #f1b34e;
+      box-shadow: 0 5px 18px #c879302b;
+    }
+    .button:hover, button.button:hover { filter: brightness(1.08); }
+    .guide-tabs button { color: #e4d0ef; background: #21102f; border-color: #633273; }
+    .guide-tabs button:hover { background: #351543; }
+    .info-card:hover, .build-card:hover { border-color: #d58b39; box-shadow: 0 12px 32px #0008, 0 0 20px #9e36c522; }
+    .table-wrap, table { border-color: #51265f; }
+    th { color: var(--gold-light); background: #291337; }
+    td { border-color: #42204e; }
+    .menu-toggle { color: var(--gold-light); background: #1a0d25; border-color: #653276; }
+    ::selection { color: #100718; background: #e6a7ff; }
+    @media (max-width: 760px) {
+      .brand { min-width: 0; }
+      .brand-logo { width: 47px; height: 47px; }
+      .brand-name { font-size: 15px; }
+      .brand-subtitle { font-size: 8px; letter-spacing: 1px; }
+    }
 </style>
 </head>
 
@@ -413,7 +481,7 @@
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#inicio">
-        <span class="brand-mark">✧</span>
+        <img class="brand-logo" src="./guia-forever-logo.webp" alt="Logo de Guía Forever">
         <span>
           <span class="brand-name">Guía Forever</span>
           <span class="brand-subtitle">Guías, consejos, lore y más</span>
