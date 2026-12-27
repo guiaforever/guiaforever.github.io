@@ -216,7 +216,9 @@
     .build-grid-embeds { grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; }
     .build-embed-card { padding:12px; }
     .build-embed-card iframe { display:block; width:100%; height:420px; margin:10px 0; border:1px solid #405744; border-radius:8px; background:#101711; }
-    .foreverdb-build-frame { overflow:hidden; width:100%; max-width:760px; margin:10px 0; border:1px solid #405744; border-radius:8px; background:#101711; }
+    
+.warrior-build-image { display:block; width:100%; height:auto; aspect-ratio:1400 / 640; object-fit:contain; margin:12px 0; border:1px solid #405744; border-radius:8px; background:#111618; }
+.foreverdb-build-frame { overflow:hidden; width:100%; max-width:760px; margin:10px 0; border:1px solid #405744; border-radius:8px; background:#101711; }
     .foreverdb-build-frame iframe { display:block; width:100%; height:540px; border:0; background:#101711; }
     @media(max-width:900px){.foreverdb-build-frame { max-width:100%; }.foreverdb-build-frame iframe{height:600px;}}
     .build-embed-card a { display:inline-flex; margin-top:8px; }
@@ -1568,15 +1570,17 @@
                 ${classId === "warrior" ? `
                   <div class="build-card build-embed-card wowhead-card">
                     <span class="build-tag">Guerrero · Tanque</span>
-                    <strong>Build recomendada para subir de nivel 1 - 60</strong>
-                    <p>Configuración de tanque para progresar del nivel 1 al 60, con talentos orientados a aguantar y controlar los enemigos.</p>
-                    <div class="foreverdb-build-frame"><iframe src="https://www.foreverdb.app/en/forever/embed/talents/warrior?build=AAAAADDDEEEGGFzKIIIzNOOOMPPPPPQMiiiiikkkkkoooooq222" title="ForeverDB — Guerrero, build recomendada" width="100%" height="720" style="border:0" loading="lazy" allow="clipboard-write"></iframe></div><a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/warrior?build=AAAAADDDEEEGGFzKIIIzNOOOMPPPPPQMiiiiikkkkkoooooq222" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a>
+                    <strong>Build 1 — Tanque resistente</strong>
+                    <p>Recomendada para subir de nivel con mucha resistencia y aguante. También permite tanquear mazmorras y controlar a los enemigos.</p>
+                    <img class="warrior-build-image" src="./warrior-tanque.webp" alt="Árbol de talentos de la build de Guerrero tanque" loading="lazy" width="1400" height="640">
+                    <a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/warrior?build=AAAAADDDEEGGFEzKzIIINOOOMPPPPPQiiiiikkkkkoooooqM222" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a>
                   </div>
                   <div class="build-card build-embed-card wowhead-card">
-                    <span class="build-tag">Calculadora · WoW Forever</span>
-                    <strong>Crear o modificar build de Guerrero</strong>
-                    <p>Abre la calculadora oficial de Wowhead para explorar los talentos y guardar tu propia configuración.</p>
-                    <a class="button secondary" href="https://www.foreverdb.app/en/forever/talent-calculator/warrior" target="_blank" rel="noopener noreferrer">Abrir calculadora ↗</a>
+                    <span class="build-tag">Guerrero · Armas</span>
+                    <strong>Build 2 — Armas de dos manos</strong>
+                    <p>Recomendada para subir de nivel en grupo con un sanador. Es más difícil que la primera y no se recomienda para principiantes; a cambio, ofrece un estilo más satisfactorio con armas grandes de dos manos y golpes poderosos.</p>
+                    <img class="warrior-build-image" src="./warrior-armas-dos-manos.webp" alt="Árbol de talentos de la build de Guerrero de armas de dos manos" loading="lazy" width="1400" height="640">
+                    <a class="button" href="https://www.foreverdb.app/en/forever/talent-calculator/warrior?build=22200553347774486999cbbddddd0egeaaiiiiikkkkkoooooqm" target="_blank" rel="noopener noreferrer">Abrir build en ForeverDB ↗</a>
                   </div>
                 ` : `
                   <div class="build-card build-embed-card wowhead-card">
