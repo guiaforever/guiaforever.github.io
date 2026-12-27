@@ -1360,3 +1360,63 @@ body { font-size:16px; }
     padding:13px 17px !important;
   }
 }
+
+
+/* Corrección de visibilidad de pestañas: el rótulo pseudo-elemento ocupaba
+   el 100% de la fila y empujaba los botones fuera del área visible. */
+.guide-tabs::before { display:none !important; content:none !important; }
+.guide-tabs { flex-wrap:nowrap !important; overflow-x:auto !important; overflow-y:hidden !important; }
+.guide-tabs button { flex:0 0 auto !important; min-height:42px; }
+@media(min-width:900px) {
+  .guide-tabs { display:grid !important; grid-template-columns:repeat(6,minmax(0,1fr)); }
+  .guide-tabs button { width:100%; min-width:0 !important; }
+}
+
+/* Builds: modal independiente del hash para no mover el scroll al abrir/cerrar. */
+.build-modal { display:none; }
+.build-modal.is-open { display:grid !important; }
+.build-modal-dialog { max-height:90dvh; }
+.wowhead-blocked-note {
+  display:flex; flex:1; align-items:center; justify-content:center;
+  min-height:220px; padding:30px; text-align:center; line-height:1.7;
+  border:1px solid #4a315b; border-radius:9px;
+  background:radial-gradient(ellipse at center,#241331,#090511 75%);
+  color:#e4d5ed;
+}
+.build-modal-fallback { display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+.build-modal-fallback .wowhead-open { display:inline-flex; padding:10px 15px; border:1px solid #a88949; border-radius:8px; background:#342b18; color:#ffe2a0; font-weight:800; }
+
+/* Pills de origen: Quest/Mazmorra, Nivel y Bando, siempre en ese orden. */
+.weapon-pills { display:flex !important; flex-wrap:nowrap !important; align-items:center; gap:5px !important; white-space:nowrap !important; }
+.weapon-source { padding:5px 7px !important; font-size:10px !important; }
+.weapon-table { width:100%; }
+.weapon-table th:nth-child(1), .weapon-table td:nth-child(1) { width:27%; }
+.weapon-table th:nth-child(2), .weapon-table td:nth-child(2) { width:48%; }
+.weapon-table th:nth-child(3), .weapon-table td:nth-child(3) { width:25%; }
+.weapon-table th,.weapon-table td { padding:13px 11px !important; vertical-align:middle; }
+.weapon-table td:nth-child(2) { line-height:1.65; }
+.weapon-table td:last-child { min-width:190px !important; }
+
+/* Home: botones ligeramente menores; taza 1px abajo y 5px a la derecha. */
+.hero-actions > .button,
+.hero-actions > .support-banner {
+  min-height:50px !important; padding:12px 19px !important; font-size:14px !important;
+}
+.hero-actions > .support-banner strong { font-size:12px !important; }
+.hero-actions > .support-banner .support-cup {
+  transform:translate(5px,1px) !important;
+}
+@media(max-width:520px) {
+  .hero-actions > .button,.hero-actions > .support-banner {
+    min-height:48px !important; padding:11px 16px !important;
+  }
+}
+
+/* Logo OneForAll: se muestra como imagen HTML, no como fondo del pseudo-elemento. */
+.addon-card[data-addon="oneforall"]::before { display:none !important; content:none !important; }
+.addon-card[data-addon="oneforall"] .addon-logo {
+  position:absolute; left:15px; top:16px; display:block;
+  width:52px; height:52px; object-fit:contain; padding:2px;
+  border:1px solid #a8894e; border-radius:11px; background:#100d0b;
+  box-shadow:0 4px 12px #0005;
+}
