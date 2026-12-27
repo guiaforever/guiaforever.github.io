@@ -822,3 +822,54 @@
 .guide-tabs button,.notice,.support-banner,.build-card a { background-color:#190b24 !important; }
 .article pre,.guide-panel pre,.talent-frame-wrap,.talent-frame,.foreverdb-build-frame { background-color:#09040f !important; }
 .page-hero { background:radial-gradient(ellipse at 15% 0%,#32103d 0,transparent 60%),linear-gradient(120deg,#170922,#0e0615 68%,#090511) !important; }
+
+
+/* Valoraciones de clase: escala segmentada de cinco puntos. */
+.class-ratings {
+  margin: 26px 0 30px;
+  padding: 22px 24px 18px;
+  border: 1px solid #432050;
+  border-radius: 12px;
+  background: linear-gradient(145deg,#13091d,#0e0615);
+}
+.ratings-heading { margin-bottom:20px; }
+.ratings-heading h2 { margin:0 0 5px; color:#ffd27a; font-size:clamp(22px,2.6vw,28px); }
+.ratings-heading p,.ratings-note { margin:0; color:#cbbbd8; font-size:13px; line-height:1.5; }
+.ratings-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 34px; }
+.rating-item { min-width:0; }
+.rating-label { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:9px; }
+.rating-label h3 { margin:0; color:#f2e8f8; font-size:15px; font-weight:800; line-height:1.3; }
+.rating-label span { flex:0 0 auto; color:#d8c4e6; font-size:13px; font-weight:800; font-variant-numeric:tabular-nums; }
+.rating-bar { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:7px; height:13px; }
+.rating-segment { display:block; border-radius:2px; background:#29252d; box-shadow:inset 0 1px 2px #0005; }
+.rating-segment.filled { background:#d99a28; }
+.rating-item:nth-child(7n + 2) .rating-segment.filled,
+.rating-item:nth-child(7n + 3) .rating-segment.filled,
+.rating-item:nth-child(7n + 4) .rating-segment.filled,
+.rating-item:nth-child(7n + 5) .rating-segment.filled,
+.rating-item:nth-child(7n + 6) .rating-segment.filled,
+.rating-item:nth-child(7n) .rating-segment.filled { background:#e6c900; }
+.rating-item:nth-child(7n + 7) .rating-segment.filled { background:#138b22; }
+.rating-item:first-child .rating-segment.filled { background:#e32727; }
+.rating-item:first-child .rating-segment:nth-child(n + 4).filled { background:#e32727; }
+.ratings-note { margin-top:17px; font-size:12px; color:#aa9ab8; }
+.last-modified { margin-top:10px !important; color:#c0b2ce !important; font-size:13px !important; }
+.last-modified time { color:#ffd27a; font-weight:700; }
+
+/* Tipografía más legible y títulos con mayor jerarquía. */
+body { font-size:16px; }
+.article p,.article li,.guide-panel p,.guide-panel li { font-size:15.5px; line-height:1.75; }
+.article h4,.guide-panel h4 { font-size:18px !important; line-height:1.4; margin-top:25px; }
+.info-card strong { font:700 21px/1.35 'Manrope',sans-serif !important; letter-spacing:-.2px; }
+.info-card small { font-size:12.5px !important; line-height:1.6; }
+.section-heading p,.feature-card p,.quick-card p { font-size:14.5px; line-height:1.65; }
+.class-card p { font-size:12px; }
+.text-link { font-size:13px; }
+.main-nav a,.nav-trigger { font-size:13px; }
+@media(max-width:760px) {
+  .class-ratings { padding:18px 15px 16px; }
+  .ratings-grid { grid-template-columns:1fr; gap:18px; }
+  .rating-label h3 { font-size:14px; }
+  .article p,.article li,.guide-panel p,.guide-panel li { font-size:15px; }
+  .info-card strong { font-size:19px !important; }
+}
