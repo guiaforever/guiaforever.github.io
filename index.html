@@ -770,6 +770,34 @@
       }
       html,body { width:100%; max-width:100%; overflow-x:hidden; }
     }
+
+    /* Navegación solo en el navbar: contenido centrado sin columnas laterales. */
+    .content-layout {
+      display:block !important;
+      grid-template-columns:minmax(0,1fr) !important;
+    }
+    .content-layout > .article {
+      width:100% !important;
+      max-width:940px !important;
+      min-width:0 !important;
+      margin-left:auto !important;
+      margin-right:auto !important;
+    }
+    .content-layout > .sidebar { display:none !important; }
+    @media (max-width:760px) {
+      .shell.content-layout {
+        display:block !important;
+        width:100% !important;
+        margin:0 !important;
+        padding:24px 18px 40px !important;
+        background:#170d24 !important;
+      }
+      .shell.content-layout > .article {
+        width:100% !important;
+        max-width:940px !important;
+        margin:0 auto !important;
+      }
+    }
 </style>
 </head>
 
@@ -1981,14 +2009,7 @@
             ` : ""}
           </article>
 
-          <aside class="sidebar">
-            <div class="side-box"><h3>Otras clases</h3>
-              ${CLASSES.filter(other => other.id !== c.id).map(other => `<a href="#clase/${other.id}">${other.name}</a>`).join("")}
-            </div>
-            <div class="side-box"><h3>Biblioteca</h3>
-              <a href="#hardcore">Hardcore</a><a href="#lore">Lore</a><a href="#addons">Addons</a>
-            </div>
-          </aside>
+
         </div>
       `;
     }
@@ -2012,7 +2033,7 @@
               `).join("")}
             </div>
           </article>
-          <aside class="sidebar"><div class="side-box"><h3>Biblioteca</h3><a href="#lore">Lore</a><a href="#hardcore">Hardcore</a><a href="#addons">Addons</a></div></aside>
+
         </div>
       `;
     }
@@ -2030,7 +2051,7 @@
             ${article.body || `<div class="notice">Contenido aún no disponible. Estamos trabajando en ello.</div>`}
             <a class="text-link" href="#lore">← Volver a Lore</a>
           </article>
-          <aside class="sidebar"><div class="side-box"><h3>Biblioteca</h3><a href="#lore">Lore</a><a href="#hardcore">Hardcore</a><a href="#addons">Addons</a></div></aside>
+
         </div>
       `;
     }
@@ -2073,7 +2094,7 @@
       return `
         <section class="page-hero"><div class="shell">
           <div class="breadcrumb">Biblioteca / ${section.title}</div>
-          <h1>${section.icon} ${section.title}</h1><p>${section.subtitle}</p>
+          <h1>${section.title}</h1><p>${section.subtitle}</p>
         </div></section>
         <div class="shell content-layout">
           <article class="article">
@@ -2082,7 +2103,7 @@
             ${sectionContent}
             ${classMacroButtons}
           </article>
-          <aside class="sidebar"><div class="side-box"><h3>Biblioteca</h3><a href="#lore">Lore</a><a href="#hardcore">Hardcore</a><a href="#addons">Addons</a></div></aside>
+
         </div>
       `;
     }
