@@ -143,17 +143,15 @@
 
         </section>
         <div class="guide-tabs" role="tablist" aria-label="Secciones de la guía">
-          <button type="button" role="tab" aria-selected="true" class="active"
-            data-tab="resumen">Resumen</button><button type="button" role="tab" aria-selected="false" class=""
-            data-tab="atributos">Atributos</button><button type="button" role="tab" aria-selected="false" class=""
-            data-tab="habilidades">Habilidades</button><button type="button" role="tab" aria-selected="false" class=""
-            data-tab="consejos">Consejos</button><button type="button" role="tab" aria-selected="false" class=""
-            data-tab="macros">Macros</button>
-        </div>
-
-        <section class="guide-panel " role="tabpanel" data-panel="resumen">
-          <h3>Resumen</h3>
-          <p>El Brujo desgasta a sus enemigos con maldiciones y daño periódico mientras utiliza un demonio para
+  <button type="button" role="tab" aria-selected="true" class="active" data-tab="resumen">Resumen</button>
+  <button type="button" role="tab" aria-selected="false" data-tab="consejos">Consejos</button>
+  <button type="button" role="tab" aria-selected="false" data-tab="macros">Macros</button>
+  <button type="button" role="tab" aria-selected="false" data-tab="builds">Builds</button>
+  <button type="button" role="tab" aria-selected="false" data-tab="progresion">Progresión</button>
+</div>
+<section class="guide-panel" role="tabpanel" data-panel="resumen">
+  <h3>Resumen</h3>
+  <p>El Brujo desgasta a sus enemigos con maldiciones y daño periódico mientras utiliza un demonio para
             controlar la amenaza. Drenar vida convierte parte del daño en recuperación, y las piedras de salud ofrecen
             una curación instantánea adicional.</p>
           <p>Aflicción y Demonología son opciones muy sólidas para subir de nivel. Aflicción favorece la eficiencia
@@ -164,26 +162,8 @@
             Mantén la mascota en defensivo o pasivo según tu estilo y evita que ataque a objetivos no deseados.</p>
           <p>Los demonios no necesitan comida ni tienen un sistema de felicidad, sin embargo, debes enseñarles nuevas
             habilidades utilizando grimorios que venden los entrenadores de demonios en tu ciudad.</p>
-        </section>
-
-        <section class="guide-panel hidden" role="tabpanel" data-panel="atributos">
-          <h3>Atributos y equipo</h3>
-          <div class="attribute-pills" aria-label="Prioridad de atributos"><span
-              class="attribute-pill"><b>1</b>Aguante</span><span class="attribute-pill"><b>2</b>Intelecto</span><span
-              class="attribute-pill"><b>3</b>Poder con hechizos</span><span
-              class="attribute-pill"><b>4</b>Espíritu</span><span
-              class="attribute-pill"><b>5</b>Crítico de hechizos</span></div>
-          <h4>Equipo</h4>
-          <ul>
-            <li>Usa tu varita para terminar enemigos y ahorrar maná.</li>
-            <li>Tu arma aporta estadísticas; el daño del arma no importa para un Brujo.</li>
-            <li>Ten siempre contigo fragmentos de alma sin llenar todo tu inventario.</li>
-          </ul>
-        </section>
-
-        <section class="guide-panel hidden" role="tabpanel" data-panel="habilidades">
-          <h3>Habilidades esenciales</h3>
-          <div class="skill-grid"><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/172"
+<h4>Habilidades Esenciales</h4>
+<div class="skill-grid"><a class="skill-card" href="https://www.foreverdb.app/en/forever/spells/172"
               target="_blank" rel="noopener noreferrer">
               <img src="https://www.foreverdb.app/data/v1/icons/136118" alt="" loading="lazy"
                 onerror="this.style.visibility='hidden'">
@@ -217,9 +197,20 @@
                 onerror="this.style.visibility='hidden'">
               <span><strong>Sacrificio</strong><small>El Abisario se sacrifica para otorgar un escudo temporal al Brujo.</small><em>Ver habilidad en ForeverDB ↗</em></span>
             </a></div>
-        </section>
-
-        <section class="guide-panel hidden" role="tabpanel" data-panel="consejos">
+<h4>Atributos y equipo</h4>
+<div class="attribute-pills" aria-label="Prioridad de atributos"><span
+              class="attribute-pill"><b>1</b>Aguante</span><span class="attribute-pill"><b>2</b>Intelecto</span><span
+              class="attribute-pill"><b>3</b>Poder con hechizos</span><span
+              class="attribute-pill"><b>4</b>Espíritu</span><span
+              class="attribute-pill"><b>5</b>Crítico de hechizos</span></div>
+          <h4>Equipo</h4>
+          <ul>
+            <li>Usa tu varita para terminar enemigos y ahorrar maná.</li>
+            <li>Tu arma aporta estadísticas; el daño del arma no importa para un Brujo.</li>
+            <li>Ten siempre contigo fragmentos de alma sin llenar todo tu inventario.</li>
+          </ul>
+</section>
+<section class="guide-panel hidden" role="tabpanel" data-panel="consejos">
           <h3>Consejos para Hardcore</h3>
           <ul>
             <li>Permite que tus hechizos de daño periódico hagan su trabajo y evita reutilizarlos antes de tiempo para no desperdiciar maná.</li>
@@ -235,8 +226,7 @@
               para botín.</li>
           </ul>
         </section>
-
-        <section class="guide-panel hidden" role="tabpanel" data-panel="macros">
+<section class="guide-panel hidden" role="tabpanel" data-panel="macros">
           <h3>Macros</h3>
           <h4>Ordenar ataque al demonio</h4>
           <pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>/petattack</code></pre>
@@ -247,8 +237,7 @@
           <pre><button type="button" class="macro-copy" aria-label="Copiar macro">Copiar</button><code>/petpassive
 /petfollow</code></pre>
         </section>
-
-        <section class="talent-section">
+<section class="guide-panel hidden" role="tabpanel" data-panel="builds">
           <div class="kicker">Talentos</div>
           <h2>Builds recomendadas</h2>
 
@@ -277,6 +266,11 @@
 
           </div>
         </section>
+<section class="guide-panel hidden" role="tabpanel" data-panel="progresion">
+  
+</section>
+
+        
 
         <h2>Progresión de armas y varitas</h2>
         <p>Ruta orientativa de mejoras para subir de nivel.</p>
