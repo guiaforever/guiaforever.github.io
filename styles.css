@@ -1324,15 +1324,39 @@ body { font-size:16px; }
 .page-hero[data-hero="hardcore"]::before,
 .page-hero[data-hero="addons"]::before { display:none !important; content:none !important; }
 
-/* OneForAll: no reutilizar el asset de galería (era una captura de mazmorra/raid).
-   Usar el emblema del addon, alojado localmente para evitar URLs de thumbnails equivocadas. */
+/* OneForAll: usar el logo PNG subido al repositorio. */
 .info-card.addon-card[data-addon="oneforall"]::before,
 .addon-card[data-addon="oneforall"]::before {
   content:"" !important;
-  background-image:url("/oneforall-icon.svg") !important;
+  background-image:url("/oneforall.png") !important;
   background-size:contain !important;
   background-position:center !important;
   background-repeat:no-repeat !important;
   background-color:#100d0b !important;
   border:1px solid #a8894e !important;
+}
+
+/* Botones principales del inicio: mayor tamaño y área táctil. */
+.hero-actions > .button,
+.hero-actions > .support-banner {
+  min-height:54px !important;
+  padding:15px 23px !important;
+  font-size:15px !important;
+  border-radius:9px !important;
+}
+.hero-actions > .support-banner { gap:12px !important; }
+.hero-actions > .support-banner .support-cup {
+  width:36px !important;
+  height:36px !important;
+  font-size:20px !important;
+}
+.hero-actions > .support-banner strong { font-size:13px !important; }
+.hero-actions > .support-banner small { font-size:10px !important; }
+@media(max-width:520px) {
+  .hero-actions { gap:12px !important; }
+  .hero-actions > .button,
+  .hero-actions > .support-banner {
+    min-height:52px !important;
+    padding:13px 17px !important;
+  }
 }
