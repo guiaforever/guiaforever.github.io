@@ -606,6 +606,40 @@
       .guide-panel { padding:13px !important; }
       .article h2 { font-size:24px !important; }
     }
+
+    /* Tipografía y superficies ajustadas al emblema del dragón. */
+    @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    h1,h2,h3,h4,
+    .section-heading h2,.feature-card h3,.quick-card h3,
+    .page-hero h1,.article h2,.article h3,.guide-panel h3,
+    .side-box h3,.brand-name {
+      font-family:'Chakra Petch','Manrope',sans-serif !important;
+      font-weight:600;
+      letter-spacing:.015em;
+    }
+    .section-heading h2 { font-size:clamp(30px,4.4vw,43px); }
+    .feature-card h3,.quick-card h3 { font-size:clamp(21px,2.4vw,27px); line-height:1.25; }
+    .page-hero h1 { font-weight:700; }
+    .feature-card,.quick-card {
+      background:linear-gradient(145deg,#281238 0%,#1b0d29 55%,#140a20 100%) !important;
+      border:1px solid #673078 !important;
+      box-shadow:inset 0 1px #ffffff08,0 12px 30px #0003;
+    }
+    .feature-card:hover,.quick-card:hover {
+      background:linear-gradient(145deg,#351746 0%,#21102f 65%,#170b23 100%) !important;
+      border-color:#a34cbd !important;
+    }
+    .feature-card h3,.quick-card h3 { color:#ffd27a !important; }
+    .feature-card p,.quick-card p { color:#cbbbd8 !important; }
+    .page-hero {
+      background:radial-gradient(ellipse at 15% 0%,#42104e 0,transparent 58%),linear-gradient(120deg,#24102f,#160b20 65%,#0d0716) !important;
+      border-bottom-color:#51265f !important;
+    }
+    .section { background:transparent; }
+    .content-layout,.guide-panel,.side-box,.info-card,.build-card {
+      background-color:#170d24 !important;
+      border-color:#51265f !important;
+    }
 </style>
 </head>
 
