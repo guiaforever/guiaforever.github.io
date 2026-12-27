@@ -160,7 +160,7 @@
                     <a class="build-modal-backdrop" href="#" aria-label="Cerrar ventana"></a>
                     <div class="build-modal-dialog">
                       <div class="build-modal-head"><strong>Build de talentos — Wowhead</strong><a class="build-modal-close" href="#" aria-label="Cerrar">×</a></div>
-                      <iframe src="https://www.wowhead.com/forever/talent-calc/hunter" title="Abrir build en Wowhead ↗" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                      <div class="wowhead-blocked-note">Wowhead no permite cargar su calculadora dentro de esta ventana. Abre la build directamente en Wowhead con el botón de abajo.</div>
                       <div class="build-modal-fallback"><span>Si la calculadora no se muestra, ábrela directamente.</span><a class="wowhead-open" href="https://www.wowhead.com/forever/talent-calc/hunter" target="_blank" rel="noopener noreferrer">Abrir en Wowhead ↗</a></div>
                     </div>
                   </div>
@@ -192,4 +192,29 @@
         ¿Notas algún error? <a class="text-link" href="mailto:snkio@icloud.com">Contáctanos</a>
       </div>
     </div>
-  </footer><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{const s=b.closest(".article")||document;s.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-selected",x===b?"true":"false")});s.querySelectorAll("[data-panel]").forEach(x=>x.classList.toggle("hidden",x.dataset.panel!==b.dataset.tab))}));const t=location.hash.slice(1);if(t)[...document.querySelectorAll("[data-tab]")].find(b=>b.dataset.tab===t)?.click();document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});</script><script>window.foreverdbTooltips={colorLinks:true,iconizeLinks:true};</script><script src="https://www.foreverdb.app/widgets/tooltips.js" async></script><script src="https://www.foreverdb.app/widgets/embed.js" async></script></body></html>
+  </footer><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));
+let buildModalScrollY=0;
+document.addEventListener("click",event=>{
+ const trigger=event.target.closest(".build-modal-trigger");
+ if(trigger){
+   const id=trigger.getAttribute("href")?.slice(1);
+   const modal=id&&document.getElementById(id);
+   if(modal){event.preventDefault();buildModalScrollY=window.scrollY;modal.classList.add("is-open");modal.setAttribute("aria-hidden","false");}
+   return;
+ }
+ const closer=event.target.closest(".build-modal-close,.build-modal-backdrop");
+ if(closer){
+   const modal=closer.closest(".build-modal");
+   if(modal){event.preventDefault();modal.classList.remove("is-open");modal.setAttribute("aria-hidden","true");window.scrollTo({top:buildModalScrollY,behavior:"instant"});}
+ }
+});
+document.addEventListener("keydown",event=>{
+ if(event.key==="Escape"){
+  const modal=document.querySelector(".build-modal.is-open");
+  if(modal){modal.classList.remove("is-open");modal.setAttribute("aria-hidden","true");window.scrollTo({top:buildModalScrollY,behavior:"instant"});}
+ }
+});
+document.querySelectorAll(".weapon-pills").forEach(pills=>{
+ const rank=el=>el.classList.contains("source-level")?2:(el.classList.contains("faction-horde")||el.classList.contains("faction-alliance")||el.classList.contains("faction-both"))?3:1;
+ [...pills.children].sort((a,b)=>rank(a)-rank(b)).forEach(el=>pills.appendChild(el));
+});document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{const s=b.closest(".article")||document;s.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-selected",x===b?"true":"false")});s.querySelectorAll("[data-panel]").forEach(x=>x.classList.toggle("hidden",x.dataset.panel!==b.dataset.tab))}));const t=location.hash.slice(1);if(t)[...document.querySelectorAll("[data-tab]")].find(b=>b.dataset.tab===t)?.click();document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});</script><script>window.foreverdbTooltips={colorLinks:true,iconizeLinks:true};</script><script src="https://www.foreverdb.app/widgets/tooltips.js" async></script><script src="https://www.foreverdb.app/widgets/embed.js" async></script></body></html>
