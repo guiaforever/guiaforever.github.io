@@ -741,6 +741,35 @@
     .side-box h3,.brand-name {
       font-family:'Chakra Petch','Manrope',sans-serif !important;
     }
+
+    /* En móvil, el layout ocupa todo el viewport y apila artículo + biblioteca. */
+    @media (max-width:760px) {
+      .shell.content-layout {
+        display:grid !important;
+        grid-template-columns:minmax(0,1fr) !important;
+        gap:22px !important;
+        width:100% !important;
+        max-width:100% !important;
+        margin:0 !important;
+        padding:24px 18px 40px !important;
+        box-sizing:border-box !important;
+        background:#170d24 !important;
+        border-radius:0 !important;
+      }
+      .shell.content-layout > .article,
+      .shell.content-layout > .sidebar {
+        grid-column:1 / -1 !important;
+        width:100% !important;
+        min-width:0 !important;
+        max-width:100% !important;
+        margin:0 !important;
+      }
+      .shell.content-layout > .sidebar .side-box {
+        width:100% !important;
+        box-sizing:border-box !important;
+      }
+      html,body { width:100%; max-width:100%; overflow-x:hidden; }
+    }
 </style>
 </head>
 
