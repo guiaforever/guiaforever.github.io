@@ -1960,3 +1960,18 @@ button.button,
   .author-note { padding:0; }
   .author-copy p { line-height:1.6; }
 }
+
+
+/* La nota del autor debe integrarse directamente en el fondo de la página. */
+.author-section .author-note {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+}
+.author-section .author-note::before,
+.author-section .author-note::after {
+  content: none !important;
+  display: none !important;
+}
