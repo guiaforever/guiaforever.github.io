@@ -1975,3 +1975,25 @@ button.button,
   content: none !important;
   display: none !important;
 }
+
+
+/* Pills de progresión: colores diferenciados por tipo de obtención. */
+.weapon-table .weapon-source.source-craft {
+  color:#d8f0ff; border-color:#438bb4; background:#173047;
+}
+.weapon-table .weapon-source.source-dungeon {
+  color:#ffe0a1; border-color:#b58a3e; background:#392b13;
+}
+.weapon-table .weapon-source.source-quest {
+  color:#d8f3c8; border-color:#659b50; background:#20371b;
+}
+.weapon-table .weapon-source.source-mission {
+  color:#ead5ff; border-color:#9162b7; background:#321c46;
+}
+.weapon-table .weapon-source.faction-horde {
+  color:#ffd2d2; border-color:#c84f55; background:#481d25;
+}
+.weapon-table .weapon-source.faction-alliance {
+  color:#d3eaff; border-color:#4c91d0; background:#173452;
+}
+.weapon-table .weapon-pills { flex-wrap:wrap; white-space:normal; gap:5px; }
