@@ -2296,3 +2296,87 @@ button.button,
 .enemy-card .text-link { display:inline-block !important; margin-top:10px !important; }
 .feature-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
 @media(max-width:760px) { .feature-grid { grid-template-columns:1fr; } }
+
+
+/* v1.2: tarjetas de enemigos con flujo vertical explícito.
+   Antes, los dos <small> compartían la misma fila de grid y se solapaban. */
+.article .enemy-level-group .two-column > .info-card.enemy-card {
+  display:grid !important;
+  grid-template-columns:72px minmax(0,1fr) !important;
+  grid-template-rows:auto auto auto auto !important;
+  column-gap:16px !important;
+  row-gap:6px !important;
+  align-content:start !important;
+  align-items:start !important;
+  min-height:190px !important;
+  padding:16px !important;
+  box-sizing:border-box !important;
+}
+.article .enemy-level-group .two-column > .info-card.enemy-card > .enemy-portrait {
+  position:static !important;
+  grid-column:1 !important;
+  grid-row:1 / span 4 !important;
+  width:72px !important;
+  height:72px !important;
+  margin:0 !important;
+  padding:0 !important;
+  border-radius:10px !important;
+  object-fit:cover !important;
+}
+.article .enemy-level-group .two-column > .info-card.enemy-card > strong {
+  grid-column:2 !important;
+  grid-row:1 !important;
+  margin:0 !important;
+  padding:0 !important;
+  align-self:start !important;
+  line-height:1.2 !important;
+}
+.article .enemy-level-group .two-column > .info-card.enemy-card > small:first-of-type {
+  grid-column:2 !important;
+  grid-row:2 !important;
+  margin:0 !important;
+  line-height:1.4 !important;
+}
+.article .enemy-level-group .two-column > .info-card.enemy-card > small:nth-of-type(2) {
+  grid-column:2 !important;
+  grid-row:3 !important;
+  margin:0 !important;
+  line-height:1.5 !important;
+  white-space:normal !important;
+}
+.article .enemy-level-group .two-column > .info-card.enemy-card > br { display:none !important; }
+.article .enemy-level-group .two-column > .info-card.enemy-card > .text-link {
+  grid-column:2 !important;
+  grid-row:4 !important;
+  justify-self:start !important;
+  align-self:start !important;
+  margin:6px 0 0 !important;
+}
+.article .enemy-level-group .two-column > .info-card.enemy-card::before { display:none !important; content:none !important; }
+@media(max-width:760px) {
+  .article .enemy-level-group .two-column > .info-card.enemy-card {
+    grid-template-columns:64px minmax(0,1fr) !important;
+    min-height:0 !important;
+    padding:13px !important;
+    column-gap:12px !important;
+  }
+  .article .enemy-level-group .two-column > .info-card.enemy-card > .enemy-portrait {
+    width:64px !important;height:64px !important;
+  }
+}
+
+/* Mantener visibles los iconos de consumibles y evitar placeholders vacíos. */
+.article .two-column > .info-card.consumable-card > .addon-logo {
+  position:absolute !important;left:16px !important;top:16px !important;
+  display:block !important;width:52px !important;height:52px !important;
+  object-fit:contain !important;
+}
+.article .two-column > .info-card.consumable-card > strong {
+  grid-column:2 !important;grid-row:1 !important;
+}
+.article .two-column > .info-card.consumable-card > small {
+  grid-column:2 !important;grid-row:2 !important;
+}
+.article .two-column > .info-card.consumable-card > .text-link {
+  grid-column:2 !important;grid-row:3 !important;
+}
