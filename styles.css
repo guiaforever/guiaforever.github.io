@@ -2404,3 +2404,17 @@ button.button,
     background-color: #090511 !important;
   }
 }
+
+
+/* Corrección móvil: el fondo morado claro provenía del contenedor de contenido,
+   no del fondo del body. Mantener el lienzo exterior en negro púrpura profundo. */
+@media (max-width: 760px) {
+  html,
+  body,
+  main#app,
+  .content-layout,
+  .shell.content-layout {
+    background-color: #090511 !important;
+    background-image: none !important;
+  }
+}
