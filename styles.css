@@ -1937,3 +1937,32 @@ button.button,
   transform:scale(1.22) !important;
   background-position:center 42% !important;
 }
+
+
+/* Presentación breve del autor en la página de inicio. */
+.author-section { padding-top:8px !important; padding-bottom:22px !important; }
+.author-note {
+  display:flex; align-items:flex-start; gap:20px;
+  padding:24px 26px;
+  border:1px solid #603674; border-radius:14px;
+  background:linear-gradient(135deg,#21102f 0%,#170d24 58%,#100718 100%);
+  box-shadow:0 12px 32px #0004;
+}
+.author-mark {
+  flex:0 0 52px; width:52px; height:52px; display:grid; place-items:center;
+  border:1px solid #a879c2; border-radius:50%;
+  color:#ffd27a; background:#321640;
+  font:700 25px/1 "Chakra Petch",sans-serif;
+}
+.author-copy { min-width:0; }
+.author-copy .kicker { margin-bottom:5px; }
+.author-copy h2 {
+  margin:0 0 9px; color:#ffd27a;
+  font:700 clamp(22px,3vw,29px)/1.2 "Chakra Petch",sans-serif;
+}
+.author-copy p { max-width:950px; margin:0; color:#d8c8e0; line-height:1.75; }
+@media(max-width:600px) {
+  .author-note { gap:13px; padding:18px; }
+  .author-mark { flex-basis:42px; width:42px; height:42px; font-size:21px; }
+  .author-copy p { line-height:1.6; }
+}
