@@ -2380,3 +2380,15 @@ button.button,
 .article .two-column > .info-card.consumable-card > .text-link {
   grid-column:2 !important;grid-row:3 !important;
 }
+
+
+/* Consumibles: mantener el enlace de Cronómetro Nifty en el morado de la web,
+   incluso después de visitarlo. */
+.article .consumable-card a.text-link[href*="/2820/nifty-stopwatch"],
+.article .consumable-card a.text-link[href*="/2820/nifty-stopwatch"]:visited {
+  color: #e6a7ff !important;
+}
+.article .consumable-card a.text-link[href*="/2820/nifty-stopwatch"]:hover,
+.article .consumable-card a.text-link[href*="/2820/nifty-stopwatch"]:focus-visible {
+  color: #f0c8ff !important;
+}
