@@ -2017,4 +2017,3 @@ button.button,
 .weapon-table .weapon-pills { flex-wrap:wrap; white-space:normal; gap:5px; }
 
 /* Emblema oficial y cuenta regresiva épica */
-@media(max-width:520px) { .hardcore-launch { padding:22px 12px 25px; } .hardcore-launch-emblem { width:min(100%,310px); } .hardcore-countdown { gap:6px; } .countdown-unit { padding:15px 3px 12px; gap:7px; } .countdown-unit span { font-size:8px; letter-spacing:.1em; } }
