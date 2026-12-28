@@ -297,6 +297,8 @@
     .weapon-entry > a { font-weight:800; }
     .weapon-separator { color:var(--gold-light); padding:0 3px; }
     .weapon-pills { display:inline-flex; align-items:center; flex-wrap:wrap; gap:6px; white-space:normal; vertical-align:middle; }
+    .weapon-level { font-weight:800; color:var(--gold-light); }
+    .weapon-row .weapon-pills { display:flex; align-items:center; flex-wrap:wrap; gap:6px; white-space:normal; margin-top:7px; }
     .weapon-row small { color:var(--muted); line-height:1.45; }
     .danger-map-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:16px 0 26px; }
     .danger-map-grid figure { margin:0; overflow:hidden; border:1px solid #405744; border-radius:10px; background:#111b14; }
