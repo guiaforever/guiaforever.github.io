@@ -2431,3 +2431,25 @@ button.button,
     background-image: none !important;
   }
 }
+
+
+/* Builds: imágenes estáticas sin hover interactivo y tarjetas con fondo oscuro uniforme. */
+.guide-panel[data-panel="builds"] .build-card,
+.guide-panel[data-panel="builds"] .build-embed-card {
+  background:#0d0a12 !important;
+  background-image:none !important;
+  border-color:#38243f !important;
+}
+.guide-panel[data-panel="builds"] .build-card:hover,
+.guide-panel[data-panel="builds"] .build-embed-card:hover {
+  background:#0d0a12 !important;
+  background-image:none !important;
+  border-color:#38243f !important;
+  box-shadow:none !important;
+  transform:none !important;
+}
+.guide-panel[data-panel="builds"] .build-card img {
+  filter:none !important;
+  opacity:1 !important;
+  transition:none !important;
+}
