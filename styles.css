@@ -2249,3 +2249,12 @@ button.button,
     font-size: 6px;
   }
 }
+
+/* v1.1: pestañas de clase distribuidas simétricamente */
+.guide-tabs{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px!important;width:100%}
+.guide-tabs [role="tab"]{width:100%;min-width:0;justify-content:center;text-align:center}
+.weapon-detail-pill{display:inline-flex;align-items:center;margin:4px 0 4px 7px;padding:3px 8px;border:1px solid rgba(191,128,218,.35);border-radius:999px;color:#d9c4e8;background:rgba(84,42,101,.18);font-size:11px;line-height:1.35;vertical-align:middle}
+.enemy-level-group{margin-top:34px}.enemy-level-group>h3{padding-bottom:10px;border-bottom:1px solid rgba(185,130,208,.25)}
+.enemy-card,.consumable-card{min-height:100%}.enemy-portrait{width:92px;height:92px;object-fit:cover;object-position:center;border-radius:12px;margin-bottom:12px}
+@media(max-width:760px){.guide-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px!important}}
+@media(max-width:420px){.guide-tabs{grid-template-columns:1fr}}
