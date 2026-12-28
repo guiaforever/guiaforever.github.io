@@ -2418,3 +2418,16 @@ button.button,
     background-image: none !important;
   }
 }
+
+
+/* Fondo uniforme en las páginas de biblioteca en móvil.
+   Sobrescribe el fondo morado asignado específicamente a .shell.content-layout. */
+@media (max-width: 760px) {
+  .shell.content-layout,
+  .shell.content-layout > .article,
+  .shell.content-layout > .sidebar {
+    background: #090511 !important;
+    background-color: #090511 !important;
+    background-image: none !important;
+  }
+}
