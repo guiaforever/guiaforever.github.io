@@ -1417,6 +1417,19 @@ body { font-size:16px; }
   }
 }
 
+/* Logos de addons Hardcore proporcionados por el usuario. */
+.addon-card[data-addon="unitscan-hardcore"]::before,
+.addon-card[data-addon="classicbestiary"]::before,
+.addon-card[data-addon="deathlog"]::before { display:none !important; content:none !important; }
+.addon-card[data-addon="unitscan-hardcore"] .addon-logo,
+.addon-card[data-addon="classicbestiary"] .addon-logo,
+.addon-card[data-addon="deathlog"] .addon-logo {
+  position:absolute; left:15px; top:16px; display:block;
+  width:52px; height:52px; object-fit:contain; padding:2px;
+  border:1px solid #a8894e; border-radius:11px; background:#100d0b;
+  box-shadow:0 4px 12px #0005;
+}
+
 /* Logo OneForAll: se muestra como imagen HTML, no como fondo del pseudo-elemento. */
 .addon-card[data-addon="oneforall"]::before { display:none !important; content:none !important; }
 .addon-card[data-addon="oneforall"] .addon-logo {
