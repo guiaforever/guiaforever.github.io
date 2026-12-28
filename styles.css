@@ -1943,10 +1943,11 @@ button.button,
 .author-section { padding-top:8px !important; padding-bottom:22px !important; }
 .author-note {
   display:block;
-  padding:24px 26px;
-  border:1px solid #603674; border-radius:14px;
-  background:linear-gradient(135deg,#21102f 0%,#170d24 58%,#100718 100%);
-  box-shadow:0 12px 32px #0004;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
 }
 .author-copy { min-width:0; }
 .author-copy .kicker { margin-bottom:5px; }
@@ -1956,6 +1957,6 @@ button.button,
 }
 .author-copy p { max-width:950px; margin:0; color:#d8c8e0; line-height:1.75; }
 @media(max-width:600px) {
-  .author-note { padding:18px; }
+  .author-note { padding:0; }
   .author-copy p { line-height:1.6; }
 }
