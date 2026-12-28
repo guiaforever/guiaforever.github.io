@@ -173,4 +173,41 @@
       </div>
     </div>
   </footer><script>
-</script><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{const s=b.closest(".article")||document;s.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-selected",x===b?"true":"false")});s.querySelectorAll("[data-panel]").forEach(x=>x.classList.toggle("hidden",x.dataset.panel!==b.dataset.tab))}));const t=location.hash.slice(1);if(t)[...document.querySelectorAll("[data-tab]")].find(b=>b.dataset.tab===t)?.click();document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});</script><script>window.foreverdbTooltips={colorLinks:true,iconizeLinks:true};</script><script src="https://www.foreverdb.app/widgets/tooltips.js" async></script><script src="https://www.foreverdb.app/widgets/embed.js" async></script></body></html>
+</script><script>document.getElementById("menuToggle")?.addEventListener("click",()=>document.getElementById("mainNav")?.classList.toggle("open"));document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{const s=b.closest(".article")||document;s.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-selected",x===b?"true":"false")});s.querySelectorAll("[data-panel]").forEach(x=>x.classList.toggle("hidden",x.dataset.panel!==b.dataset.tab))}));const t=location.hash.slice(1);if(t)[...document.querySelectorAll("[data-tab]")].find(b=>b.dataset.tab===t)?.click();document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});</script><script>window.foreverdbTooltips={colorLinks:true,iconizeLinks:true};</script><script src="https://www.foreverdb.app/widgets/tooltips.js" async></script><script src="https://www.foreverdb.app/widgets/embed.js" async></script>
+<script>
+(() => {
+  const startCountdown = () => {
+    const counter = document.querySelector("#hardcore-launch [data-countdown]");
+    if (!counter || counter.dataset.initialized === "true") return;
+    counter.dataset.initialized = "true";
+    const target = Date.parse("2027-02-04T23:00:00Z");
+    const fields = {
+      days: counter.querySelector("[data-days]"),
+      hours: counter.querySelector("[data-hours]"),
+      minutes: counter.querySelector("[data-minutes]"),
+      seconds: counter.querySelector("[data-seconds]")
+    };
+    if (Object.values(fields).some(field => !field)) return;
+    const message = document.querySelector("#hardcore-launch [data-countdown-message]");
+    const update = () => {
+      const remaining = Math.max(0, target - Date.now());
+      fields.days.textContent = Math.floor(remaining / 86400000).toLocaleString("es-MX");
+      fields.hours.textContent = String(Math.floor((remaining % 86400000) / 3600000)).padStart(2, "0");
+      fields.minutes.textContent = String(Math.floor((remaining % 3600000) / 60000)).padStart(2, "0");
+      fields.seconds.textContent = String(Math.floor((remaining % 60000) / 1000)).padStart(2, "0");
+      if (remaining === 0) {
+        if (message) message.textContent = "¡WoW Forever Hardcore ya está aquí!";
+        clearInterval(timer);
+      }
+    };
+    update();
+    const timer = setInterval(update, 1000);
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", startCountdown, { once: true });
+  } else {
+    startCountdown();
+  }
+})();
+</script>
+</body></html>
