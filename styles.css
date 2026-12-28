@@ -2453,3 +2453,18 @@ button.button,
   opacity:1 !important;
   transition:none !important;
 }
+
+
+/* Ajustes finales de presentación para la versión 1.1. */
+.hero h1 {
+  font-size: clamp(38px, 5.4vw, 64px);
+  line-height: 1.08;
+}
+
+/* Dificultad: 1 verde, 2 amarillo, 3 amarillo intenso,
+   4 naranja y 5 rojo. */
+.ratings-grid > .rating-item:first-child[data-score="1"] .rating-segment.filled { background:#138b22 !important; }
+.ratings-grid > .rating-item:first-child[data-score="2"] .rating-segment.filled { background:#e6d000 !important; }
+.ratings-grid > .rating-item:first-child[data-score="3"] .rating-segment.filled { background:#e6c900 !important; }
+.ratings-grid > .rating-item:first-child[data-score="4"] .rating-segment.filled { background:#f39a18 !important; }
+.ratings-grid > .rating-item:first-child[data-score="5"] .rating-segment.filled { background:#e32727 !important; }
