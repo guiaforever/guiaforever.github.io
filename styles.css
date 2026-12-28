@@ -2075,3 +2075,28 @@ button.button,
   opacity: 1 !important;
   visibility: visible !important;
 }
+
+
+/* Ajuste solicitado: eliminar glow del contador y sus cifras */
+#hardcore-launch .hardcore-launch {
+  box-shadow: none !important;
+}
+#hardcore-launch .hardcore-launch::before,
+#hardcore-launch .hardcore-launch::after {
+  display: none !important;
+  content: none !important;
+  filter: none !important;
+  box-shadow: none !important;
+}
+#hardcore-launch .countdown-unit {
+  box-shadow: none !important;
+}
+#hardcore-launch .countdown-unit::before,
+#hardcore-launch .countdown-unit::after {
+  display: none !important;
+  content: none !important;
+  box-shadow: none !important;
+}
+#hardcore-launch .countdown-unit strong {
+  text-shadow: none !important;
+}
