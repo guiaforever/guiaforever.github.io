@@ -2174,3 +2174,78 @@ button.button,
   border-color: transparent !important;
   box-shadow: none !important;
 }
+
+
+/* Home: contador reducido aproximadamente un 25% y alineado con el CTA de apoyo. */
+.hero #hardcore-launch {
+  width: min(570px, 100%);
+  max-width: 570px;
+  margin: 18px 0 0 !important;
+  padding: 0 !important;
+}
+.hero #hardcore-launch .hardcore-launch {
+  width: 100%;
+  gap: 16px;
+  padding: 9px 12px;
+  border-radius: 9px;
+}
+.hero #hardcore-launch .hardcore-launch-emblem {
+  flex: 0 0 84px;
+  width: 84px;
+  margin: 0;
+}
+.hero #hardcore-launch .hardcore-launch-logo {
+  width: 84px;
+  max-height: 66px;
+}
+.hero #hardcore-launch .hardcore-launch-date {
+  margin: 0 0 6px;
+  font-size: 9px;
+  letter-spacing: .04em;
+}
+.hero #hardcore-launch .hardcore-countdown {
+  width: 100%;
+  max-width: 322px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  margin: 0;
+}
+.hero #hardcore-launch .countdown-unit {
+  gap: 2px;
+  padding: 5px 3px;
+  border-radius: 6px;
+}
+.hero #hardcore-launch .countdown-unit strong {
+  font-size: clamp(15px, 1.8vw, 19px);
+}
+.hero #hardcore-launch .countdown-unit span {
+  font-size: 7px;
+  letter-spacing: .05em;
+}
+@media (max-width: 600px) {
+  .hero #hardcore-launch {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 14px !important;
+  }
+  .hero #hardcore-launch .hardcore-launch {
+    gap: 9px;
+    padding: 8px;
+  }
+  .hero #hardcore-launch .hardcore-launch-emblem,
+  .hero #hardcore-launch .hardcore-launch-logo {
+    width: 62px;
+  }
+  .hero #hardcore-launch .hardcore-launch-emblem {
+    flex-basis: 62px;
+  }
+  .hero #hardcore-launch .hardcore-launch-logo {
+    max-height: 52px;
+  }
+  .hero #hardcore-launch .countdown-unit strong {
+    font-size: 14px;
+  }
+  .hero #hardcore-launch .countdown-unit span {
+    font-size: 6px;
+  }
+}
