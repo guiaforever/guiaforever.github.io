@@ -2159,3 +2159,18 @@ button.button,
   .hero .countdown-unit span { font-size: 7px; letter-spacing: .04em; }
   .hero .hardcore-launch-date { font-size: 10px; }
 }
+
+
+/* Fondo uniforme de páginas: eliminar el panel morado claro y mantener el tono oscuro del Home. */
+.content-layout,
+.content-layout > .article,
+.content-layout > .sidebar,
+.content-layout > .guide-panel,
+.article,
+.sidebar,
+.guide-panel {
+  background: #090511 !important;
+  background-image: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
