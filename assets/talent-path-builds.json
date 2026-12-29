@@ -4684,19 +4684,6 @@
                 "tree": "Holy"
               },
               {
-                "name": "Divine Intellect",
-                "maxRank": 5,
-                "iconName": "spell_nature_sleep",
-                "descriptions": [
-                  "Increases your total Intellect by 2%.",
-                  "Increases your total Intellect by 4%.",
-                  "Increases your total Intellect by 6%.",
-                  "Increases your total Intellect by 8%.",
-                  "Increases your total Intellect by 10%."
-                ],
-                "tree": "Protection"
-              },
-              {
                 "name": "Healing Light",
                 "maxRank": 3,
                 "iconName": "spell_holy_holybolt",
@@ -4727,16 +4714,6 @@
                   "Increases the damage done by your Seals and Judgements by 15%."
                 ],
                 "tree": "Holy"
-              },
-              {
-                "name": "Unyielding Faith",
-                "maxRank": 2,
-                "iconName": "spell_holy_unyieldingfaith",
-                "descriptions": [
-                  "Reduces the duration of Fear and Disorient effects on you by 15%.",
-                  "Reduces the duration of Fear and Disorient effects on you by 30%."
-                ],
-                "tree": "Retribution"
               },
               {
                 "name": "Voice of Truth",
@@ -5020,6 +4997,19 @@
                 "descriptions": [
                   "Increases chance to block by 30% for 10 sec, and deals 110 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
                 ]
+              },
+              {
+                "name": "Divine Intellect",
+                "maxRank": 5,
+                "iconName": "spell_nature_sleep",
+                "descriptions": [
+                  "Increases your total Intellect by 2%.",
+                  "Increases your total Intellect by 4%.",
+                  "Increases your total Intellect by 6%.",
+                  "Increases your total Intellect by 8%.",
+                  "Increases your total Intellect by 10%."
+                ],
+                "tree": "Protection"
               }
             ]
           },
@@ -5218,6 +5208,16 @@
                 "iconData": "data:image/webp;base64,UklGRqQEAABXRUJQVlA4IJgEAAAwFQCdASooACgAPjEWiUMiISEVXVSsIAMEtgBOmUI5v9L/ED2BKc/bvwrtCJNeuzG16oNsj5gP2Q9V/0Abyhz5/srz5rkl8Ie0G2q9uP8znIf7FvrmQv9D3AHoX9R/Kd8mbwBo4P+F6bn0Z51vob/y/4D4Bf5h/Yf+Z/aeFZC8MdGRYzIi+bNpY7GcxX+hXLsjs5t6OoGTrxKTzohLI+NSY4CqnJLLec/b2GANp3c5CkXQAP7++lwV+91Q8yqKMiVmHx+FShsmNnsnuIQ/6vklEzgFcjAc5QkrRWR2S+rajSKcveYY8y4Xgg6deOGwFQbO4KCQv4/ZQ1g4PPgItj/vhrmqGecGGCfSVaiJWpKkCCbS/ytNBHO2w3c+vAdL1v80PVXXP3SqlZStfZuN9wCMDek7/g+cZoUoOb39n44aUd2dFlDaNjn69b+F/4XF/BktMlR//dnJMcuWoCjBPadDJCVcvDo2ZnWGquOy3nYsleRpFvuvIacC8W92KGFou91uZN2GEGPUee19xDhOZQcvb3fjJ2JPqIiXMg2zHqdUoZjZx9h5O4f9P+ZQImk9DRp1NMT/9oVklsbwXK6ZzeQ6qz4O/bv0M63/tQ+GO/mBFr2shDT5jefrwRPD/I1VS87n09m9DnvRkFhnFzbp39Csq+lsmqkN/189xeDX5VaAuUC0BqA02j8f8+nmDJviNLzH8Cj+HkvsMEtwOhXX+SDS1x8YldD8neWp/e01OBe52aXCbvnjqWctJUjyPtOL3DJFJQjzvn+Sj+92Ub5sInufX7ACIHvZAludDD9KnV9clUfzQi0FiaU9WMk9/iR4O2TaZ92/V64aHN/rXYFcjxGUpF+drW4uCTfUsJU0A/+8KHoVe4WAYcBWmGbJozyQCsI1V//KrwxePq6Q9PRJi/gvwm9LmxlodOb3wroMAWfwWxbtHMoJM68KeKN2dKK0h2t4FvuSp6lnYjDhJxmDg9p5OnzJ9ysrO4bnEg9ZQvSvvjAP42nZZ16EZAiNc3+zQdM8j8j9v2u27KW7jcM573WSB35l0lxG12rNIjvNMu25PP2T3vXY00JfMPAqCp35EQyuf4iQO1aVe7mUtM/7bG/NW6lE/9h3yidcI0pSIoBXWyxWXzFZ6lfjTtMwdc6XrquLQnbY+R61R4ZqMf6ckRvdJCDr/A/8ckfWOT62kvp/ZMiMHDWfWiag9QNlYI71y+HLNE7csVCvVX5FaJoEKFfI3lDPX7cjDGa5N1cbd/O/QfBoPUSja6T0EtbKKDQ1NEzl+2lwtoGpj95d4b8Wxz+P9z6aRN8It+YCJdtWI2pOBMrrhV+yr5NvWmLJepF3ffMdv3ceCZ8tO04Yv0Qd4jzuxPztSrjaFC0r0EDZV/JOMuY7fwVjX8iVX16ZgWtKuadxDjEjv/2j3VCIlbJ88d6D5DWDAGK9V+ufxTEHDkX0L7Ltgo1sg4ibT1GWJAZlJAm5+j/21TaYHyHK8l/EFSB8JOdhmzcmCZgRv/p/3/sCvx2rw/MXE1ii/BFAndpUnLKO5eS/g+fgqWfotiDA2qxv8TF2KNtqAAA=",
                 "descriptions": [
                   "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack."
+                ],
+                "tree": "Retribution"
+              },
+              {
+                "name": "Unyielding Faith",
+                "maxRank": 2,
+                "iconName": "spell_holy_unyieldingfaith",
+                "descriptions": [
+                  "Reduces the duration of Fear and Disorient effects on you by 15%.",
+                  "Reduces the duration of Fear and Disorient effects on you by 30%."
                 ],
                 "tree": "Retribution"
               }
@@ -8640,19 +8640,6 @@
                 ]
               },
               {
-                "name": "Heart of the Wild",
-                "maxRank": 5,
-                "iconName": "spell_holy_blessingofagility",
-                "descriptions": [
-                  "Increases your Intellect by 2%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 4% and while in Cat Form your Strength is increased by 2%.",
-                  "Increases your Intellect by 4%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 8% and while in Cat Form your Strength is increased by 4%.",
-                  "Increases your Intellect by 6%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 12% and while in Cat Form your Strength is increased by 6%.",
-                  "Increases your Intellect by 8%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 16% and while in Cat Form your Strength is increased by 8%.",
-                  "Increases your Intellect by 10%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%."
-                ],
-                "tree": "Restoration"
-              },
-              {
                 "name": "Feral Swiftness",
                 "maxRank": 2,
                 "iconName": "spell_nature_spiritwolf",
@@ -9012,6 +8999,19 @@
                 "descriptions": [
                   "Heals the target and their party for 336 over 7 sec. Party members must be within 43.5 yards of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration."
                 ]
+              },
+              {
+                "name": "Heart of the Wild",
+                "maxRank": 5,
+                "iconName": "spell_holy_blessingofagility",
+                "descriptions": [
+                  "Increases your Intellect by 2%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 4% and while in Cat Form your Strength is increased by 2%.",
+                  "Increases your Intellect by 4%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 8% and while in Cat Form your Strength is increased by 4%.",
+                  "Increases your Intellect by 6%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 12% and while in Cat Form your Strength is increased by 6%.",
+                  "Increases your Intellect by 8%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 16% and while in Cat Form your Strength is increased by 8%.",
+                  "Increases your Intellect by 10%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%."
+                ],
+                "tree": "Restoration"
               }
             ]
           }
