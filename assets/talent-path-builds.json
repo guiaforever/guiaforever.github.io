@@ -1,0 +1,1238 @@
+{
+  "schemaVersion": 1,
+  "source": "User-provided screenshots, ordered 2026-12-29",
+  "routes": {
+    "warrior-build-2": {
+      "class": "Guerrero",
+      "build": 2,
+      "tree": "Arms / Fury",
+      "talents": [
+        [
+          "Improved Rend",
+          10,
+          12
+        ],
+        [
+          "Improved Heroic Strike",
+          13,
+          14
+        ],
+        [
+          "Improved Overpower",
+          15,
+          16
+        ],
+        [
+          "Improved Tactical Mastery",
+          17,
+          19
+        ],
+        [
+          "Anger Management",
+          20,
+          20
+        ],
+        [
+          "Deep Wounds",
+          21,
+          23
+        ],
+        [
+          "Improved Heroic Strike",
+          24,
+          24
+        ],
+        [
+          "Spearing Strike",
+          25,
+          25
+        ],
+        [
+          "Two-Handed Weapon Specialization",
+          26,
+          28
+        ],
+        [
+          "Impale",
+          29,
+          29
+        ],
+        [
+          "Sweeping Strikes",
+          30,
+          30
+        ],
+        [
+          "Bloodthrill",
+          31,
+          32
+        ],
+        [
+          "Weaponmaster",
+          33,
+          34
+        ],
+        [
+          "Improved Slam",
+          35,
+          36
+        ],
+        [
+          "Weaponmaster",
+          37,
+          39
+        ],
+        [
+          "Mortal Strike",
+          40,
+          40
+        ],
+        [
+          "Cruelty",
+          41,
+          45
+        ],
+        [
+          "Unbridled Wrath",
+          46,
+          50
+        ],
+        [
+          "Enrage",
+          51,
+          55
+        ],
+        [
+          "Reckless Swings",
+          56,
+          56
+        ],
+        [
+          "Impale",
+          57,
+          57
+        ],
+        [
+          "Improved Execute",
+          58,
+          59
+        ],
+        [
+          "Piercing Howl",
+          60,
+          60
+        ]
+      ]
+    },
+    "paladin-build-1": {
+      "class": "Paladín",
+      "build": 1,
+      "tree": "Retribution",
+      "talents": [
+        [
+          "Benediction",
+          10,
+          14
+        ],
+        [
+          "Conviction",
+          15,
+          17
+        ],
+        [
+          "Improved Judgement",
+          18,
+          19
+        ],
+        [
+          "Pursuit of Justice",
+          20,
+          21
+        ],
+        [
+          "Seal of Command",
+          22,
+          22
+        ],
+        [
+          "Sanctified Judgement",
+          23,
+          24
+        ],
+        [
+          "Sacred Arbiter",
+          25,
+          25
+        ],
+        [
+          "Two-Handed Weapon Specialization",
+          26,
+          28
+        ],
+        [
+          "Sanctified Judgement",
+          29,
+          29
+        ],
+        [
+          "Vengeance",
+          30,
+          32
+        ],
+        [
+          "Repentance",
+          33,
+          33
+        ],
+        [
+          "Turn Evil",
+          34,
+          34
+        ],
+        [
+          "Champion of the Light",
+          35,
+          39
+        ],
+        [
+          "Unsealed Wrath",
+          40,
+          40
+        ],
+        [
+          "Divine Strength",
+          41,
+          45
+        ],
+        [
+          "Improved Seals",
+          46,
+          50
+        ],
+        [
+          "Reverence",
+          51,
+          52
+        ],
+        [
+          "Divine Intellect",
+          53,
+          57
+        ],
+        [
+          "Precision",
+          58,
+          60
+        ]
+      ]
+    },
+    "paladin-build-2": {
+      "class": "Paladín",
+      "build": 2,
+      "tree": "Holy / Retribution",
+      "talents": [
+        [
+          "Divine Strength",
+          10,
+          14
+        ],
+        [
+          "Improved Seals",
+          15,
+          19
+        ],
+        [
+          "Purifying Power",
+          20,
+          21
+        ],
+        [
+          "Holy Conduit",
+          22,
+          23
+        ],
+        [
+          "Divine Favor",
+          24,
+          24
+        ],
+        [
+          "Reverence",
+          25,
+          26
+        ],
+        [
+          "Divine Precision",
+          27,
+          28
+        ],
+        [
+          "Oath of Light",
+          29,
+          29
+        ],
+        [
+          "Holy Shock",
+          30,
+          30
+        ],
+        [
+          "Consecrated Ground",
+          31,
+          32
+        ],
+        [
+          "Benediction",
+          33,
+          37
+        ],
+        [
+          "Conviction",
+          38,
+          40
+        ],
+        [
+          "Improved Judgement",
+          41,
+          42
+        ],
+        [
+          "Pursuit of Justice",
+          43,
+          44
+        ],
+        [
+          "Seal of Command",
+          45,
+          45
+        ],
+        [
+          "Sanctified Judgement",
+          46,
+          47
+        ],
+        [
+          "Sacred Arbiter",
+          48,
+          48
+        ],
+        [
+          "Two-Handed Weapon Specialization",
+          49,
+          51
+        ],
+        [
+          "Sanctified Judgement",
+          52,
+          52
+        ],
+        [
+          "Vengeance",
+          53,
+          55
+        ],
+        [
+          "Unyielding Faith",
+          56,
+          57
+        ],
+        [
+          "Champion of the Light",
+          58,
+          60
+        ]
+      ]
+    },
+    "hunter-build-1": {
+      "class": "Cazador",
+      "build": 1,
+      "tree": "Beast Mastery / Marksmanship",
+      "talents": [
+        [
+          "Deadly Aspects",
+          10,
+          14
+        ],
+        [
+          "Focused Fire",
+          15,
+          16
+        ],
+        [
+          "Endurance Training",
+          17,
+          19
+        ],
+        [
+          "Bestial Swiftness",
+          20,
+          20
+        ],
+        [
+          "Unleashed Fury",
+          21,
+          24
+        ],
+        [
+          "Summon Hawk",
+          25,
+          25
+        ],
+        [
+          "Ferocity",
+          26,
+          29
+        ],
+        [
+          "Intimidation",
+          30,
+          30
+        ],
+        [
+          "Bestial Discipline",
+          31,
+          32
+        ],
+        [
+          "Ferocity",
+          33,
+          33
+        ],
+        [
+          "Unleashed Fury",
+          34,
+          34
+        ],
+        [
+          "Frenzy",
+          35,
+          39
+        ],
+        [
+          "Bestial Wrath",
+          40,
+          40
+        ],
+        [
+          "Lethal Attacks",
+          41,
+          45
+        ],
+        [
+          "Careful Aim",
+          46,
+          50
+        ],
+        [
+          "Improved Stings",
+          51,
+          53
+        ],
+        [
+          "Rapid Killing",
+          54,
+          55
+        ],
+        [
+          "Trueshot Aura",
+          56,
+          56
+        ],
+        [
+          "Mortal Shots",
+          57,
+          60
+        ]
+      ]
+    },
+    "rogue-build-1": {
+      "class": "Pícaro",
+      "build": 1,
+      "tree": "Combat / Assassination",
+      "talents": [
+        [
+          "Efficient Strikes",
+          10,
+          11
+        ],
+        [
+          "Coup de Grace",
+          12,
+          14
+        ],
+        [
+          "Precision",
+          15,
+          17
+        ],
+        [
+          "Deflection",
+          18,
+          20
+        ],
+        [
+          "Riposte",
+          21,
+          21
+        ],
+        [
+          "Improved Sprint",
+          22,
+          23
+        ],
+        [
+          "Endurance",
+          24,
+          24
+        ],
+        [
+          "Flawless Execution",
+          25,
+          25
+        ],
+        [
+          "Weapon Expertise",
+          26,
+          27
+        ],
+        [
+          "Aggression",
+          28,
+          29
+        ],
+        [
+          "Blade Flurry",
+          30,
+          30
+        ],
+        [
+          "Dual Wield Specialization",
+          31,
+          32
+        ],
+        [
+          "Hack and Slash",
+          33,
+          34
+        ],
+        [
+          "Flash of Steel",
+          35,
+          39
+        ],
+        [
+          "Adrenaline Rush",
+          40,
+          40
+        ],
+        [
+          "Hack and Slash",
+          41,
+          43
+        ],
+        [
+          "Aggression",
+          44,
+          44
+        ],
+        [
+          "Endurance",
+          45,
+          45
+        ],
+        [
+          "Malice",
+          46,
+          50
+        ],
+        [
+          "Improved Slice and Dice",
+          51,
+          53
+        ],
+        [
+          "Ruthlessness",
+          54,
+          56
+        ],
+        [
+          "Lethality",
+          57,
+          58
+        ],
+        [
+          "Vigor",
+          59,
+          60
+        ]
+      ]
+    },
+    "priest-build-1": {
+      "class": "Sacerdote",
+      "build": 1,
+      "tree": "Shadow",
+      "talents": [
+        [
+          "Wand Specialization",
+          10,
+          11
+        ],
+        [
+          "Spirit Tap",
+          12,
+          16
+        ],
+        [
+          "Improved Shadow Word: Pain",
+          17,
+          18
+        ],
+        [
+          "Shadow Focus",
+          19,
+          21
+        ],
+        [
+          "Mind Flay",
+          22,
+          22
+        ],
+        [
+          "Improved Mind Flay",
+          23,
+          24
+        ],
+        [
+          "Shadow Focus",
+          25,
+          26
+        ],
+        [
+          "Vampiric Embrace",
+          27,
+          27
+        ],
+        [
+          "Shadow Weaving",
+          28,
+          30
+        ],
+        [
+          "Shadow Reach",
+          31,
+          31
+        ],
+        [
+          "Devouring Contagion",
+          32,
+          33
+        ],
+        [
+          "Shadow Reach",
+          34,
+          34
+        ],
+        [
+          "Dark Inspiration",
+          35,
+          36
+        ],
+        [
+          "Darkness",
+          37,
+          41
+        ],
+        [
+          "Shadowform",
+          42,
+          42
+        ],
+        [
+          "Twin Disciplines",
+          43,
+          47
+        ],
+        [
+          "Mental Strength",
+          48,
+          52
+        ],
+        [
+          "Meditation",
+          53,
+          55
+        ],
+        [
+          "Dark Inspiration",
+          56,
+          58
+        ],
+        [
+          "Early Demise",
+          59,
+          60
+        ]
+      ]
+    },
+    "priest-build-2": {
+      "class": "Sacerdote",
+      "build": 2,
+      "tree": "Discipline / Holy",
+      "talents": [
+        [
+          "Wand Specialization",
+          10,
+          11
+        ],
+        [
+          "Twin Disciplines",
+          12,
+          14
+        ],
+        [
+          "Mental Strength",
+          15,
+          19
+        ],
+        [
+          "Inner Focus",
+          20,
+          20
+        ],
+        [
+          "Meditation",
+          21,
+          23
+        ],
+        [
+          "Twin Disciplines",
+          24,
+          25
+        ],
+        [
+          "Holy Precision",
+          26,
+          27
+        ],
+        [
+          "Mental Agility",
+          28,
+          29
+        ],
+        [
+          "Penance",
+          30,
+          30
+        ],
+        [
+          "Mental Agility",
+          31,
+          31
+        ],
+        [
+          "Improved Power Word: Shield",
+          32,
+          34
+        ],
+        [
+          "Soul Warding",
+          35,
+          35
+        ],
+        [
+          "Divine Aegis",
+          36,
+          38
+        ],
+        [
+          "Holy Precision",
+          39,
+          39
+        ],
+        [
+          "Power Infusion",
+          40,
+          40
+        ],
+        [
+          "Holy Specialization",
+          41,
+          45
+        ],
+        [
+          "Divine Fury",
+          46,
+          50
+        ],
+        [
+          "Improved Renew",
+          51,
+          53
+        ],
+        [
+          "Silent Resolve",
+          54,
+          56
+        ],
+        [
+          "Inspiration",
+          57,
+          59
+        ],
+        [
+          "Holy Binding",
+          60,
+          60
+        ]
+      ]
+    },
+    "shaman-build-1": {
+      "class": "Chamán",
+      "build": 1,
+      "tree": "Enhancement / Elemental",
+      "talents": [
+        [
+          "Thundering Strikes",
+          10,
+          14
+        ],
+        [
+          "Mental Dexterity",
+          15,
+          17
+        ],
+        [
+          "Ancestral Knowledge",
+          18,
+          19
+        ],
+        [
+          "Shamanistic Focus",
+          20,
+          20
+        ],
+        [
+          "Elemental Weapons",
+          21,
+          23
+        ],
+        [
+          "Ancestral Knowledge",
+          24,
+          24
+        ],
+        [
+          "Stormstrike",
+          25,
+          25
+        ],
+        [
+          "Improved Ghost Wolf",
+          26,
+          27
+        ],
+        [
+          "Flurry",
+          28,
+          29
+        ],
+        [
+          "Improved Stormstrike",
+          30,
+          31
+        ],
+        [
+          "Mental Quickness",
+          32,
+          33
+        ],
+        [
+          "Ancestral Knowledge",
+          34,
+          34
+        ],
+        [
+          "Maelstrom Weapon",
+          35,
+          39
+        ],
+        [
+          "Rage of the Farseer",
+          40,
+          40
+        ],
+        [
+          "Concussion",
+          41,
+          45
+        ],
+        [
+          "Elemental Devastation",
+          46,
+          48
+        ],
+        [
+          "Call of Flame",
+          49,
+          51
+        ],
+        [
+          "Elemental Focus",
+          52,
+          52
+        ],
+        [
+          "Tidal Focus",
+          53,
+          57
+        ],
+        [
+          "Mindfulness",
+          58,
+          60
+        ]
+      ]
+    },
+    "mage-build-1": {
+      "class": "Mago",
+      "build": 1,
+      "tree": "Frost / Arcane",
+      "talents": [
+        [
+          "Improved Frostbolt",
+          10,
+          12
+        ],
+        [
+          "Precision",
+          13,
+          14
+        ],
+        [
+          "Frostbite",
+          15,
+          17
+        ],
+        [
+          "Ice Shards",
+          18,
+          19
+        ],
+        [
+          "Ice Lance",
+          20,
+          20
+        ],
+        [
+          "Ice Shards",
+          21,
+          23
+        ],
+        [
+          "Improved Frostbolt",
+          24,
+          24
+        ],
+        [
+          "Shatter",
+          25,
+          27
+        ],
+        [
+          "Ice Block",
+          28,
+          28
+        ],
+        [
+          "Improved Frostbolt",
+          29,
+          29
+        ],
+        [
+          "Fingers of Frost",
+          30,
+          31
+        ],
+        [
+          "Cold Snap",
+          32,
+          32
+        ],
+        [
+          "Frost Channeling",
+          33,
+          34
+        ],
+        [
+          "Improved Cone of Cold",
+          35,
+          37
+        ],
+        [
+          "Winter's Chill",
+          38,
+          39
+        ],
+        [
+          "Ice Barrier",
+          40,
+          40
+        ],
+        [
+          "Winter's Chill",
+          41,
+          43
+        ],
+        [
+          "Frost Channeling",
+          44,
+          44
+        ],
+        [
+          "Arctic Reach",
+          45,
+          46
+        ],
+        [
+          "Precision",
+          47,
+          47
+        ],
+        [
+          "Improved Channeling",
+          48,
+          52
+        ],
+        [
+          "Arcane Concentration",
+          53,
+          57
+        ],
+        [
+          "Missile Barrage",
+          58,
+          59
+        ],
+        [
+          "Arcane Blast",
+          60,
+          60
+        ]
+      ]
+    },
+    "warlock-build-1": {
+      "class": "Brujo",
+      "build": 1,
+      "tree": "Demonology / Affliction",
+      "talents": [
+        [
+          "Demonic Embrace",
+          10,
+          14
+        ],
+        [
+          "Fel Vitality",
+          15,
+          17
+        ],
+        [
+          "Demonic Energies",
+          18,
+          19
+        ],
+        [
+          "Master Summoner",
+          20,
+          21
+        ],
+        [
+          "Demonic Sacrifice",
+          22,
+          22
+        ],
+        [
+          "Unholy Power",
+          23,
+          24
+        ],
+        [
+          "Fel Domination",
+          25,
+          25
+        ],
+        [
+          "Demonic Brand",
+          26,
+          28
+        ],
+        [
+          "Unholy Power",
+          29,
+          29
+        ],
+        [
+          "Soul Link",
+          30,
+          30
+        ],
+        [
+          "Demonic Knowledge",
+          31,
+          33
+        ],
+        [
+          "Unholy Power",
+          34,
+          34
+        ],
+        [
+          "Master Demonologist",
+          35,
+          39
+        ],
+        [
+          "Demonic Pact",
+          40,
+          40
+        ],
+        [
+          "Improved Corruption",
+          41,
+          45
+        ],
+        [
+          "Suppression",
+          46,
+          50
+        ],
+        [
+          "Improved Bane of Agony",
+          51,
+          52
+        ],
+        [
+          "Pandemic",
+          53,
+          55
+        ],
+        [
+          "Malevolence",
+          56,
+          60
+        ]
+      ]
+    },
+    "druid-build-1": {
+      "class": "Druida",
+      "build": 1,
+      "tree": "Feral",
+      "talents": [
+        [
+          "Ferocity",
+          10,
+          14
+        ],
+        [
+          "Feral Swiftness",
+          15,
+          16
+        ],
+        [
+          "Thick Hide",
+          17,
+          19
+        ],
+        [
+          "Feral Charge",
+          20,
+          20
+        ],
+        [
+          "Sharpened Claws",
+          21,
+          22
+        ],
+        [
+          "Savage Fury",
+          23,
+          24
+        ],
+        [
+          "Predatory Discipline",
+          25,
+          25
+        ],
+        [
+          "Blood Frenzy",
+          26,
+          27
+        ],
+        [
+          "Predatory Strikes",
+          28,
+          29
+        ],
+        [
+          "Leader of the Pack",
+          30,
+          30
+        ],
+        [
+          "Natural Instinct",
+          31,
+          32
+        ],
+        [
+          "Predatory Strikes",
+          33,
+          33
+        ],
+        [
+          "Lacerate",
+          34,
+          34
+        ],
+        [
+          "Rend and Tear",
+          35,
+          39
+        ],
+        [
+          "Shifting Power",
+          40,
+          40
+        ],
+        [
+          "Primal Bite",
+          41,
+          41
+        ],
+        [
+          "Heart of the Wild",
+          42,
+          46
+        ],
+        [
+          "Naturalist",
+          47,
+          51
+        ],
+        [
+          "Genesis",
+          52,
+          56
+        ],
+        [
+          "Nature's Reach",
+          57,
+          58
+        ],
+        [
+          "Nature's Majesty",
+          59,
+          60
+        ]
+      ]
+    }
+  }
+}
