@@ -2490,3 +2490,10 @@ button.button,
   background:#100d0b !important;
   box-shadow:0 4px 12px #0005 !important;
 }
+
+
+/* Addons: unificar el marco de todos los iconos en dorado. */
+.article .two-column > .info-card.addon-card::before,
+.article .two-column > .info-card.addon-card > .addon-logo {
+  border-color:#a8894e !important;
+}
