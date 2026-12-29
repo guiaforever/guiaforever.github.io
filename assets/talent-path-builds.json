@@ -575,9 +575,11 @@
           "startRank": 1,
           "iconName": "ability_paladin_enlightenedjudgements",
           "descriptions": [
-            "Increases your spell damage by up to 10% of your Intellect.",
-            "Increases your spell damage by up to 20% of your Intellect.",
-            "Increases your spell damage by up to 30% of your Intellect."
+            "Increases your spell damage by up to 12% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.2 sec.",
+            "Increases your spell damage by up to 24% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.4 sec.",
+            "Increases your spell damage by up to 36% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.6 sec.",
+            "Increases your spell damage by up to 48% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.8 sec.",
+            "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec."
           ],
           "iconData": null,
           "details": ""
@@ -623,8 +625,10 @@
           "startRank": 1,
           "iconName": "ability_thunderbolt",
           "descriptions": [
-            "Increases the damage done by your Seals and Judgements by 5%.",
-            "Increases the damage done by your Seals and Judgements by 10%.",
+            "Increases the damage done by your Seals and Judgements by 3%.",
+            "Increases the damage done by your Seals and Judgements by 6%.",
+            "Increases the damage done by your Seals and Judgements by 9%.",
+            "Increases the damage done by your Seals and Judgements by 12%.",
             "Increases the damage done by your Seals and Judgements by 15%."
           ],
           "iconData": null,
@@ -714,8 +718,10 @@
           "startRank": 1,
           "iconName": "ability_thunderbolt",
           "descriptions": [
-            "Increases the damage done by your Seals and Judgements by 5%.",
-            "Increases the damage done by your Seals and Judgements by 10%.",
+            "Increases the damage done by your Seals and Judgements by 3%.",
+            "Increases the damage done by your Seals and Judgements by 6%.",
+            "Increases the damage done by your Seals and Judgements by 9%.",
+            "Increases the damage done by your Seals and Judgements by 12%.",
             "Increases the damage done by your Seals and Judgements by 15%."
           ],
           "iconData": null,
@@ -1018,13 +1024,15 @@
           "start": 58,
           "end": 60,
           "tree": "Retribution",
-          "maxRank": 3,
+          "maxRank": 5,
           "startRank": 1,
           "iconName": "ability_paladin_enlightenedjudgements",
           "descriptions": [
-            "Increases your spell damage by up to 10% of your Intellect.",
-            "Increases your spell damage by up to 20% of your Intellect.",
-            "Increases your spell damage by up to 30% of your Intellect."
+            "Increases your spell damage by up to 12% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.2 sec.",
+            "Increases your spell damage by up to 24% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.4 sec.",
+            "Increases your spell damage by up to 36% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.6 sec.",
+            "Increases your spell damage by up to 48% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.8 sec.",
+            "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec."
           ],
           "iconData": null,
           "details": ""
@@ -3690,7 +3698,7 @@
           "name": "Heart of the Wild",
           "start": 42,
           "end": 46,
-          "tree": "Feral Combat",
+          "tree": "Restoration",
           "maxRank": 5,
           "startRank": 1,
           "iconName": "spell_holy_blessingofagility",
@@ -4710,10 +4718,13 @@
                 "maxRank": 5,
                 "iconName": "ability_thunderbolt",
                 "descriptions": [
-                  "Increases the damage done by your Seals and Judgements by 5%.",
-                  "Increases the damage done by your Seals and Judgements by 10%.",
+                  "Increases the damage done by your Seals and Judgements by 3%.",
+                  "Increases the damage done by your Seals and Judgements by 6%.",
+                  "Increases the damage done by your Seals and Judgements by 9%.",
+                  "Increases the damage done by your Seals and Judgements by 12%.",
                   "Increases the damage done by your Seals and Judgements by 15%."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Unyielding Faith",
@@ -5146,10 +5157,13 @@
                 "maxRank": 5,
                 "iconName": "ability_paladin_enlightenedjudgements",
                 "descriptions": [
-                  "Increases your spell damage by up to 10% of your Intellect.",
-                  "Increases your spell damage by up to 20% of your Intellect.",
-                  "Increases your spell damage by up to 30% of your Intellect."
-                ]
+                  "Increases your spell damage by up to 12% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.2 sec.",
+                  "Increases your spell damage by up to 24% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.4 sec.",
+                  "Increases your spell damage by up to 36% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.6 sec.",
+                  "Increases your spell damage by up to 48% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.8 sec.",
+                  "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec."
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Instrument of Law",
@@ -8447,7 +8461,8 @@
                   "Increases the periodic damage and healing done by your spells and abilities by 3%.",
                   "Increases the periodic damage and healing done by your spells and abilities by 4%.",
                   "Increases the periodic damage and healing done by your spells and abilities by 5%."
-                ]
+                ],
+                "tree": "Balance"
               },
               {
                 "name": "Moonglow",
@@ -8475,7 +8490,8 @@
                 "descriptions": [
                   "Increases your critical strike chance with spells and melee attacks by 2%.",
                   "Increases your critical strike chance with spells and melee attacks by 4%."
-                ]
+                ],
+                "tree": "Balance"
               },
               {
                 "name": "Nature's Reach",
@@ -8484,7 +8500,8 @@
                 "descriptions": [
                   "Increases the range of your offensive Balance spells by 10% and improves your chance to hit by 2%.",
                   "Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%."
-                ]
+                ],
+                "tree": "Balance"
               },
               {
                 "name": "Improved Entangling Roots",
@@ -8610,7 +8627,8 @@
                   "Increases your Intellect by 6%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 12% and while in Cat Form your Strength is increased by 6%.",
                   "Increases your Intellect by 8%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 16% and while in Cat Form your Strength is increased by 8%.",
                   "Increases your Intellect by 10%. In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%."
-                ]
+                ],
+                "tree": "Restoration"
               },
               {
                 "name": "Feral Swiftness",
@@ -8675,7 +8693,8 @@
                 "iconName": "ability_hunter_pet_bear",
                 "descriptions": [
                   "Requires Bear Form, Dire Bear Form\nCharge an enemy, immobilizing them and interrupting any spell they are casting for 4 sec.\n\n\nFeral Charge (Cat)\n8 - 25 yd rangeInstant30 sec cooldownRequires Druid\nRequires level 1Requires Cat Form\nLeap behind an enemy."
-                ]
+                ],
+                "tree": "Feral Combat"
               },
               {
                 "name": "Sharpened Claws",
@@ -8692,7 +8711,8 @@
                 "iconName": "spell_druid_displacement",
                 "descriptions": [
                   "Instantly convert 55% of your base Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.\n\nCannot be used at full Energy."
-                ]
+                ],
+                "tree": "Feral Combat"
               },
               {
                 "name": "Primal Bite",
@@ -8700,7 +8720,8 @@
                 "iconName": "ability_racial_cannibalize",
                 "descriptions": [
                   "Bite the target, dealing 100% normal damage plus 26 and generating a high amount of threat."
-                ]
+                ],
+                "tree": "Feral Combat"
               },
               {
                 "name": "Predatory Strikes",
@@ -8710,7 +8731,8 @@
                   "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 50% of your level.",
                   "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 100% of your level.",
                   "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 150% of your level."
-                ]
+                ],
+                "tree": "Feral Combat"
               },
               {
                 "name": "Blood Frenzy",
@@ -8736,7 +8758,8 @@
                 "iconName": "spell_nature_unyeildingstamina",
                 "descriptions": [
                   "While in Cat Form, Bear Form, or Dire Bear Form, the Leader of the Pack increases the melee and ranged Critical Strike chance of all party or raid members within 45 yards by 3%."
-                ]
+                ],
+                "tree": "Feral Combat"
               },
               {
                 "name": "Natural Instinct",
@@ -8745,7 +8768,8 @@
                 "descriptions": [
                   "Increases the critical strike damage bonus of your melee abilities by 10%. Also increases spell healing by 12% of your Intellect.",
                   "Increases the critical strike damage bonus of your melee abilities by 20%. Also increases spell healing by 25% of your Intellect."
-                ]
+                ],
+                "tree": "Feral Combat"
               },
               {
                 "name": "Natural Reaction",
@@ -8769,7 +8793,8 @@
                   "Increases damage done by your melee abilities on Bleeding targets by 6%.",
                   "Increases damage done by your melee abilities on Bleeding targets by 8%.",
                   "Increases damage done by your melee abilities on Bleeding targets by 10%."
-                ]
+                ],
+                "tree": "Feral Combat"
               },
               {
                 "name": "Berserk",
@@ -8785,7 +8810,8 @@
                 "iconData": "data:image/webp;base64,UklGRuoDAABXRUJQVlA4IN4DAAAwEgCdASooACgAPjEWiEKiISEVVVQgAwSyAE6ZQj2v5DzBKc/bvwXt/5OOxDHl6nts15jugBvC3ozdLRPrOUnzV7W5RN73+V3JTLFuRZ87yYxjDPR9J/8z3CP1c/33AxsS9acis9/zjVf/MRjRD5eB2b0MMOG7NGd/6CAqWSJXQ1usum4NRb2xKTfoD1cuir+73evsYv5R9/PAAP7//hHjU79gb//tCO2cz5ZmL9Z6U9Fg3IKYgmm4/VPn2l6P+RUNTum99+dBoj33Bh+Zuf9099c4H0vX+Sx7muS49qoGCXzxTpHrxlN/KRzu9I8sWmxasA5z4Nkt2NUNsAz8qDX15PKp+J6AWG99dze7O8/UJxdQ1cZHzdx1XeedCKmdW+0Mzb5HSCTymzsFmQY+nkjaMlfIJB418MlQ0q64OB/tyFIt/hQGJ/Ovr5PUDbcozuUAZFfQjZEe4zzcTGUL35+f9Swe9EgM//adKCcIOd7DKY0/PeBueQFFoloH/PhfJ2Ef6ZqhiK7FIOzmNoYmRAu33esH+sS5/Ckk/9gSE503bLIGLYwi/NHN66oMNzzs2Dh9kkoj7kDes34FGG8ozcWEnh63r/RK+RYi+umSl4Z9jo2Z46bDPhC1yFnfOWXz82NMlTvONnmjjd1Mf08Ss48D6cSTF1w4T53f4LgdE2DHZrcUJ3C4X1fpkcC7hzpiPsqKjzuMEAdoghFicNwwBn1l02eejOvr1q7cb31uv5tPBdH56DBYrloI+CK5SUjcHW+WUIhucOl5+bKhMfG5lzjd5m+s9fANhidYTNCdMrsDoFmjaEk2yWHjeY3Tmj7vIUy2JiorJ0nB+7r8peJX2iNl7Uhwf+2pGi8PA2YpZ7cZiUJFWdoztCdj9gEvM7OKEyrCYSnjXc/unUHPMvL7LkWKtpZUxgYmm9ishrseFom92WNgMGQ9GwkluiODp/DosJw+y0Skfp/0lgj5m6U5yPv4xGGpFrsn/JCXpm+cUUP5BSZRd527/EdzMHziH9i+vr8j9s1Tq3TO+hfqj2qWQV6GQIVqeiEM2mA93obGuvCBW98EoGc2DKxdRYnfGNdgo2Wa6KM72wQ2z958N8b/AZMrOfk275d5z+azL1tl297pJlTKW3Vy9jcbyc4ayNNip+qmZPV7aLIVfI0Lf41wFyuTi1+FM14NJUXf49sooWOIFRpLVa+eJ2oz7+3ol1H/6AHC1ySlduOe0z8LEh+nuocu5XfkUNf3cnATcEtl9prevmTemc2qhHyGN19/CawOrLcRL4Lijxn9uKC3sGMwRcmQnF763AYlfP/Bt4QAAAA=",
                 "descriptions": [
                   "Your Ferocious Bite ability no longer converts extra Energy into damage, but still deals extra damage based on your excess Energy."
-                ]
+                ],
+                "tree": "Feral Combat"
               },
               {
                 "name": "Lacerate",
@@ -8793,7 +8819,8 @@
                 "iconData": "data:image/webp;base64,UklGRvIDAABXRUJQVlA4IOYDAACwEwCdASooACgAPjEWiEMiIQqtV1QQAYJQBOmUI/GkRWRrCxRIT+2d5270YbyN6AHS/T6zjv8+ez2Tre7ZorgGYFfU3/Jeob+V/4TkjqAH5r/5npy/7v3Ae3T59/5P+C+AL+Xf1H/X/b7yKv7bjNxw4Zkm57mYEN61hZDvYh8oyYYkEG9ZHTbpHt9YhsRVphkwReqmnJ854Z3YNp4VispyYCej67wAAP7/Lk779WL8y955Hal6fZPSc5UaL6a9/Xase9kYfeDG1IRw+t0oweDjlK2sjruSOcmDCGrpHh2YaPOi1Z/U/icU5c0uEfsI0yuPae2XtkdCckt82f+o/JQfcbW9m/9LZMk9W/2sZsjl8mHcBYjpbiCt/KjmLblUIR36sL5k0uhep1r8LqPy7HakG75wSKLTXltvX3EKe/rT0HemqMLaa5unyaUfHHL1ZEdGJx2eOxSd4JaQLBNqjx/xt5lb1SRgsHhVcQIq3jTFedmGL3Yl/31DdLAetzdnQ35k9/Ox1WW5ueZNRQr+b1JeSHrctfJ7zL4yv6CZi0z2KuXxwT0Iv29aNWzHLKHuii3sepJ/YNap3h7cLMtNPbX6Ybnf9LE5DY02s3icZlPIh3Zf9ar6UvQqtkBun+mzZTv8twXfls9xgp1vhYnvPnIMCxDwijsroDv5F0rZ7v+yvlft03hodbzaH4xo8b2RDPjobOfCCB7xueCPB8HZtnFENywlWcXJV3MLwGKhbELH+H10KDiXkdIcjA7T0bcDy6zAJozq8Nd37cBFhjB2hQ/KYzvgKKZVGdgjdFQvuGPCJLP3DY9vpQ/5qmtNJH1jgLp7o285QnZO8DnNhYylW3q6oQ/zMEsrpX2iq/W5EY/8RZ9p60JaqVF3awGa9Rm+9K2hz2CWjwVCWX52+QX1g1X2CurtfGuEGQKI78UpyunizrKXbqJqRJcQjyf2BOlBRD9ZJIU4Avrlrp/K+nrbqajJRBhjk7DobnJzmpkCOT1KLXBV3CLLTRLL+1i0qR/bWkVb96UNtK/v97A5p6rwMscoqYdzZ9pI3Xaz1I/fpCxf4RM1kOVSE4yL5vVDl7eGOH7G/EaMEI098LMIuzblNDhkNNgO9N/zrWBWUsEUPm/02DOkg9I3hvW49fF+wYZo2bPogvzrDcftzbwcIWM8zdbA4rv/5inGnv87dg+gRsrA0nYe3kgRm9d2DecTizPZ/EuUTvw8QwXquK7UapN0JuIj42/m1RnM1a5X6iLCIgd4JV7cAo1dIlRslj0gc9cfAngIT/E5k3b77fiva6ty8ydtUs9nm0O1r1c77lPzEPOze9Jgd0AAAA=",
                 "descriptions": [
                   "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
-                ]
+                ],
+                "tree": "Feral Combat"
               }
             ]
           },
@@ -8834,7 +8861,8 @@
                   "Reduces the cast time of your Healing Touch spell by 0.3 sec and increases all damage you deal by 3%.",
                   "Reduces the cast time of your Healing Touch spell by 0.4 sec and increases all damage you deal by 4%.",
                   "Reduces the cast time of your Healing Touch spell by 0.5 sec and increases all damage you deal by 5%."
-                ]
+                ],
+                "tree": "Restoration"
               },
               {
                 "name": "Subtlety",
