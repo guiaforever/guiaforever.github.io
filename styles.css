@@ -2548,7 +2548,5 @@ button.button,
 .rotation-skill img{display:block;width:48px;height:48px;object-fit:cover;border:1px solid #a88a60;border-radius:5px;background:#090511}
 .rotation-number{position:absolute;right:-6px;bottom:-7px;display:grid;place-items:center;min-width:20px;height:20px;padding:0 4px;border:1px solid #b99a61;border-radius:4px;background:#24162e;color:#ffe1a0;font-size:11px;font-weight:800;line-height:1}
 .rotation-arrow{color:#d7b66e;font-size:20px;font-weight:800;line-height:1}
-.rotation-skill::after{content:attr(data-tooltip);position:absolute;left:50%;bottom:calc(100% + 12px);z-index:20;display:block;width:240px;max-width:calc(100vw - 40px);padding:10px 12px;border:1px solid #a48b50;border-radius:8px;background:#100a18;color:#f0e8f4;box-shadow:0 12px 28px #000d;font-size:12px;font-weight:500;line-height:1.5;text-align:left;white-space:normal;opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,5px);transition:opacity .12s,transform .12s,visibility .12s}
-.rotation-skill:hover::after,.rotation-skill:focus-visible::after{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .rotation-note{margin:12px 0 0;padding-top:10px;border-top:1px solid #493354}
 @media(max-width:600px){.rotation-build{padding:13px 10px}.rotation-sequence{gap:7px}.rotation-skill{flex-basis:54px;width:54px;height:54px}.rotation-skill img{width:44px;height:44px}.rotation-arrow{font-size:17px}}
