@@ -571,7 +571,7 @@
           "start": 35,
           "end": 39,
           "tree": "Retribution",
-          "maxRank": 3,
+          "maxRank": 5,
           "startRank": 1,
           "iconName": "ability_paladin_enlightenedjudgements",
           "descriptions": [
@@ -619,7 +619,7 @@
           "start": 46,
           "end": 50,
           "tree": "Holy",
-          "maxRank": 3,
+          "maxRank": 5,
           "startRank": 1,
           "iconName": "ability_thunderbolt",
           "descriptions": [
@@ -710,7 +710,7 @@
           "start": 15,
           "end": 19,
           "tree": "Holy",
-          "maxRank": 3,
+          "maxRank": 5,
           "startRank": 1,
           "iconName": "ability_thunderbolt",
           "descriptions": [
@@ -4112,7 +4112,7 @@
     }
   },
   "catalog": {
-    "source": "Forever Talents community catalog, build 1.60.1.70425 (supplemented with user-provided route talents)",
+    "source": "Forever Talents catalog build 1.60.1.70425; route-specific new talents and rank updates cross-referenced with 60.tools client build 1.60.1.71346 and current patch notes.",
     "classes": {
       "warrior": {
         "name": "Warrior",
@@ -4462,6 +4462,14 @@
                 "descriptions": [
                   "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec."
                 ]
+              },
+              {
+                "name": "Reckless Swings",
+                "maxRank": 1,
+                "iconData": "data:image/webp;base64,UklGRiAEAABXRUJQVlA4IBQEAACQEgCdASooACgAPjEWiUOiIQjjABABgliAJ0yhHA3Rb0Iq42ZoiMJvbQc756APIA61X0Rulo+4D2jKxfxf+JfYnKK/gPyu80ndVbzNjz/Zb13zKv9L+UfOSzKP6l5/ueF6L9gX9Sf+GSICdSriOllDbUzvv/vpdMjNI/93G7eIPMub5mE9E/U8f5iK9e94g4/T7ald/Yf4gRC0HuawAP7/iorxj/uS5fESRn0IQymgk4inEzEY+53JAsB3SEMUvn8FYhn3bmC/LcFMUdCNAaeRoeTKT43uf9lvu2BlTXV1RF+8him67rhvGXOcz+IcPDVZsK0icM7FJKNJsl3wWATNVwSKAGa3t5SO7l0jz0mz0hqqW9vrdkWpWrdZ5yWwLF3Qs+zNoNZ/7KzsijgVJa+xWaoJN0dKhfxwfBhFdNxLNlE6UGHA9v4SrzlsJLxYzxXSQsTuXDhBfC57D+4S4p6OsUby+3eb3egTadb93fEM1mslcylUvXTHUnptrK0bmDi8JfMyenClFw1oaLYlD/8h7tnxHU/n4TzWNiop7DhEtp3nZ/HNTMRb4LNFOcAeuPexcEB/ewa0rGequhjR7AfiiBmLnGfBs+oA+/VjLA+vT+r+D1+7VmbGe7abnrOBD76XPy17UhJbLgG1jur36YrhfhNRzF1ozx3e0mLD4k8RsmG+mamIQeh6z2/7u/p/y5P3711tEom4j9qjHo5D94EasvdjHcKP7LASmUM0+Xo3976yHgCChtiAAtKPtYczF1amptdTEGCvtQ7x7WwCF3F+kyedsSDfkm0KH4wf5tcdwORtez7CR2EpCsetE0aG8l8vuHkZVVMXO1josqRpz+Nq1eqa2ZbQhjDMupScVIm7rO5TbunIx8pba/U9jO8bJKSKlqqPS+zQUpR/6mAqpCnlwE5ERX9ObRlK+FR4IT0cKFAdkstF+lGg7m8UnCrV0KLV9/d0zN+i6c40+BegEFWBH5CUozyMfwSP+JwTaoHJW+17K0DuST54Dkf18bf5o4OJUMJFFfclFKhakRxM9n7Z9s+1D4C4ZY20mbs9ESO5UKn3/d3lpNr62yJS+obiVkN7lVbNd9AVEJmmTJy5JOvvzH8PG9daGCP73j5SfOFB4tqDD/Im6F3OvHnOT2kF7398R0rElq9owMlCZm1XKomzEnw2w3YH+jAUWoPZ6Fb73nYS4/72aAv985l5dim13MAsqlMy0klsKZUB5ui3t5Derp4PgVNNc2KgNc3iY8WbpeQNB+r3r2HEz9Fzr/OETtZ08aj6LSstADy9990EU29CursAvXDL8H1tQxP22vPZnieP9s32sbYbJIsnlmqCR295Qz1m6uSUqoy3UdnwYdneSJwGbv7P7q4cCb/yepl22lOAAAA=",
+                "descriptions": [
+                  "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec."
+                ]
               }
             ]
           },
@@ -4699,7 +4707,7 @@
               },
               {
                 "name": "Improved Seals",
-                "maxRank": 3,
+                "maxRank": 5,
                 "iconName": "ability_thunderbolt",
                 "descriptions": [
                   "Increases the damage done by your Seals and Judgements by 5%.",
@@ -4817,6 +4825,14 @@
                 "iconName": "ability_paladin_judgementofthepure",
                 "descriptions": [
                   "Applies Light's Vigil to the target for 30 sec. Your next Holy Shock cast on them triggers no cooldown and causes enemy targets to suffer 175 to 189 Holy damage and refund 75% of Light's Vigil's Mana cost, or allied targets to heal their party for 326 to 344. You may only have one Light's Vigil active per party."
+                ]
+              },
+              {
+                "name": "Oath of Light",
+                "maxRank": 1,
+                "iconData": "data:image/webp;base64,UklGRnwEAABXRUJQVlA4IHAEAAAQFgCdASooACgAPjEUiEMiISEVWq4AIAMEtABOmUI8XkRVr++awiT6FBtwPMB0APOA6lr0FPLh9mGfF/A/m/7J+RGUJfF/k7+TOou/rGOf/wf5c/0/WQv8X6Sf13xT/CPPd/tftu+Mr/e8qfz7/0v8N8AX8l/pH+h/OTvGfsz7RH6kja0iEwIPmG6uF/F8B8ZFa60up2UO6PJB//FlbpQamgZJ/WTxg3o+UFvnukOt632op/iElLwdCAD+/2bqNuPg6MEGfjnX7Chcu4UAvKOVdhfjK+MnMzwDYLsK7awRwJ/DbpMuUDILgnYI5ZRdi21zZds14aP4yWpLvC6LqEjijDQtzXtYiznbJ/r/O84g7oDS3FxuRqAoC6cvPnXLtSwtvd3H+Ui3ptVuV3Ogc8bTHxcsF2hOOvzUa7Zfu0jiW2vbSSSOHB6ReXV2BexyGe+2OB/RX+Pes8CV1928v/fW6JNBvL7S1cvXqhV1KJCe93rUi3xMwE9RnzevC0759EKzyHsd/JfomL5PnTk9Ky9NWELZ/nyjq8dLixyudL8yRSgxjV+w0fwoGHZoE81tt3R7aJ6RMLkP1CFac+td9JttdhFxLvt5MKDR1EONB37xvBxHsf14v/QxritwE16oAZYOjAAvGKW9Qrbh4O7p9QmKwk9Uk6fdEbYJzQx6+F+9GQPPoRfSjYiD7+CsglaldDD4fMmoBFixaGP8VujD766AmUcv6FmYqOakziEx0xLywzZ5S8d7nbSkBGr/uz2tw52dSOo2L8e85IBifIa1MHTlcJraWplo42ItCfdDG2OtPoBMwyPXXWsf7U8FLtZdrN6yfBBUwL7zC3MiHBRt8wHxqdajrtMqwFkl123u+BGpAAMTHBNoLbbRHouOVKOKxMEjEaMwMFX3nPH5C80z0kzuCds+9PKaYimyZhj+X6sCyo/WU1iQSW7JGj0YUzovKzrqw20gIiHEmkMDBDh+cbOXrxCg6oKeu3TICE+0WUg3nOfWcIOMs0/XXfx/6V3saV2f8uwR5nIUYSBHXNi4Lhd89K3hc5htejU4noNkzQk44trYhcF7S3zX5ljtW9AP8ELx6HyzrBGOuhs8Lj/+fpNLxFEL5LVfoH+OpRjHJTdwU4M10R2LLfaxgoB49Egxvy25aj/q/+AL0z20dtUT7jdYAUnOzzymPk7utJwFCEnF3FFam68bss+a8Xv0NB181RvyH7z+mTA2HOpUFjLQ5teNhL+2u4pBidE7+ZfcYzuhJKulCKyAKNoH7M8ckdlTAFoJsCxufyJAtq1/6klUyy1e1t3i1OgpbZ+h8HhyuO9pf1IS6R7T7b01VzjuBSryF6+xYTLP+Gj/HrW25TR44d0BKfz0H2/RKRWaQJszymzzKyf+S6MXf5Abs7/c9Y9D3PqBuHofsw+SBi+6lt+Al2aJlVxfcdnC6fZ8P3LHV6JbH10GrC3yFvQvvV2wByzWjU765wdNy5wRY63N68DoOpLZsbpqHc0k+nfH0bAo30AAAA=",
+                "descriptions": [
+                  "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time."
                 ]
               }
             ]
@@ -5127,7 +5143,7 @@
               },
               {
                 "name": "Champion of the Light",
-                "maxRank": 3,
+                "maxRank": 5,
                 "iconName": "ability_paladin_enlightenedjudgements",
                 "descriptions": [
                   "Increases your spell damage by up to 10% of your Intellect.",
@@ -5150,6 +5166,23 @@
                 "iconName": "spell_holy_blessedresillience",
                 "descriptions": [
                   "Reduces the Mana cost of your Seal spells by 20%, and when you replace your Seal of Command, Seal of Righteousness, Seal of Fury, or Seal of Justice with a different Seal, you gain an Echo of that Seal. Your next melee attack applies the replaced Seal's effects, consuming the Echo."
+                ]
+              },
+              {
+                "name": "Turn Evil",
+                "maxRank": 2,
+                "iconData": "data:image/webp;base64,UklGRuYEAABXRUJQVlA4INoEAACQGQCdASooACgAPjEWikMiISEVWqysIAMEtABOmUJCYkRVf+q6wlIHlet1+qnbAeYDoY+gf/QP9V1kX7VexB5aXswfufXRvBvxY+B/YPbM+359p/JvRSf1z8oMtc+ef4beef4r1J/yj/O/lpzA3xD/EewB/IP6L/yP7h6x3+D/ffOt+Vf2r/h/3r4A/5N/Of9v/aP3p7zf7GezR+15fGAI5a02kWJeRaQfK1GZ+367Te2N9R/otuvEOpeUN2L8O7rEP2F5i8rGcZfjS6GelmflqjPRjLgA/v9m15PzjmqBAw1LjE88iN9QpY6aYcF1ItCEP7m+JhkJ4p/mMG6+YNQ2AvqXdZtbKOGJSCBU2TD+efP/5pni0zOIXlPcRR/D2NMhCe3an+g+/zeXpA0CsIfz4fmeqvsqfF2mvNzB6xO+fIFQf7zIfM0ezyfQ+a/BYJrgxacFKAOmwDKpIYrN9YRRl2tJ6/UHdLheFG+rD486oYJEOTUOQm1GkLwlEPqzSgbXEUe5DWOnMQVyheXV7IEUDxwu92VFCf+0AO1aIwHu2fdTP5QGUNpZMsumhCA9AlKZB167rXl5VdBH32ycQY8GgP4IF0xB8Yvbes6ZvcU4zWiIeQwjxOeMh+PJxQaKGizi7+Euw6XjNt5lEua7zktwuaXQDYKDW000bS5hlnkoDb6hkJzfXvqPB0NO9YD98rXh1pJeuih/CIiSbuVfhrwORlDVGsPKQm4BN6cPfADM3wMtk38zY6gDftWNSV37i5r39qOWcv8jMuwd0PPd29puih3AKTsaVO8WxkvZsGmMJuby57yt9rSuldp/xTI0YjMlVM+9aqF6Kh+fWMZmqO3W6DgP0PyccIPUcB0zPf6hqPDuWH22nDD8eTcXvZjQ0wD0c2y8Eq6nTbDSM80fmanloTp5xOjk2euFCxekz8WKbqN2uc9kpspfjh5CyRUrMaxZppOGaqyE9RGXKOsWpABX+Pf/SsC4azuEiBDy21+jTn+4H9ObZoI0k/16koJWLSOmtv/eA2yKlqiauYJwRnfyT1w/jk11Ar8u2v63YS1TYXJUlcKvzdar1BvLCEEhkhE+FEQaWJ5t2VexJUFjx/oXqcN3a5kl+Tked0uF5+nxSnORDtlwJj7L1/2CYF9XmnUNio/5Tc/ceHnDaqQBn/WG4W+PxLzo8fgIXfK7+KK5WTAxstu8e4u6ClRdduBoQzsjfznOt51W31hUT65kHf7YlNOkv+n12hOC+6auozCmE7euYn1e0Cwz8n1c61tj+dbGs/DRoHNwU0TkahzdTht1HYwu2TxjXPf/ralfyfWWhGr14bHzgWxJ/hx7BhOj6DWPTVpF+j80kA6i8lAmvG7WtrU+ToeHap4ogmM2PJNq5k2jMCy54n+aP6xmZVBrRja9yXL4f9dSnVn/+y97qxXPIWsjOaG9mMGWyf/sIMN1DhHv+frrigYC+y+9uk/M88CYOBH9Of7cx2KZ5q8YPPt9fsAex06NsKPE4QJuhaB/3JBwouCdUCFikwfxYrfx/1MFkUHsn+JrXWnXKa91QQKkGRMEFxK/mHvmKfxkr83g2dZJeHFmA9YzYz+eDlRbNWdnH7TX8X1NjWr8qZJ2agA0UepF/YJBIkqfMlaFb7LkQLYuHv/LUBjWgAA=",
+                "descriptions": [
+                  "Reduces the cast time of your Turn Undead spell by 0.5 sec, its cooldown by 5 sec, and allows it to affect Demons.",
+                  "Reduces the cast time of your Turn Undead spell by 1.0 sec, its cooldown by 10 sec, and allows it to affect Demons."
+                ]
+              },
+              {
+                "name": "Unsealed Wrath",
+                "maxRank": 1,
+                "iconData": "data:image/webp;base64,UklGRqQEAABXRUJQVlA4IJgEAAAwFQCdASooACgAPjEWiUMiISEVXVSsIAMEtgBOmUI5v9L/ED2BKc/bvwrtCJNeuzG16oNsj5gP2Q9V/0Abyhz5/srz5rkl8Ie0G2q9uP8znIf7FvrmQv9D3AHoX9R/Kd8mbwBo4P+F6bn0Z51vob/y/4D4Bf5h/Yf+Z/aeFZC8MdGRYzIi+bNpY7GcxX+hXLsjs5t6OoGTrxKTzohLI+NSY4CqnJLLec/b2GANp3c5CkXQAP7++lwV+91Q8yqKMiVmHx+FShsmNnsnuIQ/6vklEzgFcjAc5QkrRWR2S+rajSKcveYY8y4Xgg6deOGwFQbO4KCQv4/ZQ1g4PPgItj/vhrmqGecGGCfSVaiJWpKkCCbS/ytNBHO2w3c+vAdL1v80PVXXP3SqlZStfZuN9wCMDek7/g+cZoUoOb39n44aUd2dFlDaNjn69b+F/4XF/BktMlR//dnJMcuWoCjBPadDJCVcvDo2ZnWGquOy3nYsleRpFvuvIacC8W92KGFou91uZN2GEGPUee19xDhOZQcvb3fjJ2JPqIiXMg2zHqdUoZjZx9h5O4f9P+ZQImk9DRp1NMT/9oVklsbwXK6ZzeQ6qz4O/bv0M63/tQ+GO/mBFr2shDT5jefrwRPD/I1VS87n09m9DnvRkFhnFzbp39Csq+lsmqkN/189xeDX5VaAuUC0BqA02j8f8+nmDJviNLzH8Cj+HkvsMEtwOhXX+SDS1x8YldD8neWp/e01OBe52aXCbvnjqWctJUjyPtOL3DJFJQjzvn+Sj+92Ub5sInufX7ACIHvZAludDD9KnV9clUfzQi0FiaU9WMk9/iR4O2TaZ92/V64aHN/rXYFcjxGUpF+drW4uCTfUsJU0A/+8KHoVe4WAYcBWmGbJozyQCsI1V//KrwxePq6Q9PRJi/gvwm9LmxlodOb3wroMAWfwWxbtHMoJM68KeKN2dKK0h2t4FvuSp6lnYjDhJxmDg9p5OnzJ9ysrO4bnEg9ZQvSvvjAP42nZZ16EZAiNc3+zQdM8j8j9v2u27KW7jcM573WSB35l0lxG12rNIjvNMu25PP2T3vXY00JfMPAqCp35EQyuf4iQO1aVe7mUtM/7bG/NW6lE/9h3yidcI0pSIoBXWyxWXzFZ6lfjTtMwdc6XrquLQnbY+R61R4ZqMf6ckRvdJCDr/A/8ckfWOT62kvp/ZMiMHDWfWiag9QNlYI71y+HLNE7csVCvVX5FaJoEKFfI3lDPX7cjDGa5N1cbd/O/QfBoPUSja6T0EtbKKDQ1NEzl+2lwtoGpj95d4b8Wxz+P9z6aRN8It+YCJdtWI2pOBMrrhV+yr5NvWmLJepF3ffMdv3ceCZ8tO04Yv0Qd4jzuxPztSrjaFC0r0EDZV/JOMuY7fwVjX8iVX16ZgWtKuadxDjEjv/2j3VCIlbJ88d6D5DWDAGK9V+ufxTEHDkX0L7Ltgo1sg4ibT1GWJAZlJAm5+j/21TaYHyHK8l/EFSB8JOdhmzcmCZgRv/p/3/sCvx2rw/MXE1ii/BFAndpUnLKO5eS/g+fgqWfotiDA2qxv8TF2KNtqAAA=",
+                "descriptions": [
+                  "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack."
                 ]
               }
             ]
@@ -6014,6 +6047,37 @@
                 "descriptions": [
                   "Increases your Energy regeneration rate by 100% for 15 sec."
                 ]
+              },
+              {
+                "name": "Efficient Strikes",
+                "maxRank": 2,
+                "iconData": "data:image/webp;base64,UklGRuwDAABXRUJQVlA4IOADAABwEgCdASooACgAPjEWiEMiISEVWq1UIAMEtgBWGYAEWkCVN+27EuS/sonW7Z3zHdBP0AP2V60P0APLC/bD4Y/J0rE3Mj529ospJ+erudELdd+UlyGccPnrf6vmV+kP+p7g/8p/qv+8FzdeD53Lo/7oQBLfWUFbYcfCd3JslsCe8grcA2Z+oDC3f+j9LlPFfrBr7iqBIuqR4y2e1UAA/v8urVOD0WWneafsqNKEDzZFCQZSeuCgoTT9HRrm/7niLIv5rNcDrKz+ab21MqvD3K8YUC30DWhmc/55TxTvm8mSDei2jffpyo9+hf+SueIS9fYNL/VZZf3NPKTPx3i/SGUQkuXIi7ok//7tCGVKnyR9ENP9FH//DNjzWsVXtZlruIHfHk3t6l7vJha4Xy1eulS9CikybiUIsxyFONg6vbgxlQa87kY8weKZxzkFGcDYeBonYq7zh9+fv5BxXBnmcY1ZxmXdmJZRBbT92JDTTR/f/5fVuneD6iQtIWLgjw1jcjep/de0ttxca4T+Vy7C2/6pQBNnlhdB73IY68xb4WUWgtoinKT42XfXvhsQPpcZg7jnFsJZXy7CcQO047dGgw8ZtnzUMEg4VRQ9n/YQ34RvIWZGOk28ByQu9uMGtkV4HJ3YiMzl6/+FxOtpirRw+lzjhEG5wMb/0YF4FAZCBiivbo9v32jMJpgudi9nEB/BVwrE3xf1XgDDXb2pU1VMCOeBZ1WIIYPn+J0AnTAO7c9Hz3R/RL64Um0ixGi3va/P/gx21TC2D8JTeW5QFKtZo1a+gL9BTilsmx+JDcFV8v6nQDc0YXT846fHlKn8GnZxbY/54huZztIeFo4dol22RWxfYs3BHZHp3HyoCEJa4bjOEntze1Z6PbyUqTHb3fK0nlz8Z8RnkW3stf+45tiU6e+JsaetCUn2B5GFqavJpwjlt9retjrx3vN7/ln+QL9xHJEUE9fORhEuvPvqdFoVBd885dYRYR6m+zSSP4cLvAHiL/7pqouH3P4nT+Hp6olcjvvOz+KNweyO1fcxNAgYZBBrQHVP1b7VSo9+o+rB064ooyVnLWKS3eI1GR9xBzmW9NcLwPpZBa4o+nSH4yw1u+PcP+W14XEIb6N+rAnz05laGFMCanrSj/87cqkM1oVxWMFE5fc2Iy2h00oPSlR7gpIqieDp86g0J/zvm2FpdfLEpI9ApUeyX1GPznJo0Hz/b0bwjTGFc7EjkI3xxEwtUACHrwn6Htl6OxX7sd3btIJP8ogcuOU8vbv/TPbih4/hliXsVcVzW5Ycd/kigXjSxIzGXQ5jtVcNbVHZOSw8c6QAAA==",
+                "descriptions": [
+                  "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3.",
+                  "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5."
+                ]
+              },
+              {
+                "name": "Coup de Grace",
+                "maxRank": 3,
+                "iconData": "data:image/webp;base64,UklGRhYEAABXRUJQVlA4IAoEAAAQFACdASooACgAPjEUiUMiISEVWq4AIAMEtABOmWEczkRVN/DbwEbatn6n9s7uIPOA6jz0AOlb/cr0gKxryM+NPaTOH/Yb7J+Teim/w2PA/wn5YcLfzF/8xrgH8c/rn/I+yv4mv9LzB/PnsCfyP+p/7XgXf23G9yxT2yDi6Q52GntDViMkkra8jikDRStj+VslxzYrcB7o+uZlsyZn4SCocLGnSuj2W/KkAP7/ZbCsk//q5Y0XRj0TRhN9c9+Mt/vve/oF1d2d+S3/nQ4pXX2kD5KwY/mxTOeuC0cQWfc/wP6PItfSjVMO4g83RxKqHapaq9CYsCue/QaotjRPf3y1p5LZHnv5h+jhjDn/jFigvv1pMOwgaH0Jx4b+TeaRAzJoYhRbscK9Fevv4OtYBap3A7AiapVhTnGOyEvvGCB4jH+DkFrwyIs99Gq80TBTo7h6b7RH9K/M5dMOGi1mIoVlB+eV3LiuaZzojaUnnNlS+/DB33CahBxoEY32Px/4/VcRX6Tju/7Hr/2un4H9h/P/y89+xab1AKPyVNvS7lcP+p1jam2amPggbWO/p8bFsapF0iwoybBX63sWHNPf0v3dXuF4dNVi52V9BtBrLh7ryoszr/yr/P6ItBFRPof7+wpQzdMsEl/W9rSPTM11DYM8ckf+5tCu5+83FlF8L7c6S0huGEQ49/V7f2DD2Rl/ZN+QQtsdLcGRCGp/26g/hlP/mZcLcO4ZmEk+n3O5McRn1W2NH/SCbTUUS5awMVHrN38sTH48pXrzajyp5vYhIHWAt/SIYhbhVuxEdmScZzE42Y0KUNckbD2RjggiYeA6+9x9fzE1wdXsH+CoaFENjPJMPyE0aqPnX3tanTSwDQN3jaFLdLB3QdIW0G+ncqQOVwF3qnBPzHDm4J/5D4pmrRlsvJ//Gp6Wbyy17zo4ck77P2ns/X/mPCiewfeohQ/uv/mogBkzJbN2JGQ1GTL8QlH28GPrrDpFywZwMyaErUieHdrI572TAbAm+0yY8wqR9+6E/6jerQpWvxpS2R2p5KTgZcac6ftL+NJLs3j3/mzQRuX+OZV9ZDcwHeQuRT/+jaK94STHqwgjsue3hlilf82i9lg1aGwr3Jp9KhmLnqhF4UXDWkL+2NVxOPlVWPhBvrvio/Dnr42lRZZAVGW4HeKrvYLK1DpUr/0FhdnAnkq/6PtT8cgKAHuIpfxcuOfyHzmRnx1s97GEIO3V64VdrQ3Se8GtTUuxr3a0v0r9E/6JrtHHQ8mH//v8MCRWakvQH/htJdl836gq47Xe/bgMe5kfOCITxG/1/xS7pU3oMoiEWH/0pLsJZeEAtRylwGzyhIjl5Y3Ip5y+R0/KE+YIeWX1hFIh3HAqM2/gAA==",
+                "descriptions": [
+                  "Increases the damage done by your Eviscerate ability by 7%, and the damage and storage rate of your Death Mark ability by 7%.",
+                  "Increases the damage done by your Eviscerate ability by 13%, and the damage and storage rate of your Death Mark ability by 13%.",
+                  "Increases the damage done by your Eviscerate ability by 20%, and the damage and storage rate of your Death Mark ability by 20%."
+                ]
+              },
+              {
+                "name": "Flash of Steel",
+                "maxRank": 5,
+                "iconData": "data:image/webp;base64,UklGRqIDAABXRUJQVlA4IJYDAAAwEQCdASooACgAPjEWiUOiISEVWqysIAMEsYBWGVoBZJ6cvfdwI9uTdwECgaEvcPx5yhz238odFF/g/yUyZ/+o0iD/Scb6YM/zvLp9Ff8P3BP5R/U/936zPsk9GZZkExEBUF3brm+ECCxGKgoAHeyONS2CsiVz9NEqIlTRWPEVnSOOXHvJbZpb/vbFxNjZsvZRAAD+/+cLSs0/yTT95nuQbuQ9aZruXOPguDkepPwl1l//aD75r7XfSnZ/8dY48+aXp6wIhyIUwATOudNqnU+h4cU30t2OPNzY+teCB7gMHH8daXnJH+UAhFmM6QsRTYxcE05NRrSKLZvuLACkgisHTL3APQUb/awwEAIn7wPfz7Jn8xGTzgvPmrHZ5uCTWP6YlovQISNRslU7e0Md4OXDxF3Gt4RyNvUni+j4fu7jv978d4ZudgZX5caXF9/3n9u2H0tUWoUixXtzONeATmsorBZrTY3K+lLBYv/vwVqQPLUXHpA9RDzQgFXv6cqrvKhdZ/Bu/yrdwPieJV4rVi8tvLjR0Mml07SV+0ue3QChUGcg5eKL5X9L/+/hdtyJVJxK+Qv2JOM8oBy5DKkT5EApu2d2IssB6A8AIoRYRnP/r+NgzRzl//KgtzBI1LgAKGz+/778UyPfhK/duhT0AdweLX2q8K5jUsE67DKDb3mAnbvSf5yL0lpwFSvzBimGxUO49tfeYfMx4j+rWpLaUIqT7clYHO0Wk4x+HEF+XkqoY2WZYOLmWBv4Gb1PuPEfoe/dP1dym+enBI6QAsXQxpFPxV39aa54IiTA1jIbBLybN/UlVsxZiuoQlZn9huXl8lXMtcC++sF4x/3cnm2Y0p51JzZPahbzR7+CwqFMhWRDipluWMsHzz7ftUNi5d4G9NA9UrfgDmNwIvRV6uzJn2T1M3WRPWvT18dGVWm/7yNKKcj8sATnw7r/ch/chFIcZNFPhHCsQ2RLx3rVHK7OixLGwjjHnkFwP6Q350EBw5fCaNkB6xkJoP5mPucFDx53hVY25IW4zFrdAJgdvebyg8qt2+o48MSSUyVo1m2BPFAWCji/mskkQuphSC4tXIiDOaCCPNzMviRUXAAvMLbcBTLo5XDvSiMd0/dDQeAIow3jHUM0ev+TtYWD35wO11lSdLtLTMyWuOSii5HrNHDyDkOdg+/9//cSUqy+1LSyy3gDckQnhm7qnoVZAZ1Dgv3X7Cp8wGIAAAA=",
+                "descriptions": [
+                  "Increases the Energy generated by your Shank ability by 3 and reduces its cooldown by 0.4 sec.",
+                  "Increases the Energy generated by your Shank ability by 6 and reduces its cooldown by 0.8 sec.",
+                  "Increases the Energy generated by your Shank ability by 9 and reduces its cooldown by 1.2 sec.",
+                  "Increases the Energy generated by your Shank ability by 12 and reduces its cooldown by 1.6 sec.",
+                  "Increases the Energy generated by your Shank ability by 15 and reduces its cooldown by 2.0 sec."
+                ]
               }
             ]
           },
@@ -6557,6 +6621,14 @@
                 "iconName": "spell_holy_prayerofmendingtga",
                 "descriptions": [
                   "Places a spell on the target that heals them for [(172 + (Healing * 0.42899999)) * (1 * 1)] the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster."
+                ]
+              },
+              {
+                "name": "Holy Binding",
+                "maxRank": 1,
+                "iconData": "data:image/webp;base64,UklGRrwDAABXRUJQVlA4ILADAAAwEACdASooACgAPjEWiUOiISETnAUkIAMEswBOmUI/3kCWdq+RRIRe2g53TThvQA6WifR8jPnzJixtzWfyWc3/xm+9ZV4m9MTMq8h/0R7Bv6wkb8N64s2ObR5Pz2X0gjwR3r0sWdgA2vcn6fU62WL+z97YfTAvIPcezbXNC01yuTPWkkB6PU+hqcAA/v+KQcr3oLrF7tlHPsQfXa+f28W3sBFBeOktgQxJa3LZosYH8p3RoW+6hogZSrc3eY/rg/V0cYB/3z/+FOveTcppZWeeMfktmQ/pv7Y4xTSB/XBItaUQtz/lBxf9H0vuAsaveiAKgdcMfaSfA9cU1PFCblFxjY62PpU4eOGdL9bf0b/sIfTzcIdxPh+7uOGt5l1lnlQZyFxomkuosOVfJT0LSPnmZEjFQvobW0RtI1wIPR/8GAjsHo8gZijEJaKlCGpufxN7Y6sITs1CSnySftOuHRqI+16ARjk4komtVCxCofRMKeV3TtaAdyW7qJ7zoBwUPunidM/j2fjP8DwmUkC6ttu6yFQurevCcsO7znpMs3xZKltAA3JEhgv4T78ZViwHfhtVI7D4R8ZysyFvsZ7wu3lxD/MZ2Ashxg5sDFfRAHiFtL4YF3chLTtT+i/003S2fOq+t2wXSJb4yI8MD3cVWv/USIrDtGNdiRPIWqmUjNqkyfxUpcesmp5nk7FeHaJ+edeTfRzOuALDlPx8/tS+noz3Hv8zfIxyM/WbR+KMeJnFeVwx3cLgeie7ineHGbRCfL+fZ3LEtES76i3w7GNw1w/jvbw/GwSx3aWIUE0EoS6T/jfctOTEQOzv4ush9inIXgwY6WYllT+oe9oSB1S6bVr5i4Ou6k0Cu8BpNGxe+0HI1N1UZlkYfkxDW/5GxWstNCQ78Kk8hYH1MDetecX5u1arNfZ/ltX2Gg5RXnEK2nehAelyz8/3lax4wzggCSlkBoZiZK71rw+B+MTQc87bVuZfKwC+px/mdxoO5cGKjSyW7qcqf7Vnqz9CL8RnWr8Pl0+KzT3XNV6qeiaMZfML8CJ0JvTKpAVQ7PFm/6f8f9PhSV4/fn9Nx9aynph7NRppzncOrt6sCy5+zbBXhp0r9z3lRNuzAoNJwY/p4uSh7Au/Ju/8Yv/8OXPBlGmh9sYCIkYOliROjUWnwXJkSIJ+frtp0NM+krbuf1pKPchQGQ5IT6yh1MaGYuX0FC6Vj5SlCJGnMJSVk1EShCn8k0ZD9j+wIrINNzTco7HnF3BeIAAAAA==",
+                "descriptions": [
+                  "Each time you heal a target other than yourself with Flash Heal, you are healed for 50% as much. This healing generates no threat."
                 ]
               }
             ]
@@ -7802,6 +7874,16 @@
                 "descriptions": [
                   "Instantly shields you, absorbing 448 damage. Lasts 1 min. While the shield holds, your spellcasts will not be interrupted or delayed from taking damage."
                 ]
+              },
+              {
+                "name": "Precision",
+                "maxRank": 3,
+                "iconData": "data:image/webp;base64,UklGRmACAABXRUJQVlA4IFQCAABwDQCdASooACgAPjEYiUMiIaETnAW0IAMEtQBWGeW9JQ3HO8A/oA2yfmA/Wb9K/em6GbqKPQA8tb2gPKOo9dSpPEM3Kdn3Magwhn/bvek/JQNHsLlzIU3GRtqKICgEEqrKOSkRTZwzRUVOdfwLhUE4pehPQAD+/vyX/fjzZeS7dwQESFry8B5Mhcr5rDWkCQtNvUAJ12/1ZbwS3ZOSlluf/PHBhv4o10hIkPT365LUk9xyqs6iEYqAZUfsv56UBopuFoUWdNhcZzND1MaTEOfIJzeb3X3VQQWivUzHIWNIbkhrW2dmmFWBXqnwsNIL7fwOnT2OK5jSzo2H+pOqHr4sGcqdzn59O9hUj6hazN+V+zfm1XfzjFIQLjku/XQ/g9KPaYAs1hS1bwru5X4d5MgJnAkshRO/53Z2XqoaVD8mLb8aJcSG+EGxoJ7eYQbwUCYRcZlsG6A9RlTbolm4eSNervJEEZG9+HsmNHKnmkbvJ6M3bQ7mmEAOTPNC46/5GONGb3Yb8/RXVEbO59z6u0WkJdELAsO195qTlTAKR96WgOp1VuJC2SWLcVgfTCshpaCNZV/xtUG/y1vnuB27tPAQyjroZ3HhXACLFFvbNb3K3zHeGSHQ0gnfNIjWJxg2xYtsKXPZ+cBP6exKHOl9TxnVdZgTe8v9JFC/voxev4Dfd94WsvkxUYCDW8Nd+iIDNeV0PKg6bBEt7uyknH6iVhwvJ3M63LVGaZIKgJd8K8gVdgZyBRBdmGbm59oLVrTypSqpfeXBHhm8+GcrhfXx6TcsEAAAAA==",
+                "descriptions": [
+                  "Improves your chance to hit with all spells by 2%.",
+                  "Improves your chance to hit with all spells by 4%.",
+                  "Improves your chance to hit with all spells by 6%."
+                ]
               }
             ]
           }
@@ -8695,6 +8777,22 @@
                 "iconName": "ability_druid_berserk",
                 "descriptions": [
                   "Requires Cat Form, Bear Form, Dire Bear Form\nCauses your Primal Bite ability to strike up to 3 targets, removes its cooldown, and increases the critical strike chance of your Combo Point-generating abilities by 100%. Clears and grants immunity to Fear effects for the duration. Lasts 15 sec."
+                ]
+              },
+              {
+                "name": "Predatory Discipline",
+                "maxRank": 1,
+                "iconData": "data:image/webp;base64,UklGRuoDAABXRUJQVlA4IN4DAAAwEgCdASooACgAPjEWiEKiISEVVVQgAwSyAE6ZQj2v5DzBKc/bvwXt/5OOxDHl6nts15jugBvC3ozdLRPrOUnzV7W5RN73+V3JTLFuRZ87yYxjDPR9J/8z3CP1c/33AxsS9acis9/zjVf/MRjRD5eB2b0MMOG7NGd/6CAqWSJXQ1usum4NRb2xKTfoD1cuir+73evsYv5R9/PAAP7//hHjU79gb//tCO2cz5ZmL9Z6U9Fg3IKYgmm4/VPn2l6P+RUNTum99+dBoj33Bh+Zuf9099c4H0vX+Sx7muS49qoGCXzxTpHrxlN/KRzu9I8sWmxasA5z4Nkt2NUNsAz8qDX15PKp+J6AWG99dze7O8/UJxdQ1cZHzdx1XeedCKmdW+0Mzb5HSCTymzsFmQY+nkjaMlfIJB418MlQ0q64OB/tyFIt/hQGJ/Ovr5PUDbcozuUAZFfQjZEe4zzcTGUL35+f9Swe9EgM//adKCcIOd7DKY0/PeBueQFFoloH/PhfJ2Ef6ZqhiK7FIOzmNoYmRAu33esH+sS5/Ckk/9gSE503bLIGLYwi/NHN66oMNzzs2Dh9kkoj7kDes34FGG8ozcWEnh63r/RK+RYi+umSl4Z9jo2Z46bDPhC1yFnfOWXz82NMlTvONnmjjd1Mf08Ss48D6cSTF1w4T53f4LgdE2DHZrcUJ3C4X1fpkcC7hzpiPsqKjzuMEAdoghFicNwwBn1l02eejOvr1q7cb31uv5tPBdH56DBYrloI+CK5SUjcHW+WUIhucOl5+bKhMfG5lzjd5m+s9fANhidYTNCdMrsDoFmjaEk2yWHjeY3Tmj7vIUy2JiorJ0nB+7r8peJX2iNl7Uhwf+2pGi8PA2YpZ7cZiUJFWdoztCdj9gEvM7OKEyrCYSnjXc/unUHPMvL7LkWKtpZUxgYmm9ishrseFom92WNgMGQ9GwkluiODp/DosJw+y0Skfp/0lgj5m6U5yPv4xGGpFrsn/JCXpm+cUUP5BSZRd527/EdzMHziH9i+vr8j9s1Tq3TO+hfqj2qWQV6GQIVqeiEM2mA93obGuvCBW98EoGc2DKxdRYnfGNdgo2Wa6KM72wQ2z958N8b/AZMrOfk275d5z+azL1tl297pJlTKW3Vy9jcbyc4ayNNip+qmZPV7aLIVfI0Lf41wFyuTi1+FM14NJUXf49sooWOIFRpLVa+eJ2oz7+3ol1H/6AHC1ySlduOe0z8LEh+nuocu5XfkUNf3cnATcEtl9prevmTemc2qhHyGN19/CawOrLcRL4Lijxn9uKC3sGMwRcmQnF763AYlfP/Bt4QAAAA=",
+                "descriptions": [
+                  "Your Ferocious Bite ability no longer converts extra Energy into damage, but still deals extra damage based on your excess Energy."
+                ]
+              },
+              {
+                "name": "Lacerate",
+                "maxRank": 1,
+                "iconData": "data:image/webp;base64,UklGRvIDAABXRUJQVlA4IOYDAACwEwCdASooACgAPjEWiEMiIQqtV1QQAYJQBOmUI/GkRWRrCxRIT+2d5270YbyN6AHS/T6zjv8+ez2Tre7ZorgGYFfU3/Jeob+V/4TkjqAH5r/5npy/7v3Ae3T59/5P+C+AL+Xf1H/X/b7yKv7bjNxw4Zkm57mYEN61hZDvYh8oyYYkEG9ZHTbpHt9YhsRVphkwReqmnJ854Z3YNp4VispyYCej67wAAP7/Lk779WL8y955Hal6fZPSc5UaL6a9/Xase9kYfeDG1IRw+t0oweDjlK2sjruSOcmDCGrpHh2YaPOi1Z/U/icU5c0uEfsI0yuPae2XtkdCckt82f+o/JQfcbW9m/9LZMk9W/2sZsjl8mHcBYjpbiCt/KjmLblUIR36sL5k0uhep1r8LqPy7HakG75wSKLTXltvX3EKe/rT0HemqMLaa5unyaUfHHL1ZEdGJx2eOxSd4JaQLBNqjx/xt5lb1SRgsHhVcQIq3jTFedmGL3Yl/31DdLAetzdnQ35k9/Ox1WW5ueZNRQr+b1JeSHrctfJ7zL4yv6CZi0z2KuXxwT0Iv29aNWzHLKHuii3sepJ/YNap3h7cLMtNPbX6Ybnf9LE5DY02s3icZlPIh3Zf9ar6UvQqtkBun+mzZTv8twXfls9xgp1vhYnvPnIMCxDwijsroDv5F0rZ7v+yvlft03hodbzaH4xo8b2RDPjobOfCCB7xueCPB8HZtnFENywlWcXJV3MLwGKhbELH+H10KDiXkdIcjA7T0bcDy6zAJozq8Nd37cBFhjB2hQ/KYzvgKKZVGdgjdFQvuGPCJLP3DY9vpQ/5qmtNJH1jgLp7o285QnZO8DnNhYylW3q6oQ/zMEsrpX2iq/W5EY/8RZ9p60JaqVF3awGa9Rm+9K2hz2CWjwVCWX52+QX1g1X2CurtfGuEGQKI78UpyunizrKXbqJqRJcQjyf2BOlBRD9ZJIU4Avrlrp/K+nrbqajJRBhjk7DobnJzmpkCOT1KLXBV3CLLTRLL+1i0qR/bWkVb96UNtK/v97A5p6rwMscoqYdzZ9pI3Xaz1I/fpCxf4RM1kOVSE4yL5vVDl7eGOH7G/EaMEI098LMIuzblNDhkNNgO9N/zrWBWUsEUPm/02DOkg9I3hvW49fF+wYZo2bPogvzrDcftzbwcIWM8zdbA4rv/5inGnv87dg+gRsrA0nYe3kgRm9d2DecTizPZ/EuUTvw8QwXquK7UapN0JuIj42/m1RnM1a5X6iLCIgd4JV7cAo1dIlRslj0gc9cfAngIT/E5k3b77fiva6ty8ydtUs9nm0O1r1c77lPzEPOze9Jgd0AAAA=",
+                "descriptions": [
+                  "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
                 ]
               }
             ]
