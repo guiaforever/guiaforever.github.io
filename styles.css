@@ -2550,3 +2550,6 @@ button.button,
 .rotation-arrow{color:#d7b66e;font-size:20px;font-weight:800;line-height:1}
 .rotation-note{margin:12px 0 0;padding-top:10px;border-top:1px solid #493354}
 @media(max-width:600px){.rotation-build{padding:13px 10px}.rotation-sequence{gap:7px}.rotation-skill{flex-basis:54px;width:54px;height:54px}.rotation-skill img{width:44px;height:44px}.rotation-arrow{font-size:17px}}
+
+/* Evita cualquier pseudo-tooltip residual en los iconos de rotación; se conserva el tooltip nativo de ForeverDB. */
+.rotation-skill::before,.rotation-skill::after{content:none!important;display:none!important}
