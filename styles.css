@@ -2508,3 +2508,14 @@ button.button,
   box-shadow:0 4px 12px #0005 !important;
   box-sizing:border-box !important;
 }
+
+
+/* Enemigos peligrosos: las tarjetas nuevas sin retrato ocupan todo el ancho de texto. */
+.article .enemy-level-group .two-column > .info-card.enemy-card:not(:has(> .enemy-portrait)) {
+  grid-template-columns:minmax(0,1fr) !important;
+}
+.article .enemy-level-group .two-column > .info-card.enemy-card:not(:has(> .enemy-portrait)) > strong,
+.article .enemy-level-group .two-column > .info-card.enemy-card:not(:has(> .enemy-portrait)) > small,
+.article .enemy-level-group .two-column > .info-card.enemy-card:not(:has(> .enemy-portrait)) > .text-link {
+  grid-column:1 !important;
+}
