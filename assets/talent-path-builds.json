@@ -654,7 +654,7 @@
           "name": "Divine Intellect",
           "start": 53,
           "end": 57,
-          "tree": "Holy",
+          "tree": "Protection",
           "maxRank": 5,
           "startRank": 1,
           "iconName": "spell_nature_sleep",
@@ -746,7 +746,7 @@
           "name": "Holy Conduit",
           "start": 22,
           "end": 23,
-          "tree": "Retribution",
+          "tree": "Holy",
           "maxRank": 2,
           "startRank": 1,
           "iconName": "spell_holy_devineaegis",
@@ -1008,7 +1008,7 @@
           "name": "Unyielding Faith",
           "start": 56,
           "end": 57,
-          "tree": "Holy",
+          "tree": "Retribution",
           "maxRank": 2,
           "startRank": 1,
           "iconName": "spell_holy_unyieldingfaith",
@@ -4680,7 +4680,8 @@
                   "Increases your Strength by 6%.",
                   "Increases your Strength by 8%.",
                   "Increases your Strength by 10%."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Divine Intellect",
@@ -4692,7 +4693,8 @@
                   "Increases your total Intellect by 6%.",
                   "Increases your total Intellect by 8%.",
                   "Increases your total Intellect by 10%."
-                ]
+                ],
+                "tree": "Protection"
               },
               {
                 "name": "Healing Light",
@@ -4733,7 +4735,8 @@
                 "descriptions": [
                   "Reduces the duration of Fear and Disorient effects on you by 15%.",
                   "Reduces the duration of Fear and Disorient effects on you by 30%."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Voice of Truth",
@@ -4751,7 +4754,8 @@
                   "Allows 10% of your Mana regeneration to continue while casting.",
                   "Allows 20% of your Mana regeneration to continue while casting.",
                   "Allows 30% of your Mana regeneration to continue while casting."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Purifying Power",
@@ -4760,7 +4764,8 @@
                 "descriptions": [
                   "Reduces the mana cost of your Cleanse and Purify spells by 10% and reduces the cooldown of your Exorcism and Holy Wrath spells by 17%.",
                   "Reduces the mana cost of your Cleanse and Purify spells by 20% and reduces the cooldown of your Exorcism and Holy Wrath spells by 33%."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Infusion of Light",
@@ -4789,7 +4794,8 @@
                 "iconName": "spell_holy_heal",
                 "descriptions": [
                   "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Divine Precision",
@@ -4799,7 +4805,8 @@
                   "Improves your chance to hit with Holy spells by 6%.",
                   "Improves your chance to hit with Holy spells by 12%.",
                   "Improves your chance to hit with Holy spells by 18%."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Holy Shock",
@@ -4807,7 +4814,8 @@
                 "iconName": "spell_holy_searinglight",
                 "descriptions": [
                   "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Consecrated Ground",
@@ -4816,7 +4824,8 @@
                 "descriptions": [
                   "Gives your Holy spells 5% increased damage against the first 4 enemies that enter your Consecration.",
                   "Gives your Holy spells 10% increased damage against the first 4 enemies that enter your Consecration."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Holy Power",
@@ -4844,7 +4853,8 @@
                 "iconData": "data:image/webp;base64,UklGRnwEAABXRUJQVlA4IHAEAAAQFgCdASooACgAPjEUiEMiISEVWq4AIAMEtABOmUI8XkRVr++awiT6FBtwPMB0APOA6lr0FPLh9mGfF/A/m/7J+RGUJfF/k7+TOou/rGOf/wf5c/0/WQv8X6Sf13xT/CPPd/tftu+Mr/e8qfz7/0v8N8AX8l/pH+h/OTvGfsz7RH6kja0iEwIPmG6uF/F8B8ZFa60up2UO6PJB//FlbpQamgZJ/WTxg3o+UFvnukOt632op/iElLwdCAD+/2bqNuPg6MEGfjnX7Chcu4UAvKOVdhfjK+MnMzwDYLsK7awRwJ/DbpMuUDILgnYI5ZRdi21zZds14aP4yWpLvC6LqEjijDQtzXtYiznbJ/r/O84g7oDS3FxuRqAoC6cvPnXLtSwtvd3H+Ui3ptVuV3Ogc8bTHxcsF2hOOvzUa7Zfu0jiW2vbSSSOHB6ReXV2BexyGe+2OB/RX+Pes8CV1928v/fW6JNBvL7S1cvXqhV1KJCe93rUi3xMwE9RnzevC0759EKzyHsd/JfomL5PnTk9Ky9NWELZ/nyjq8dLixyudL8yRSgxjV+w0fwoGHZoE81tt3R7aJ6RMLkP1CFac+td9JttdhFxLvt5MKDR1EONB37xvBxHsf14v/QxritwE16oAZYOjAAvGKW9Qrbh4O7p9QmKwk9Uk6fdEbYJzQx6+F+9GQPPoRfSjYiD7+CsglaldDD4fMmoBFixaGP8VujD766AmUcv6FmYqOakziEx0xLywzZ5S8d7nbSkBGr/uz2tw52dSOo2L8e85IBifIa1MHTlcJraWplo42ItCfdDG2OtPoBMwyPXXWsf7U8FLtZdrN6yfBBUwL7zC3MiHBRt8wHxqdajrtMqwFkl123u+BGpAAMTHBNoLbbRHouOVKOKxMEjEaMwMFX3nPH5C80z0kzuCds+9PKaYimyZhj+X6sCyo/WU1iQSW7JGj0YUzovKzrqw20gIiHEmkMDBDh+cbOXrxCg6oKeu3TICE+0WUg3nOfWcIOMs0/XXfx/6V3saV2f8uwR5nIUYSBHXNi4Lhd89K3hc5htejU4noNkzQk44trYhcF7S3zX5ljtW9AP8ELx6HyzrBGOuhs8Lj/+fpNLxFEL5LVfoH+OpRjHJTdwU4M10R2LLfaxgoB49Egxvy25aj/q/+AL0z20dtUT7jdYAUnOzzymPk7utJwFCEnF3FFam68bss+a8Xv0NB181RvyH7z+mTA2HOpUFjLQ5teNhL+2u4pBidE7+ZfcYzuhJKulCKyAKNoH7M8ckdlTAFoJsCxufyJAtq1/6klUyy1e1t3i1OgpbZ+h8HhyuO9pf1IS6R7T7b01VzjuBSryF6+xYTLP+Gj/HrW25TR44d0BKfz0H2/RKRWaQJszymzzKyf+S6MXf5Abs7/c9Y9D3PqBuHofsw+SBi+6lt+Al2aJlVxfcdnC6fZ8P3LHV6JbH10GrC3yFvQvvV2wByzWjU765wdNy5wRY63N68DoOpLZsbpqHc0k+nfH0bAo30AAAA=",
                 "descriptions": [
                   "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time."
-                ]
+                ],
+                "tree": "Holy"
               }
             ]
           },
@@ -5038,7 +5048,8 @@
                   "Reduces the Mana cost of all instant cast spells and abilities by 6%.",
                   "Reduces the Mana cost of all instant cast spells and abilities by 8%.",
                   "Reduces the Mana cost of all instant cast spells and abilities by 10%."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Improved Judgement",
@@ -5047,7 +5058,8 @@
                 "descriptions": [
                   "Decreases the cooldown of your Judgement ability by 1 sec.",
                   "Decreases the cooldown of your Judgement ability by 2 sec."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Holy Conduit",
@@ -5056,7 +5068,8 @@
                 "descriptions": [
                   "Reduces the mana cost of your Consecration, Holy Wrath, Exorcism, and Hammer of Wrath spells by 20%.",
                   "Reduces the mana cost of your Consecration, Holy Wrath, Exorcism, and Hammer of Wrath spells by 40%."
-                ]
+                ],
+                "tree": "Holy"
               },
               {
                 "name": "Conviction",
@@ -5068,7 +5081,8 @@
                   "Improves your chance to get a critical strike with melee attacks by 3%.",
                   "Improves your chance to get a critical strike with melee attacks by 4%.",
                   "Improves your chance to get a critical strike with melee attacks by 5%."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Vindication",
@@ -5088,7 +5102,8 @@
                   "Gives your Judgement ability a 33% chance to return 20% of the Mana cost of the judged seal.",
                   "Gives your Judgement ability a 66% chance to return 40% of the Mana cost of the judged seal.",
                   "Gives your Judgement ability a 100% chance to return 60% of the Mana cost of the judged seal."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Seal of Command",
@@ -5096,7 +5111,8 @@
                 "iconName": "ability_warrior_innerrage",
                 "descriptions": [
                   "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage. Only one Seal can be active on the Paladin at any one time. Lasts 30 sec.\n\nUnleashing this Seal's energy will judge an enemy, instantly causing 69 to 73 Holy damage, 138 to 146 if the target is stunned or incapacitated."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Pursuit of Justice",
@@ -5105,7 +5121,8 @@
                 "descriptions": [
                   "Increases movement speed and mounted movement speed by 8%. This does not stack with other movement speed increasing effects.",
                   "Increases movement speed and mounted movement speed by 15%. This does not stack with other movement speed increasing effects."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Eye for an Eye",
@@ -5122,7 +5139,8 @@
                 "iconName": "inv_sword_08",
                 "descriptions": [
                   "Increases the damage of your Holy Strike ability by 20% and causes it to refresh all Judgement effects on the target."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Two-Handed Weapon Specialization",
@@ -5132,7 +5150,8 @@
                   "Increases the damage you deal with two-handed melee weapons by 2%.",
                   "Increases the damage you deal with two-handed melee weapons by 4%.",
                   "Increases the damage you deal with two-handed melee weapons by 6%."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Vengeance",
@@ -5142,7 +5161,8 @@
                   "Increases your Physical and Holy damage dealt by 1% for 30 sec after landing a non-periodic critical strike. Stacks up to 3 times.",
                   "Increases your Physical and Holy damage dealt by 2% for 30 sec after landing a non-periodic critical strike. Stacks up to 3 times.",
                   "Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike. Stacks up to 3 times."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Repentance",
@@ -5189,7 +5209,8 @@
                 "descriptions": [
                   "Reduces the cast time of your Turn Undead spell by 0.5 sec, its cooldown by 5 sec, and allows it to affect Demons.",
                   "Reduces the cast time of your Turn Undead spell by 1.0 sec, its cooldown by 10 sec, and allows it to affect Demons."
-                ]
+                ],
+                "tree": "Retribution"
               },
               {
                 "name": "Unsealed Wrath",
@@ -5197,7 +5218,8 @@
                 "iconData": "data:image/webp;base64,UklGRqQEAABXRUJQVlA4IJgEAAAwFQCdASooACgAPjEWiUMiISEVXVSsIAMEtgBOmUI5v9L/ED2BKc/bvwrtCJNeuzG16oNsj5gP2Q9V/0Abyhz5/srz5rkl8Ie0G2q9uP8znIf7FvrmQv9D3AHoX9R/Kd8mbwBo4P+F6bn0Z51vob/y/4D4Bf5h/Yf+Z/aeFZC8MdGRYzIi+bNpY7GcxX+hXLsjs5t6OoGTrxKTzohLI+NSY4CqnJLLec/b2GANp3c5CkXQAP7++lwV+91Q8yqKMiVmHx+FShsmNnsnuIQ/6vklEzgFcjAc5QkrRWR2S+rajSKcveYY8y4Xgg6deOGwFQbO4KCQv4/ZQ1g4PPgItj/vhrmqGecGGCfSVaiJWpKkCCbS/ytNBHO2w3c+vAdL1v80PVXXP3SqlZStfZuN9wCMDek7/g+cZoUoOb39n44aUd2dFlDaNjn69b+F/4XF/BktMlR//dnJMcuWoCjBPadDJCVcvDo2ZnWGquOy3nYsleRpFvuvIacC8W92KGFou91uZN2GEGPUee19xDhOZQcvb3fjJ2JPqIiXMg2zHqdUoZjZx9h5O4f9P+ZQImk9DRp1NMT/9oVklsbwXK6ZzeQ6qz4O/bv0M63/tQ+GO/mBFr2shDT5jefrwRPD/I1VS87n09m9DnvRkFhnFzbp39Csq+lsmqkN/189xeDX5VaAuUC0BqA02j8f8+nmDJviNLzH8Cj+HkvsMEtwOhXX+SDS1x8YldD8neWp/e01OBe52aXCbvnjqWctJUjyPtOL3DJFJQjzvn+Sj+92Ub5sInufX7ACIHvZAludDD9KnV9clUfzQi0FiaU9WMk9/iR4O2TaZ92/V64aHN/rXYFcjxGUpF+drW4uCTfUsJU0A/+8KHoVe4WAYcBWmGbJozyQCsI1V//KrwxePq6Q9PRJi/gvwm9LmxlodOb3wroMAWfwWxbtHMoJM68KeKN2dKK0h2t4FvuSp6lnYjDhJxmDg9p5OnzJ9ysrO4bnEg9ZQvSvvjAP42nZZ16EZAiNc3+zQdM8j8j9v2u27KW7jcM573WSB35l0lxG12rNIjvNMu25PP2T3vXY00JfMPAqCp35EQyuf4iQO1aVe7mUtM/7bG/NW6lE/9h3yidcI0pSIoBXWyxWXzFZ6lfjTtMwdc6XrquLQnbY+R61R4ZqMf6ckRvdJCDr/A/8ckfWOT62kvp/ZMiMHDWfWiag9QNlYI71y+HLNE7csVCvVX5FaJoEKFfI3lDPX7cjDGa5N1cbd/O/QfBoPUSja6T0EtbKKDQ1NEzl+2lwtoGpj95d4b8Wxz+P9z6aRN8It+YCJdtWI2pOBMrrhV+yr5NvWmLJepF3ffMdv3ceCZ8tO04Yv0Qd4jzuxPztSrjaFC0r0EDZV/JOMuY7fwVjX8iVX16ZgWtKuadxDjEjv/2j3VCIlbJ88d6D5DWDAGK9V+ufxTEHDkX0L7Ltgo1sg4ibT1GWJAZlJAm5+j/21TaYHyHK8l/EFSB8JOdhmzcmCZgRv/p/3/sCvx2rw/MXE1ii/BFAndpUnLKO5eS/g+fgqWfotiDA2qxv8TF2KNtqAAA=",
                 "descriptions": [
                   "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack."
-                ]
+                ],
+                "tree": "Retribution"
               }
             ]
           }
