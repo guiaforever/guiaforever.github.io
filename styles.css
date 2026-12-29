@@ -2497,3 +2497,14 @@ button.button,
 .article .two-column > .info-card.addon-card > .addon-logo {
   border-color:#a8894e !important;
 }
+
+
+/* Marcos dorados unificados para los iconos de consumibles y enemigos peligrosos. */
+.article .two-column > .info-card.consumable-card > .addon-logo,
+.article .enemy-level-group .two-column > .info-card.enemy-card > .enemy-portrait {
+  border:1px solid #a8894e !important;
+  border-radius:11px !important;
+  background:#100d0b !important;
+  box-shadow:0 4px 12px #0005 !important;
+  box-sizing:border-box !important;
+}
