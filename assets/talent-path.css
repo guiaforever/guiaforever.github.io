@@ -1,0 +1,17 @@
+/* Guia Forever — ruta de talentos interactiva */
+.talent-path{position:relative;margin:14px 0 4px;padding:20px 22px 22px;border:1px solid #38394b;border-radius:13px;background:#191a27;color:#f3f0eb}
+.talent-path-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+.talent-path-heading h4{margin:0;color:#f4f0e8;font:700 20px/1.2 "Manrope",sans-serif}
+.talent-path-heading>span{color:#a9a6b2;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.talent-path-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:14px 10px}
+.talent-path-point{position:relative;display:block;width:56px;height:56px;padding:3px;border:1px solid #56576b;border-radius:10px;background:linear-gradient(145deg,#292b3a,#11121c);box-shadow:0 2px 5px #0008,inset 0 1px #ffffff16;cursor:help;transition:transform .14s,border-color .14s,box-shadow .14s}
+.talent-path-point:hover,.talent-path-point:focus-visible{z-index:2;transform:translateY(-2px);border-color:#d6bd7a;box-shadow:0 0 0 2px #d6bd7a35,0 6px 16px #0009;outline:none}
+.talent-path-point>img{display:block;width:48px;height:48px;border:1px solid #8b887e;border-radius:6px;object-fit:cover;background:#111}
+.talent-path-point>img.icon-unavailable{font-size:8px;color:#fff;overflow:hidden}
+.talent-path-level{position:absolute;right:-5px;bottom:-5px;min-width:25px;height:25px;padding:1px 5px;display:grid;place-items:center;border:1px solid #77788a;border-radius:3px;background:#303140;color:#fff;font:800 14px/1 "Manrope",sans-serif;box-shadow:0 2px 4px #0009}
+.talent-path-tooltip{position:fixed;z-index:10050;padding:11px 13px;border:1px solid #8b7951;border-radius:8px;background:#10111b;color:#f1eee8;box-shadow:0 12px 32px #000c;pointer-events:none}
+.talent-path-tooltip[hidden]{display:none}
+.talent-tip-title{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:800}
+.talent-tip-title img{width:36px;height:36px;border:1px solid #8b7951;border-radius:5px}
+.talent-tip-meta{margin-top:5px;color:#b9b5aa;font-size:11px}
+@media(max-width:600px){.talent-path{padding:15px 12px}.talent-path-heading{align-items:flex-start;flex-direction:column}.talent-path-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 5px}.talent-path-point{width:100%;max-width:56px;justify-self:center}.talent-path-level{font-size:12px;min-width:22px;height:22px}}
