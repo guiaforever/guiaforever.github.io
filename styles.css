@@ -2534,3 +2534,21 @@ button.button,
 .weapon-note, .macro-intro { margin:10px 0 16px; color:#cbbbd8; font-size:13px; line-height:1.7; }
 .macro-intro + .macro-intro { margin-top:-5px; }
 .macro-intro strong { color:#e8d5a8; }
+
+
+/* Rotaciones básicas: secuencias de habilidades con iconos cuadrados y tooltip. */
+.rotation-intro{color:var(--muted);margin:8px 0 20px;line-height:1.6}
+.rotation-build{margin:18px 0 24px;padding:16px;border:1px solid #59316b;border-radius:12px;background:linear-gradient(145deg,#21132e,#130b1d)}
+.rotation-build h5{margin:0 0 5px;color:#ffe1a0;font-size:17px}
+.rotation-caption,.rotation-note{color:#cbbbd3;font-size:12px;line-height:1.55;margin:5px 0 13px}
+.rotation-label{margin:13px 0 8px;color:#d8b8ef;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.rotation-sequence{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:9px;margin:10px 0 14px}
+.rotation-skill{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:0 0 58px;width:58px;height:58px;padding:4px;border:1px solid #80649a;border-radius:9px;background:linear-gradient(145deg,#30213e,#130b1d);box-shadow:inset 0 1px 0 #ffffff16,0 4px 10px #0008;transition:transform .15s,border-color .15s,box-shadow .15s}
+.rotation-skill:hover,.rotation-skill:focus-visible{z-index:5;transform:translateY(-3px);border-color:#e6c77f;box-shadow:0 0 0 2px #e6c77f38,0 8px 18px #000b;outline:none}
+.rotation-skill img{display:block;width:48px;height:48px;object-fit:cover;border:1px solid #a88a60;border-radius:5px;background:#090511}
+.rotation-number{position:absolute;right:-6px;bottom:-7px;display:grid;place-items:center;min-width:20px;height:20px;padding:0 4px;border:1px solid #b99a61;border-radius:4px;background:#24162e;color:#ffe1a0;font-size:11px;font-weight:800;line-height:1}
+.rotation-arrow{color:#d7b66e;font-size:20px;font-weight:800;line-height:1}
+.rotation-skill::after{content:attr(data-tooltip);position:absolute;left:50%;bottom:calc(100% + 12px);z-index:20;display:block;width:240px;max-width:calc(100vw - 40px);padding:10px 12px;border:1px solid #a48b50;border-radius:8px;background:#100a18;color:#f0e8f4;box-shadow:0 12px 28px #000d;font-size:12px;font-weight:500;line-height:1.5;text-align:left;white-space:normal;opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,5px);transition:opacity .12s,transform .12s,visibility .12s}
+.rotation-skill:hover::after,.rotation-skill:focus-visible::after{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.rotation-note{margin:12px 0 0;padding-top:10px;border-top:1px solid #493354}
+@media(max-width:600px){.rotation-build{padding:13px 10px}.rotation-sequence{gap:7px}.rotation-skill{flex-basis:54px;width:54px;height:54px}.rotation-skill img{width:44px;height:44px}.rotation-arrow{font-size:17px}}
